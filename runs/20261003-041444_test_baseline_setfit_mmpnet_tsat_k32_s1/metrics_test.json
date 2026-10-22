@@ -1,0 +1,32 @@
+{
+ "test_accuracy": 0.4822934232715008,
+ "test_macro_f1": 0.4859688805570673,
+ "test_f1_negative": 0.4733178654292343,
+ "test_f1_notr": 0.38071065989847713,
+ "test_f1_positive": 0.6038781163434903,
+ "test_karisiklik": [
+  [
+   102,
+   142,
+   52
+  ],
+  [
+   22,
+   75,
+   46
+  ],
+  [
+   11,
+   34,
+   109
+  ]
+ ],
+ "n_test": 593,
+ "val_bitbit": 1,
+ "val_referans": "runs\\20261001-032357_baseline_setfit_mmpnet_tsat_k32_s1\\metrics.json",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "val_macro_f1": 0.49684679114219543,
+ "valfs_macro_f1": 0.5252672535921583,
+ "val_accuracy": 0.5042158516020236,
+ "valfs_accuracy": 0.5266666666666666
+}

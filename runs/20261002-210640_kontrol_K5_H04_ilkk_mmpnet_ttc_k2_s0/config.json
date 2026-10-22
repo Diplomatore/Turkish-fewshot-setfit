@@ -1,0 +1,38 @@
+{
+  "run_id": "20261002-210640_kontrol_K5_H04_ilkk_mmpnet_ttc_k2_s0",
+  "varyant": "kontrol_K5_H04_ilkk_mmpnet_ttc_k2",
+  "seed": "0",
+  "etiket": "K5 TTC kontrol (H04 sarmalayıcısı, --secim ilk_k + gövde mmpnet) → baseline_setfit_mmpnet_ttc_k2_s0 bit-bit",
+  "ebeveyn": "baseline_setfit_mmpnet_ttc_k2_s0",
+  "hipotez": "H04",
+  "kuyruk": "k5-ttc-H04",
+  "asama": 1,
+  "kural": {
+    "nan_kes": true,
+    "sabit_sn": 900,
+    "ilerleme_zorunlu_sn": 900
+  },
+  "komut": [
+    "python",
+    "varyantlar/K5_H04_ttc/varyant_kos.py",
+    "--secim",
+    "ilk_k",
+    "--yontem",
+    "setfit",
+    "--model",
+    "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+    "--set",
+    "ttc3600",
+    "--k",
+    "2",
+    "--max-len",
+    "256",
+    "--seed",
+    "0",
+    "--out",
+    "runs\\20261002-210640_kontrol_K5_H04_ilkk_mmpnet_ttc_k2_s0/metrics.json"
+  ],
+  "cwd": "",
+  "baslangic": "2026-10-02T21:06:43",
+  "makine": "<makine>"
+}

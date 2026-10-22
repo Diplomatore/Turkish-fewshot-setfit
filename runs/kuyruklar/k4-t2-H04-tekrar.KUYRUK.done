@@ -1,0 +1,21 @@
+{
+  "kuyruk": "k4-t2-H04-tekrar",
+  "toplam": 1,
+  "koşulan": 1,
+  "basarili": 1,
+  "basarisiz": 0,
+  "sure_sn": 44.7,
+  "bitis": "2026-10-02T02:15:28",
+  "kademeli": true,
+  "durduruldu_asama": null,
+  "kapi_raporlari": [],
+  "sonuclar": [
+    {
+      "sira": 0,
+      "varyant": "tekrar_H04_setfit_emrecan_h02sec_offe_k2",
+      "seed": "3",
+      "asama": 1,
+      "rc": 0
+    }
+  ]
+}

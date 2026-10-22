@@ -1,0 +1,38 @@
+{
+  "run_id": "20261002-212122_H04_setfit_emrecan_h02sec_ttc_k2_s1",
+  "varyant": "H04_setfit_emrecan_h02sec_ttc_k2",
+  "seed": "1",
+  "etiket": "K5 TTC val doğrulaması — aday (a) H04: H02 k-means seçimi mmpnet@4328cf26 uzayında (TTC train) + gövde emrecan@7e10e2fb — ttc3600 k=2 (ön-uçuş, tam protokol)",
+  "ebeveyn": "baseline_setfit_mmpnet_ttc_k2_s1",
+  "hipotez": "H04",
+  "kuyruk": "k5-ttc-H04",
+  "asama": 2,
+  "kural": {
+    "nan_kes": true,
+    "sabit_sn": 900,
+    "ilerleme_zorunlu_sn": 900
+  },
+  "komut": [
+    "python",
+    "varyantlar/K5_H04_ttc/varyant_kos.py",
+    "--secim",
+    "kmeans",
+    "--yontem",
+    "setfit",
+    "--model",
+    "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+    "--set",
+    "ttc3600",
+    "--k",
+    "2",
+    "--max-len",
+    "256",
+    "--seed",
+    "1",
+    "--out",
+    "runs\\20261002-212122_H04_setfit_emrecan_h02sec_ttc_k2_s1/metrics.json"
+  ],
+  "cwd": "",
+  "baslangic": "2026-10-02T21:21:25",
+  "makine": "<makine>"
+}

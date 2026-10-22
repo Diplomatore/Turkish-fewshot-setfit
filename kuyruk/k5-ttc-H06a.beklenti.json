@@ -1,0 +1,373 @@
+{
+ "_aciklama": "ÖN-KAYIT (K5 TTC val doğrulaması, konu.md ÖN-KAYIT madde 3; aday (b) H06a: k-means seçimi emrecan@7e10e2fb uzayında (TTC train) + gövde emrecan@7e10e2fb). Kuyruk başlatılmadan ÖNCE yazıldı; koşum sonrası değiştirilmez. Metrik valfs_macro_f1 (TTC'de val_fewshot = val, 340 belge → valfs_* = val_*; madde 3'ün 'TTC val makro-F1'i), yön max. YALNIZ MUTLAK KURALLAR: sonlu, [0,1] / şans-düzeyi alt sınırı (6 sınıflı TTC val dağılımından; k3-baseline-ttc beklentisiyle aynı türetme), literatür üst sınırı 0.92, seed/kol farklılığı ve sarmalayıcının mekanik bayrakları. TTC baseline ölçümü GEREKTİREN ebeveyn-göreli kurallar (yon_vs, tavan, kontrol satırının kesin değeri) bilerek YAZILMADI — ön-kayıt: aday dondurulmadan TTC sonucu okunmaz (bkz. _ebeveyn_goreli_kurallar). Mekanik bayraklardan metrik_ayni_EB / kshot_ayni_EB (kontrol satırı) ve plasebo_metrik_ayni_EB (ızgara) sarmalayıcı tarafından KOŞUM ANINDA kök baseline'ın aynı (k, seed) koşumuyla karşılaştırılarak yazılır; bu dosya hiçbir TTC değeri içermez. TEK kuyruk: aşama 1 ve 2 kapıları kuyruk.py --kademeli tarafından otomatik; aşama 3 son aşama → şef elle `beklenti_kontrol.py --kok WS --kuyruk k5-ttc-H06a --asama 3`. Karar (genelleşti/genelleşmedi) beklenti kapısında DEĞİL, `scripts/k5_ttc_karar.py --aday H06a` ile (25 (k,seed) çifti, madde 3).",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — TTC k=2 s0 kısaltılmış (--max-steps 10 --eval-limit 120) + kontrol satırı kontrol_K5_H06a_ilkk_mmpnet_ttc_k2 (--secim ilk_k, gövde mmpnet, tam protokol → kök baseline baseline_setfit_mmpnet_ttc_k2_s0 bit-bit; sarmalayıcı zincirinin TTC'de ebeveyn yolunu bozmadığının kanıtı)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 2
+    },
+    {
+     "tur": "aralik",
+     "varyant": "duman_K5_H06a_setfit_emrecan_emsec_ttc_k2",
+     "alt": 0.0,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı gereği [0,1] (duman, kısaltılmış)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "kontrol_K5_H06a_ilkk_mmpnet_ttc_k2",
+     "alt": 0.0,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı gereği [0,1]; bit-bit eşitlik metrik_ayni_EB = 1 bayrağıyla sınanır (kesin değer TTC baseline ölçümü gerektirir → yazılmadı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "dondur_gomme",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "govde_max_seq_length",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_ayni_EB",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_ayni_EB",
+     "alt": 1,
+     "ust": 1
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — tam protokol, TTC k∈{2, 8} × seed 0–1 (aşama 3 ızgarasının parçası; 4 koşum)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_ttc_k2",
+     "alt": 0.0427,
+     "ust": 0.92,
+     "kaynak": "alt: k=2: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımından türetildi; altı = anti-öğrenme/etiket kayması). k=2'de (sınıf başına 2 örnek) yanlı bilgisiz sınıflandırıcı tek-biçimli şansın altına meşru olarak düşebilir → şans şartı k≥4'te (k3-baseline-ttc beklentisiyle aynı); üst: TTC-3600 tam-veri BERTurk 92.2 F1 (Yıldırım 2024 Tab.5), RF %91.03 acc (Kılınç 2017) → k-shot ≥0.92 sızıntı şüphesi (literatur-cipa §5; k3-baseline-ttc beklentisiyle aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_ttc_k8",
+     "alt": 0.0975,
+     "ust": 0.92,
+     "kaynak": "alt: k≥4: 6 sınıflı TTC val'de tek-biçimli rastgele tahminin makro-F1'i 0.1665 (val dağılımından türetildi) − seed marjı 2σ/√n = 0.069 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=2); üst: TTC-3600 tam-veri BERTurk 92.2 F1 (Yıldırım 2024 Tab.5), RF %91.03 acc (Kılınç 2017) → k-shot ≥0.92 sızıntı şüphesi (literatur-cipa §5; k3-baseline-ttc beklentisiyle aynı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "dondur_gomme",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "govde_max_seq_length",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 6600.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "valfs_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_emrecan",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "plasebo_metrik_ayni_EB",
+     "alt": 0,
+     "ust": 0
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — kalan 21 koşum (k∈{4,16,32} × 5 seed, k∈{2,8} × seed 2–4). Kuyruğun son aşaması → otomatik kapı YOK; şef elle koşar.",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 21
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_ttc_k2",
+     "alt": 0.0427,
+     "ust": 0.92,
+     "kaynak": "alt: k=2: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımından türetildi; altı = anti-öğrenme/etiket kayması). k=2'de (sınıf başına 2 örnek) yanlı bilgisiz sınıflandırıcı tek-biçimli şansın altına meşru olarak düşebilir → şans şartı k≥4'te (k3-baseline-ttc beklentisiyle aynı); üst: TTC-3600 tam-veri BERTurk 92.2 F1 (Yıldırım 2024 Tab.5), RF %91.03 acc (Kılınç 2017) → k-shot ≥0.92 sızıntı şüphesi (literatur-cipa §5; k3-baseline-ttc beklentisiyle aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_ttc_k4",
+     "alt": 0.1095,
+     "ust": 0.92,
+     "kaynak": "alt: k≥4: 6 sınıflı TTC val'de tek-biçimli rastgele tahminin makro-F1'i 0.1665 (val dağılımından türetildi) − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: TTC-3600 tam-veri BERTurk 92.2 F1 (Yıldırım 2024 Tab.5), RF %91.03 acc (Kılınç 2017) → k-shot ≥0.92 sızıntı şüphesi (literatur-cipa §5; k3-baseline-ttc beklentisiyle aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_ttc_k8",
+     "alt": 0.1095,
+     "ust": 0.92,
+     "kaynak": "alt: k≥4: 6 sınıflı TTC val'de tek-biçimli rastgele tahminin makro-F1'i 0.1665 (val dağılımından türetildi) − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: TTC-3600 tam-veri BERTurk 92.2 F1 (Yıldırım 2024 Tab.5), RF %91.03 acc (Kılınç 2017) → k-shot ≥0.92 sızıntı şüphesi (literatur-cipa §5; k3-baseline-ttc beklentisiyle aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_ttc_k16",
+     "alt": 0.1095,
+     "ust": 0.92,
+     "kaynak": "alt: k≥4: 6 sınıflı TTC val'de tek-biçimli rastgele tahminin makro-F1'i 0.1665 (val dağılımından türetildi) − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: TTC-3600 tam-veri BERTurk 92.2 F1 (Yıldırım 2024 Tab.5), RF %91.03 acc (Kılınç 2017) → k-shot ≥0.92 sızıntı şüphesi (literatur-cipa §5; k3-baseline-ttc beklentisiyle aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_ttc_k32",
+     "alt": 0.1095,
+     "ust": 0.92,
+     "kaynak": "alt: k≥4: 6 sınıflı TTC val'de tek-biçimli rastgele tahminin makro-F1'i 0.1665 (val dağılımından türetildi) − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: TTC-3600 tam-veri BERTurk 92.2 F1 (Yıldırım 2024 Tab.5), RF %91.03 acc (Kılınç 2017) → k-shot ≥0.92 sızıntı şüphesi (literatur-cipa §5; k3-baseline-ttc beklentisiyle aynı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "dondur_gomme",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "govde_max_seq_length",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 6600.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "valfs_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_emrecan",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "plasebo_metrik_ayni_EB",
+     "alt": 0,
+     "ust": 0
+    }
+   ]
+  }
+ },
+ "_ebeveyn_goreli_kurallar": "ERTELENDİ. Ne zaman: TTC baseline kuyruğu (k3-baseline-ttc) bitip runs/kuyruklar/k3-baseline-ttc.KUYRUK.done yazıldıktan ve aday kullanıcı kararıyla dondurulduktan (günlükte tarihli kayıt) SONRA, K5 kuyruğu BAŞLATILMADAN önce. Nasıl: bu dosya yerinde değiştirilmez; `kuyruk/k5-ttc-<ADAY>.beklenti.json`'un kopyasına `asama.2/3.kurallar` altına eklenir ve `_ek_yazildi` damgası + eklenen kuralların gerekçesi yazılır (özgün `_yazildi` korunur; özgün dosya `kuyruk/_onceki/` altına arşivlenir). Aday koşumları aynı kuyrukta baseline'ı içermediğinden beklenti_kontrol'ün 'tavan'/'yon_vs' türleri doğrudan kullanılamaz → K4'teki gibi baseline_setfit_mmpnet_ttc_k<k> 5-seed hücre ortalaması e_k'dan mutlak sınıra çevrilir: (i) TAVAN: `aralik` varyant=<aday>_ttc_k<k>, ust = e_k + T (T için ön-kayıtlı TTC değeri YOK; öneri: kartların hücre tavanı ölçeği, H04 0.10 — kullanıcı/şef kararı), kısmi-seed aşamalarında İHLAL teşhis edilir, karar k5_ttc_karar.py'de; (ii) kontrol satırının kesin değeri: `aralik` varyant=kontrol_K5_<ADAY>_ilkk_mmpnet_ttc_k2, alt = ust = baseline_setfit_mmpnet_ttc_k2_s0 valfs_macro_f1 (metrik_ayni_EB bayrağıyla aynı bilgiyi verir; zorunlu değil). Ön-kayıt madde 3'te YÖN KURALI yok → aşama 2'ye yon_vs EKLENMEZ (sonuç ne olursa olsun 25 koşum tamamlanır ve makaleye girer).",
+ "_secim_dosyalari_sha256": {
+  "ttc3600_k2_s0.json": "1e02891563cea8257e2cea364dad2a84bdaa2b680d17bb13c5087c6542bf2207",
+  "ttc3600_k4_s0.json": "6ef4516eaabe2d9295563efb2c7ad132fcef03ab9e877da5b16fcfab033929fd",
+  "ttc3600_k8_s0.json": "eeacacbbd44cb8560cc1a5dd4ec74f955ab844a29ac30d1ebe94f5be6c03015a",
+  "ttc3600_k16_s0.json": "78496a6f6ded202f87bf813c3cc02c040b6d4dc0a9350d9c65cf2d90189eab0c",
+  "ttc3600_k32_s0.json": "f1b42ca2f367207bf354139c8706826f33a04a43a801dcc4e8f0ad6466041040",
+  "ttc3600_k2_s1.json": "ddd5395c31ed43f1df9fcf97d0ae0067a34760598cd43bf51e0861d57feb0ea7",
+  "ttc3600_k4_s1.json": "fe3bf1e92c6bcc5a105585f6e4c87a4d1c0349a81a8fd174d60c58840c3bfd23",
+  "ttc3600_k8_s1.json": "e6ea076df21e0c7fc1327c54ebd6aef029080da7e81039b2f5984ca12b124834",
+  "ttc3600_k16_s1.json": "1292f36781f8f3995981cfcb5aea9e5dc7d4430fb423497caa210f13de7892c3",
+  "ttc3600_k32_s1.json": "dc8d1dc92c58a9197964f5cf3e74a614386238d83448556e5445544b6a2b63b6",
+  "ttc3600_k2_s2.json": "652772efafb8a3436827e049bb048c3126ce00eb297b2ab0692b62afba35ecb6",
+  "ttc3600_k4_s2.json": "deda00bee82fb4aba0d655588c3415ac6bab3e282099b14df3f789a0c7e1801a",
+  "ttc3600_k8_s2.json": "1cb3bf88bb67387611769f07a1f6b5beb0fe206d026590864297ea9310ca7d94",
+  "ttc3600_k16_s2.json": "98ea4a998d76c8b51ab620b06e38d1abd6b76cd0acf1760225c50a48d115eda6",
+  "ttc3600_k32_s2.json": "213cfd4b8eda34182e366fea0c45b03cedd2ed32a8363511cfc1d8f88919d04c",
+  "ttc3600_k2_s3.json": "68aa400c2ef3467bd3b75d1fa4d324cedb5e9c1d2487163681062f7bc795eb97",
+  "ttc3600_k4_s3.json": "3c6150a2e3066530aa619fe10d91bc8831edc9ecbc151fd7d7d0d71c3ec071f6",
+  "ttc3600_k8_s3.json": "c2fe0f6356edf5075a68e20742625aa3714acf26b6fa8cd4d72b82bc74b5383d",
+  "ttc3600_k16_s3.json": "2af27e9b74814269d2cd6eb6529117e324dc7bec2abf4dd74b7f05272666b273",
+  "ttc3600_k32_s3.json": "bc2cf873246bcc3d0b9f6970089f4cb3628df46c72da0077ee46a76ccae78102",
+  "ttc3600_k2_s4.json": "3aaa73ac0f20ea9009b5c1a32b43560d5ff4fa751121b7370f1e6296699d2210",
+  "ttc3600_k4_s4.json": "00f892534b6e151d9432bfabd8f5f6d0fc3eb5802a3d2846f76fc667c2544847",
+  "ttc3600_k8_s4.json": "3acb0f864cd21ac53f0e8e19aca60421a767d6a79ffe7e95770d5d4409c0ded1",
+  "ttc3600_k16_s4.json": "fc9eb4e8bd3435f8d4ec467f30b8d41642f2cc3504a2cb772e32e6cc7d833096",
+  "ttc3600_k32_s4.json": "e453b6533629e24328360844cd81bd184a05ecbbaffbab23effeaa500b59539c"
+ },
+ "_sarmalayici_sha256": {
+  "sec_ttc.py": "b2558955e1926c03747e2c5ff9f4830e9de07e5d1672b9808ae7f9fdfd201f08",
+  "varyant_kos.py": "6bea01508d679a54c3762030a6a39b70a0ef9402d56b57bce23df06e4d912e2e"
+ },
+ "_onkayit": {
+  "dosya": "konu.md",
+  "sha256": "88e16ba4093c884887e98591495df1546949d748cfdb02e36bf41658e3ccced0",
+  "madde": "ÖN-KAYIT — Eleme Protokolü, madde 3"
+ },
+ "_yazildi": "2026-10-02T05:12:38",
+ "_tahmini_dk": {
+  "r_1.0": 359.9,
+  "r_0.95": 342.8,
+  "kaynak": "rakip/KURULUM.md SetFit mmpnet TTC 4.4 s/adım × adım(15k) × r + 35 s/koşum"
+ }
+}

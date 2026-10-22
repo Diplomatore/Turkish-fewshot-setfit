@@ -1,0 +1,23 @@
+{
+ "_aciklama": "Determinizm testi: H04 offe k2 s3 (20261002-001600_…) CPU yükü altında koşmuştu; yeniden koşum valfs_macro_f1'i bit-bit üretmeli (tahlil-tur2 §1b). Karar dışı; varyant adı 'tekrar_' önekli ve aşama 1 → k4_karar.py'ye girmez. Koşumdan ÖNCE yazıldı.",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "tek koşum, bit-bit",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "tekrar_H04_setfit_emrecan_h02sec_offe_k2",
+     "alt": 0.38367658276125094,
+     "ust": 0.38367658276125094,
+     "kaynak": "tahlil-tur2 §1b; runs/20261002-001600_H04_setfit_emrecan_h02sec_offe_k2_s3/metrics.json"
+    }
+   ]
+  }
+ },
+ "_yazildi": "2026-10-02T01:48:40"
+}

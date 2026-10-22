@@ -1,0 +1,20 @@
+{
+ "set": "ttc3600",
+ "k": "2",
+ "seed": 4,
+ "n": 12,
+ "ids": [
+  "ttc3600-ekonomi-012",
+  "ttc3600-ekonomi-101",
+  "ttc3600-kultursanat-245",
+  "ttc3600-kultursanat-010",
+  "ttc3600-saglik-216",
+  "ttc3600-saglik-433",
+  "ttc3600-siyaset-015",
+  "ttc3600-siyaset-101",
+  "ttc3600-spor-015",
+  "ttc3600-spor-101",
+  "ttc3600-teknoloji-285",
+  "ttc3600-teknoloji-287"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "rc": 0,
+  "ag_denemesi_sayisi": 0,
+  "ag_denemeleri": [],
+  "ortam": {
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1"
+  }
+}

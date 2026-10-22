@@ -1,0 +1,118 @@
+{
+ "set": "tsatweets",
+ "k": 8,
+ "seed": 2,
+ "yontem": "kmeans_merkez_en_yakin_uye",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 80,
+ "gomme": {
+  "govde": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "sha": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu"
+ },
+ "kmeans": {
+  "n_clusters": 8,
+  "n_init": 10,
+  "random_state": 2
+ },
+ "sinif_sirasi": [
+  0,
+  1,
+  2
+ ],
+ "ids_sinif": {
+  "0": [
+   "tsat-negative-0661",
+   "tsat-negative-2418",
+   "tsat-negative-2813",
+   "tsat-negative-0750",
+   "tsat-negative-2397",
+   "tsat-negative-2638",
+   "tsat-negative-0596",
+   "tsat-negative-1667"
+  ],
+  "1": [
+   "tsat-notr-0715",
+   "tsat-notr-0604",
+   "tsat-notr-1117",
+   "tsat-notr-1252",
+   "tsat-notr-0486",
+   "tsat-notr-0507",
+   "tsat-notr-0879",
+   "tsat-notr-1419"
+  ],
+  "2": [
+   "tsat-positive-1475",
+   "tsat-positive-0621",
+   "tsat-positive-1118",
+   "tsat-positive-0642",
+   "tsat-positive-0844",
+   "tsat-positive-0072",
+   "tsat-positive-0863",
+   "tsat-positive-0384"
+  ]
+ },
+ "ids": [
+  "tsat-negative-0661",
+  "tsat-negative-2418",
+  "tsat-negative-2813",
+  "tsat-negative-0750",
+  "tsat-negative-2397",
+  "tsat-negative-2638",
+  "tsat-negative-0596",
+  "tsat-negative-1667",
+  "tsat-notr-0715",
+  "tsat-notr-0604",
+  "tsat-notr-1117",
+  "tsat-notr-1252",
+  "tsat-notr-0486",
+  "tsat-notr-0507",
+  "tsat-notr-0879",
+  "tsat-notr-1419",
+  "tsat-positive-1475",
+  "tsat-positive-0621",
+  "tsat-positive-1118",
+  "tsat-positive-0642",
+  "tsat-positive-0844",
+  "tsat-positive-0072",
+  "tsat-positive-0863",
+  "tsat-positive-0384"
+ ],
+ "ebeveyn_ids": [
+  "tsat-negative-2163",
+  "tsat-negative-1941",
+  "tsat-negative-2943",
+  "tsat-negative-1549",
+  "tsat-negative-1421",
+  "tsat-negative-0661",
+  "tsat-negative-2065",
+  "tsat-negative-2504",
+  "tsat-notr-1320",
+  "tsat-notr-1279",
+  "tsat-notr-0534",
+  "tsat-notr-0715",
+  "tsat-notr-0664",
+  "tsat-notr-0298",
+  "tsat-notr-0847",
+  "tsat-notr-0588",
+  "tsat-positive-0496",
+  "tsat-positive-0846",
+  "tsat-positive-0577",
+  "tsat-positive-0054",
+  "tsat-positive-0160",
+  "tsat-positive-1162",
+  "tsat-positive-0228",
+  "tsat-positive-0984"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 22,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "0": 41.76174907,
+  "1": 42.029892,
+  "2": 38.86049624
+ }
+}

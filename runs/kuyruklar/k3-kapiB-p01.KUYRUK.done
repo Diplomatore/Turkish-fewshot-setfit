@@ -1,0 +1,41 @@
+{
+  "kuyruk": "k3-kapiB-p01",
+  "toplam": 3,
+  "koşulan": 3,
+  "basarili": 2,
+  "basarisiz": 1,
+  "sure_sn": 1030.8,
+  "bitis": "2026-10-01T05:33:24",
+  "kademeli": true,
+  "durduruldu_asama": null,
+  "kapi_raporlari": [
+    {
+      "asama": 1,
+      "rc": 0,
+      "rapor": "sonuclar\\beklenti-k3-kapiB-p01-asama1.md"
+    }
+  ],
+  "sonuclar": [
+    {
+      "sira": 0,
+      "varyant": "kapiB_duman",
+      "seed": "0",
+      "asama": 1,
+      "rc": 0
+    },
+    {
+      "sira": 1,
+      "varyant": "kapiB_onucus_1ep",
+      "seed": "0",
+      "asama": 2,
+      "rc": 1
+    },
+    {
+      "sira": 2,
+      "varyant": "kapiB_onucus_1ep",
+      "seed": "1",
+      "asama": 2,
+      "rc": 0
+    }
+  ]
+}

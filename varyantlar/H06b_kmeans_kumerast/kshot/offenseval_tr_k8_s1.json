@@ -1,0 +1,312 @@
+{
+ "set": "offenseval_tr",
+ "k": 8,
+ "seed": 1,
+ "yontem": "kmeans_kume_ici_rastgele_uye",
+ "secim_kural": "kume_ici_rastgele",
+ "rng": "numpy.random.default_rng([seed, k, int(sinif_etiketi)]); küme 0..k-1; üyeler id sırasıyla; rng.choice",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 80,
+ "gomme": {
+  "govde": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "sha": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu",
+  "onbellek": "varyantlar/H02_kmeans/cache (salt-okunur)"
+ },
+ "kmeans": {
+  "n_clusters": 8,
+  "n_init": 10,
+  "random_state": 1
+ },
+ "sinif_sirasi": [
+  1,
+  0
+ ],
+ "ids_sinif": {
+  "1": [
+   "offtr-38391",
+   "offtr-16264",
+   "offtr-39741",
+   "offtr-11957",
+   "offtr-33161",
+   "offtr-26033",
+   "offtr-36619",
+   "offtr-43582"
+  ],
+  "0": [
+   "offtr-45614",
+   "offtr-40603",
+   "offtr-34829",
+   "offtr-19901",
+   "offtr-39417",
+   "offtr-22476",
+   "offtr-38934",
+   "offtr-12434"
+  ]
+ },
+ "ids": [
+  "offtr-38391",
+  "offtr-16264",
+  "offtr-39741",
+  "offtr-11957",
+  "offtr-33161",
+  "offtr-26033",
+  "offtr-36619",
+  "offtr-43582",
+  "offtr-45614",
+  "offtr-40603",
+  "offtr-34829",
+  "offtr-19901",
+  "offtr-39417",
+  "offtr-22476",
+  "offtr-38934",
+  "offtr-12434"
+ ],
+ "kume_uyeleri": {
+  "1": [
+   [
+    "offtr-10568",
+    "offtr-16264",
+    "offtr-19663",
+    "offtr-45740",
+    "offtr-34601"
+   ],
+   [
+    "offtr-45671",
+    "offtr-17111",
+    "offtr-21763",
+    "offtr-39491",
+    "offtr-13803",
+    "offtr-12281",
+    "offtr-39258",
+    "offtr-44618",
+    "offtr-36424",
+    "offtr-33161",
+    "offtr-43067",
+    "offtr-26512",
+    "offtr-30935",
+    "offtr-18970",
+    "offtr-26628",
+    "offtr-18432",
+    "offtr-25749",
+    "offtr-39293",
+    "offtr-36488",
+    "offtr-24215",
+    "offtr-39256",
+    "offtr-11596",
+    "offtr-14144",
+    "offtr-33649"
+   ],
+   [
+    "offtr-22927",
+    "offtr-43572",
+    "offtr-42634",
+    "offtr-38097",
+    "offtr-38998",
+    "offtr-34055",
+    "offtr-17056",
+    "offtr-38787",
+    "offtr-44642",
+    "offtr-14008",
+    "offtr-35134",
+    "offtr-16638",
+    "offtr-42762",
+    "offtr-45062",
+    "offtr-36887",
+    "offtr-45603",
+    "offtr-34446",
+    "offtr-18143",
+    "offtr-43582",
+    "offtr-43722",
+    "offtr-34736"
+   ],
+   [
+    "offtr-11957",
+    "offtr-11919"
+   ],
+   [
+    "offtr-38391",
+    "offtr-45205",
+    "offtr-20827",
+    "offtr-38064",
+    "offtr-37022"
+   ],
+   [
+    "offtr-26732",
+    "offtr-19657",
+    "offtr-39741",
+    "offtr-30144",
+    "offtr-17224",
+    "offtr-28808",
+    "offtr-18458",
+    "offtr-10046",
+    "offtr-10696",
+    "offtr-21897",
+    "offtr-28354",
+    "offtr-19448"
+   ],
+   [
+    "offtr-39204",
+    "offtr-37555",
+    "offtr-36619"
+   ],
+   [
+    "offtr-34900",
+    "offtr-35370",
+    "offtr-35813",
+    "offtr-26033",
+    "offtr-34637",
+    "offtr-29876",
+    "offtr-18887",
+    "offtr-36457"
+   ]
+  ],
+  "0": [
+   [
+    "offtr-45295",
+    "offtr-24870",
+    "offtr-40188",
+    "offtr-41781",
+    "offtr-18382",
+    "offtr-31144",
+    "offtr-37451",
+    "offtr-26943",
+    "offtr-31251",
+    "offtr-16349",
+    "offtr-26371",
+    "offtr-12434",
+    "offtr-31480",
+    "offtr-18387",
+    "offtr-42764",
+    "offtr-34554",
+    "offtr-45867",
+    "offtr-43352",
+    "offtr-11378",
+    "offtr-37002",
+    "offtr-28013",
+    "offtr-35420",
+    "offtr-14491"
+   ],
+   [
+    "offtr-32502",
+    "offtr-30106",
+    "offtr-17866",
+    "offtr-21796",
+    "offtr-22476",
+    "offtr-29262",
+    "offtr-12100"
+   ],
+   [
+    "offtr-38934",
+    "offtr-20274",
+    "offtr-17035"
+   ],
+   [
+    "offtr-45614",
+    "offtr-30201",
+    "offtr-32061",
+    "offtr-19114",
+    "offtr-15248",
+    "offtr-35995",
+    "offtr-34692",
+    "offtr-12261",
+    "offtr-21045",
+    "offtr-29543",
+    "offtr-36684"
+   ],
+   [
+    "offtr-28278",
+    "offtr-36560",
+    "offtr-34500",
+    "offtr-32357",
+    "offtr-40603",
+    "offtr-39599",
+    "offtr-18681",
+    "offtr-14381",
+    "offtr-33595",
+    "offtr-38310",
+    "offtr-27248",
+    "offtr-21754",
+    "offtr-19293",
+    "offtr-11922",
+    "offtr-26514",
+    "offtr-14807",
+    "offtr-18318"
+   ],
+   [
+    "offtr-34829",
+    "offtr-30111",
+    "offtr-44657",
+    "offtr-35345",
+    "offtr-18662",
+    "offtr-12230",
+    "offtr-15282"
+   ],
+   [
+    "offtr-19901"
+   ],
+   [
+    "offtr-34337",
+    "offtr-39417",
+    "offtr-39791",
+    "offtr-43425",
+    "offtr-28449",
+    "offtr-40519",
+    "offtr-33873",
+    "offtr-43044",
+    "offtr-18278",
+    "offtr-15403",
+    "offtr-40469"
+   ]
+  ]
+ },
+ "kume_uyesi": 1,
+ "ebeveyn_ids": [
+  "offtr-45671",
+  "offtr-26732",
+  "offtr-17111",
+  "offtr-22927",
+  "offtr-43572",
+  "offtr-21763",
+  "offtr-42634",
+  "offtr-10568",
+  "offtr-28278",
+  "offtr-45614",
+  "offtr-45295",
+  "offtr-24870",
+  "offtr-30201",
+  "offtr-36560",
+  "offtr-34500",
+  "offtr-40188"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 15,
+ "h02_ids": [
+  "offtr-16264",
+  "offtr-35370",
+  "offtr-44618",
+  "offtr-38064",
+  "offtr-11957",
+  "offtr-45062",
+  "offtr-37555",
+  "offtr-19448",
+  "offtr-24870",
+  "offtr-40603",
+  "offtr-32061",
+  "offtr-30106",
+  "offtr-19901",
+  "offtr-44657",
+  "offtr-39791",
+  "offtr-17035"
+ ],
+ "ayni_H02": false,
+ "ortak_H02": 4,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "1": 34.12128928,
+  "0": 40.42404309
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "set": "ttc3600",
+ "k": 4,
+ "seed": 1,
+ "yontem": "kmeans_merkez_en_yakin_uye",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 40,
+ "gomme": {
+  "govde": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "sha": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu"
+ },
+ "kmeans": {
+  "n_clusters": 4,
+  "n_init": 10,
+  "random_state": 1
+ },
+ "sinif_sirasi": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "ids_sinif": {
+  "0": [
+   "ttc3600-ekonomi-442",
+   "ttc3600-ekonomi-332",
+   "ttc3600-ekonomi-384",
+   "ttc3600-ekonomi-006"
+  ],
+  "1": [
+   "ttc3600-kultursanat-255",
+   "ttc3600-kultursanat-099",
+   "ttc3600-kultursanat-409",
+   "ttc3600-kultursanat-111"
+  ],
+  "2": [
+   "ttc3600-saglik-205",
+   "ttc3600-saglik-082",
+   "ttc3600-saglik-164",
+   "ttc3600-saglik-581"
+  ],
+  "3": [
+   "ttc3600-siyaset-199",
+   "ttc3600-siyaset-061",
+   "ttc3600-siyaset-252",
+   "ttc3600-siyaset-180"
+  ],
+  "4": [
+   "ttc3600-spor-037",
+   "ttc3600-spor-306",
+   "ttc3600-spor-598",
+   "ttc3600-spor-478"
+  ],
+  "5": [
+   "ttc3600-teknoloji-482",
+   "ttc3600-teknoloji-406",
+   "ttc3600-teknoloji-400",
+   "ttc3600-teknoloji-023"
+  ]
+ },
+ "ids": [
+  "ttc3600-ekonomi-442",
+  "ttc3600-ekonomi-332",
+  "ttc3600-ekonomi-384",
+  "ttc3600-ekonomi-006",
+  "ttc3600-kultursanat-255",
+  "ttc3600-kultursanat-099",
+  "ttc3600-kultursanat-409",
+  "ttc3600-kultursanat-111",
+  "ttc3600-saglik-205",
+  "ttc3600-saglik-082",
+  "ttc3600-saglik-164",
+  "ttc3600-saglik-581",
+  "ttc3600-siyaset-199",
+  "ttc3600-siyaset-061",
+  "ttc3600-siyaset-252",
+  "ttc3600-siyaset-180",
+  "ttc3600-spor-037",
+  "ttc3600-spor-306",
+  "ttc3600-spor-598",
+  "ttc3600-spor-478",
+  "ttc3600-teknoloji-482",
+  "ttc3600-teknoloji-406",
+  "ttc3600-teknoloji-400",
+  "ttc3600-teknoloji-023"
+ ],
+ "ebeveyn_ids": [
+  "ttc3600-ekonomi-442",
+  "ttc3600-ekonomi-524",
+  "ttc3600-ekonomi-289",
+  "ttc3600-ekonomi-312",
+  "ttc3600-kultursanat-533",
+  "ttc3600-kultursanat-079",
+  "ttc3600-kultursanat-558",
+  "ttc3600-kultursanat-113",
+  "ttc3600-saglik-263",
+  "ttc3600-saglik-513",
+  "ttc3600-saglik-081",
+  "ttc3600-saglik-253",
+  "ttc3600-siyaset-227",
+  "ttc3600-siyaset-374",
+  "ttc3600-siyaset-039",
+  "ttc3600-siyaset-577",
+  "ttc3600-spor-256",
+  "ttc3600-spor-407",
+  "ttc3600-spor-037",
+  "ttc3600-spor-471",
+  "ttc3600-teknoloji-436",
+  "ttc3600-teknoloji-149",
+  "ttc3600-teknoloji-269",
+  "ttc3600-teknoloji-096"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 22,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "0": 19.59299745,
+  "1": 18.8044522,
+  "2": 20.15215678,
+  "3": 10.52117647,
+  "4": 18.65658281,
+  "5": 24.59731731
+ }
+}

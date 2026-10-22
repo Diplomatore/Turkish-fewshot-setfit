@@ -1,0 +1,68 @@
+{
+ "test_accuracy": 0.9441176470588235,
+ "test_macro_f1": 0.9445431768646526,
+ "test_f1_ekonomi": 0.9026548672566371,
+ "test_f1_kultursanat": 0.970873786407767,
+ "test_f1_saglik": 0.9454545454545454,
+ "test_f1_siyaset": 0.9482758620689655,
+ "test_f1_spor": 1.0,
+ "test_f1_teknoloji": 0.9,
+ "test_karisiklik": [
+  [
+   51,
+   2,
+   0,
+   1,
+   0,
+   4
+  ],
+  [
+   0,
+   50,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   52,
+   0,
+   0,
+   3
+  ],
+  [
+   3,
+   0,
+   0,
+   55,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   59,
+   0
+  ],
+  [
+   0,
+   1,
+   2,
+   1,
+   0,
+   54
+  ]
+ ],
+ "n_test": 340,
+ "val_bitbit": 1,
+ "val_referans": "runs\\20261002-065643_baseline_ft_berturk_ttc_k32_s1\\metrics.json",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "val_macro_f1": 0.9583136696125621,
+ "valfs_macro_f1": 0.9583136696125621,
+ "val_accuracy": 0.9588235294117647,
+ "valfs_accuracy": 0.9588235294117647
+}

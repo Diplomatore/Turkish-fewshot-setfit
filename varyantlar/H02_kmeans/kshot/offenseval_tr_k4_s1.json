@@ -1,0 +1,66 @@
+{
+ "set": "offenseval_tr",
+ "k": 4,
+ "seed": 1,
+ "yontem": "kmeans_merkez_en_yakin_uye",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 40,
+ "gomme": {
+  "govde": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "sha": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu"
+ },
+ "kmeans": {
+  "n_clusters": 4,
+  "n_init": 10,
+  "random_state": 1
+ },
+ "sinif_sirasi": [
+  1,
+  0
+ ],
+ "ids_sinif": {
+  "1": [
+   "offtr-17111",
+   "offtr-43572",
+   "offtr-39741",
+   "offtr-18458"
+  ],
+  "0": [
+   "offtr-36560",
+   "offtr-32502",
+   "offtr-40603",
+   "offtr-32061"
+  ]
+ },
+ "ids": [
+  "offtr-17111",
+  "offtr-43572",
+  "offtr-39741",
+  "offtr-18458",
+  "offtr-36560",
+  "offtr-32502",
+  "offtr-40603",
+  "offtr-32061"
+ ],
+ "ebeveyn_ids": [
+  "offtr-45671",
+  "offtr-26732",
+  "offtr-17111",
+  "offtr-22927",
+  "offtr-28278",
+  "offtr-45614",
+  "offtr-45295",
+  "offtr-24870"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 7,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "1": 18.86062007,
+  "0": 21.09422663
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "set": "offenseval_tr",
+ "k": 8,
+ "seed": 4,
+ "yontem": "kmeans_merkez_en_yakin_uye",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 80,
+ "gomme": {
+  "govde": "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+  "sha": "7e10e2fbd7627fd0228eb2dbdc9e9da264442bbe",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu"
+ },
+ "secim_gomme": "emrecan@7e10e2fb",
+ "kmeans": {
+  "n_clusters": 8,
+  "n_init": 10,
+  "random_state": 4
+ },
+ "sinif_sirasi": [
+  1,
+  0
+ ],
+ "ids_sinif": {
+  "1": [
+   "offtr-36532",
+   "offtr-28784",
+   "offtr-45352",
+   "offtr-36865",
+   "offtr-46152",
+   "offtr-40787",
+   "offtr-27936",
+   "offtr-40317"
+  ],
+  "0": [
+   "offtr-34220",
+   "offtr-28267",
+   "offtr-26746",
+   "offtr-19726",
+   "offtr-39099",
+   "offtr-37396",
+   "offtr-44228",
+   "offtr-13380"
+  ]
+ },
+ "ids": [
+  "offtr-36532",
+  "offtr-28784",
+  "offtr-45352",
+  "offtr-36865",
+  "offtr-46152",
+  "offtr-40787",
+  "offtr-27936",
+  "offtr-40317",
+  "offtr-34220",
+  "offtr-28267",
+  "offtr-26746",
+  "offtr-19726",
+  "offtr-39099",
+  "offtr-37396",
+  "offtr-44228",
+  "offtr-13380"
+ ],
+ "ebeveyn_ids": [
+  "offtr-11130",
+  "offtr-34519",
+  "offtr-34046",
+  "offtr-36348",
+  "offtr-27716",
+  "offtr-13746",
+  "offtr-36532",
+  "offtr-30829",
+  "offtr-34884",
+  "offtr-28103",
+  "offtr-25804",
+  "offtr-26771",
+  "offtr-22146",
+  "offtr-28225",
+  "offtr-13592",
+  "offtr-19148"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 15,
+ "h02_ids": [
+  "offtr-36532",
+  "offtr-38946",
+  "offtr-38798",
+  "offtr-45352",
+  "offtr-35957",
+  "offtr-10053",
+  "offtr-36517",
+  "offtr-40787",
+  "offtr-10535",
+  "offtr-28343",
+  "offtr-33478",
+  "offtr-36247",
+  "offtr-27113",
+  "offtr-31972",
+  "offtr-31048",
+  "offtr-36479"
+ ],
+ "ayni_H02": false,
+ "ortak_H02": 3,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "1": 50.90028284,
+  "0": 55.10847442
+ }
+}

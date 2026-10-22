@@ -1,0 +1,369 @@
+{
+ "_aciklama": "ÖN-KAYIT (kart H06a: k-means seçim gömmesi mmpnet → emrecan@7e10e2fb (tek-model sistem); gövde emrecan (H04 ile aynı); hipotezler/H06a.md 'Beklenti dosyası taslağı'; kartta önerilen dosya adı kuyruk/k4-H06a.beklenti.json — kuyruk adı k4-t3-H06a olduğundan beklenti_kontrol.py'nin varsayılan yolu kuyruk/k4-t3-H06a.beklenti.json kullanıldı). Kuyruk başlatılmadan ÖNCE yazıldı, koşum sonrası değiştirilmez. Metrik valfs_macro_f1 (ön-kayıt madde 1), yön max. Ebeveyn H04 (H04_setfit_emrecan_h02sec_*; aynı (set,k,seed); run id'leri _ebeveyn_runlari). TEK kuyruk: aşama 1 ve 2 kapıları kuyruk.py --kademeli tarafından otomatik koşar; aşama 3 son aşama → şef elle `beklenti_kontrol.py --kok WS --kuyruk k4-t3-H06a --asama 3`. Ebeveyn-göreli kurallar (tavan, k=32 yön/teşhis) H04'nin ölçülmüş 5-seed hücre ortalamalarından mutlak sınırlara çevrildi; aşama 3'te k∈{2,8} hücreleri yalnız seed 2–4'ü görür → kısmi-seed tavan İHLAL'i teşhis edilir, karar kartın 50-üçlü Wilcoxon kuralı + 5-seed hücre tavanıyla (k4_karar.py). Kartın dizgi eşitlikleri (secim_sha256 = H02'ninki, secim_gomme = emrecan@7e10e2fb, secim_kural = kume_ici_rastgele, govde_moduller ∋ Normalize, govde_tokenizer = XLM-R) ikincil_aralik ile sınanamadığından sarmalayıcı bayraklara çevirir (secim_sha_H02_ayni, secim_gomme_emrecan, secim_kural_rastgele, govde_normalize, govde_sozluk). Kartın 'en az bir k≥4 hücresinde kshot_ayni_H02 = 0' maddesi koşum başına sınanamaz → seçim dosyalarından koşumdan ÖNCE doğrulandı (kontrol_cpu.py) ve koşum sonrası kshot_ayni_H02 alanından k4_karar öncesi okunur. ikincil_aralik metriği olmayan koşumu atlar: metrik_ayni_<ref> yalnız kontrol satırında, kume_uyesi yalnız varyant kipinde yazılır. Aşama 1'de yalnız duman ve kontrol satırının İKİSİNDE de anlamlı olan mekanik maddeler var (kontrol satırı ebeveyn gövdesi/öneksiz/ebeveyn seçimiyle koşar); kartın varyanta özgü maddeleri aşama 2/3'te. Kartta OLMAYAN karar kuralı eklenmedi (tanı alanı plasebo_metrik_ayni_<ebeveyn> yazılır, kural değildir).",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "asama": {
+  "3": {
+   "aciklama": "TAM — kalan 42 koşum (k∈{4,16,32} × 5 seed, k∈{2,8} × seed 2–4). Kuyruğun son aşaması → otomatik kapı YOK; şef elle koşar.",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 5
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k2",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: k=2: dengeli valfs'te (100/100) en kötü sabit tahmincinin makro-F1'i 0.333; altı = anti-öğrenme; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k2",
+     "alt": 0.0,
+     "ust": 0.576336,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_offe_k2 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.476336 (20261001-232945_H04_setfit_emrecan_h02sec_offe_k2_s0, 20261001-233254_H04_setfit_emrecan_h02sec_offe_k2_s1, 20261001-235858_H04_setfit_emrecan_h02sec_offe_k2_s2, 20261002-001600_H04_setfit_emrecan_h02sec_offe_k2_s3, 20261002-003128_H04_setfit_emrecan_h02sec_offe_k2_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06a seed'leri [2, 3, 4] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k4",
+     "alt": 0.443,
+     "ust": 0.8,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.500 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k4",
+     "alt": 0.0,
+     "ust": 0.655425,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_offe_k4 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.555425 (20261001-233613_H04_setfit_emrecan_h02sec_offe_k4_s0, 20261001-234701_H04_setfit_emrecan_h02sec_offe_k4_s1, 20261002-000027_H04_setfit_emrecan_h02sec_offe_k4_s2, 20261002-001720_H04_setfit_emrecan_h02sec_offe_k4_s3, 20261002-003252_H04_setfit_emrecan_h02sec_offe_k4_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k8",
+     "alt": 0.443,
+     "ust": 0.8,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.500 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k8",
+     "alt": 0.0,
+     "ust": 0.759542,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_offe_k8 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.659542 (20261001-233048_H04_setfit_emrecan_h02sec_offe_k8_s0, 20261001-233406_H04_setfit_emrecan_h02sec_offe_k8_s1, 20261002-000245_H04_setfit_emrecan_h02sec_offe_k8_s2, 20261002-001853_H04_setfit_emrecan_h02sec_offe_k8_s3, 20261002-003435_H04_setfit_emrecan_h02sec_offe_k8_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06a seed'leri [2, 3, 4] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k16",
+     "alt": 0.443,
+     "ust": 0.8,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.500 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k16",
+     "alt": 0.0,
+     "ust": 0.779923,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_offe_k16 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.679923 (20261001-233742_H04_setfit_emrecan_h02sec_offe_k16_s0, 20261001-234834_H04_setfit_emrecan_h02sec_offe_k16_s1, 20261002-000532_H04_setfit_emrecan_h02sec_offe_k16_s2, 20261002-002103_H04_setfit_emrecan_h02sec_offe_k16_s3, 20261002-003700_H04_setfit_emrecan_h02sec_offe_k16_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k32",
+     "alt": 0.443,
+     "ust": 0.8,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.500 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k32",
+     "alt": 0.0,
+     "ust": 0.843779,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_offe_k32 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.743779 (20261001-234051_H04_setfit_emrecan_h02sec_offe_k32_s0, 20261001-235209_H04_setfit_emrecan_h02sec_offe_k32_s1, 20261002-000902_H04_setfit_emrecan_h02sec_offe_k32_s2, 20261002-002453_H04_setfit_emrecan_h02sec_offe_k32_s3, 20261002-004024_H04_setfit_emrecan_h02sec_offe_k32_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_offe_k32",
+     "alt": 0.643779,
+     "ust": 1.0,
+     "kaynak": "YÖN/TEŞHİS (kart H06a, k=32): varyant − H04 ≥ −0.10 (daha büyük düşüş ≈ seçim hatası: sınıf etiketi karışması, yinelenen id, yanlış önbellek) → İHLAL = teşhis, ÖLDÜR değil. H04 5-seed ort 0.743779."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k2",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: k=2: dengeli valfs'te (100/100/100) en kötü sabit tahmincinin makro-F1'i 0.167; altı = anti-öğrenme; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k2",
+     "alt": 0.0,
+     "ust": 0.566917,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_tsat_k2 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.466917 (20261001-233025_H04_setfit_emrecan_h02sec_tsat_k2_s0, 20261001-233338_H04_setfit_emrecan_h02sec_tsat_k2_s1, 20261001-235944_H04_setfit_emrecan_h02sec_tsat_k2_s2, 20261002-001653_H04_setfit_emrecan_h02sec_tsat_k2_s3, 20261002-003222_H04_setfit_emrecan_h02sec_tsat_k2_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06a seed'leri [2, 3, 4] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k4",
+     "alt": 0.276,
+     "ust": 0.7,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.333 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k4",
+     "alt": 0.0,
+     "ust": 0.609792,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_tsat_k4 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.509792 (20261001-233703_H04_setfit_emrecan_h02sec_tsat_k4_s0, 20261001-234753_H04_setfit_emrecan_h02sec_tsat_k4_s1, 20261002-000143_H04_setfit_emrecan_h02sec_tsat_k4_s2, 20261002-001817_H04_setfit_emrecan_h02sec_tsat_k4_s3, 20261002-003356_H04_setfit_emrecan_h02sec_tsat_k4_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k8",
+     "alt": 0.276,
+     "ust": 0.7,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.333 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k8",
+     "alt": 0.0,
+     "ust": 0.659644,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_tsat_k8 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.559644 (20261001-233200_H04_setfit_emrecan_h02sec_tsat_k8_s0, 20261001-233518_H04_setfit_emrecan_h02sec_tsat_k8_s1, 20261002-000419_H04_setfit_emrecan_h02sec_tsat_k8_s2, 20261002-002006_H04_setfit_emrecan_h02sec_tsat_k8_s3, 20261002-003603_H04_setfit_emrecan_h02sec_tsat_k8_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06a seed'leri [2, 3, 4] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k16",
+     "alt": 0.276,
+     "ust": 0.7,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.333 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k16",
+     "alt": 0.0,
+     "ust": 0.726165,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_tsat_k16 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.626165 (20261001-233931_H04_setfit_emrecan_h02sec_tsat_k16_s0, 20261001-235030_H04_setfit_emrecan_h02sec_tsat_k16_s1, 20261002-000722_H04_setfit_emrecan_h02sec_tsat_k16_s2, 20261002-002318_H04_setfit_emrecan_h02sec_tsat_k16_s3, 20261002-003857_H04_setfit_emrecan_h02sec_tsat_k16_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k32",
+     "alt": 0.276,
+     "ust": 0.7,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.333 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06a beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k32",
+     "alt": 0.0,
+     "ust": 0.709363,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06a 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06a İNCELE eşiği Δ_ana > +5.0 puan: bu verideki en büyük seçim etkisi H02 +4.08 × ≈1.2) × 2): H06a hücre ort. − H04_setfit_emrecan_h02sec_tsat_k32 hücre ort. ≤ +0.10. H04 referansı = 5 seed'lik hücre ortalaması 0.609363 (20261001-234408_H04_setfit_emrecan_h02sec_tsat_k32_s0, 20261001-235601_H04_setfit_emrecan_h02sec_tsat_k32_s1, 20261002-001316_H04_setfit_emrecan_h02sec_tsat_k32_s2, 20261002-002902_H04_setfit_emrecan_h02sec_tsat_k32_s3, 20261002-004327_H04_setfit_emrecan_h02sec_tsat_k32_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06a_setfit_emrecan_emsec_tsat_k32",
+     "alt": 0.509363,
+     "ust": 1.0,
+     "kaynak": "YÖN/TEŞHİS (kart H06a, k=32): varyant − H04 ≥ −0.10 (daha büyük düşüş ≈ seçim hatası: sınıf etiketi karışması, yinelenen id, yanlış önbellek) → İHLAL = teşhis, ÖLDÜR değil. H04 5-seed ort 0.609363."
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "dondur_gomme",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 900
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_emrecan",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "plasebo_metrik_ayni_H04",
+     "alt": 0,
+     "ust": 0
+    }
+   ]
+  }
+ },
+ "_ebeveyn_runlari": {
+  "offenseval_tr_k2_s0": "20261001-232945_H04_setfit_emrecan_h02sec_offe_k2_s0",
+  "offenseval_tr_k2_s1": "20261001-233254_H04_setfit_emrecan_h02sec_offe_k2_s1",
+  "offenseval_tr_k2_s2": "20261001-235858_H04_setfit_emrecan_h02sec_offe_k2_s2",
+  "offenseval_tr_k2_s3": "20261002-001600_H04_setfit_emrecan_h02sec_offe_k2_s3",
+  "offenseval_tr_k2_s4": "20261002-003128_H04_setfit_emrecan_h02sec_offe_k2_s4",
+  "offenseval_tr_k4_s0": "20261001-233613_H04_setfit_emrecan_h02sec_offe_k4_s0",
+  "offenseval_tr_k4_s1": "20261001-234701_H04_setfit_emrecan_h02sec_offe_k4_s1",
+  "offenseval_tr_k4_s2": "20261002-000027_H04_setfit_emrecan_h02sec_offe_k4_s2",
+  "offenseval_tr_k4_s3": "20261002-001720_H04_setfit_emrecan_h02sec_offe_k4_s3",
+  "offenseval_tr_k4_s4": "20261002-003252_H04_setfit_emrecan_h02sec_offe_k4_s4",
+  "offenseval_tr_k8_s0": "20261001-233048_H04_setfit_emrecan_h02sec_offe_k8_s0",
+  "offenseval_tr_k8_s1": "20261001-233406_H04_setfit_emrecan_h02sec_offe_k8_s1",
+  "offenseval_tr_k8_s2": "20261002-000245_H04_setfit_emrecan_h02sec_offe_k8_s2",
+  "offenseval_tr_k8_s3": "20261002-001853_H04_setfit_emrecan_h02sec_offe_k8_s3",
+  "offenseval_tr_k8_s4": "20261002-003435_H04_setfit_emrecan_h02sec_offe_k8_s4",
+  "offenseval_tr_k16_s0": "20261001-233742_H04_setfit_emrecan_h02sec_offe_k16_s0",
+  "offenseval_tr_k16_s1": "20261001-234834_H04_setfit_emrecan_h02sec_offe_k16_s1",
+  "offenseval_tr_k16_s2": "20261002-000532_H04_setfit_emrecan_h02sec_offe_k16_s2",
+  "offenseval_tr_k16_s3": "20261002-002103_H04_setfit_emrecan_h02sec_offe_k16_s3",
+  "offenseval_tr_k16_s4": "20261002-003700_H04_setfit_emrecan_h02sec_offe_k16_s4",
+  "offenseval_tr_k32_s0": "20261001-234051_H04_setfit_emrecan_h02sec_offe_k32_s0",
+  "offenseval_tr_k32_s1": "20261001-235209_H04_setfit_emrecan_h02sec_offe_k32_s1",
+  "offenseval_tr_k32_s2": "20261002-000902_H04_setfit_emrecan_h02sec_offe_k32_s2",
+  "offenseval_tr_k32_s3": "20261002-002453_H04_setfit_emrecan_h02sec_offe_k32_s3",
+  "offenseval_tr_k32_s4": "20261002-004024_H04_setfit_emrecan_h02sec_offe_k32_s4",
+  "tsatweets_k2_s0": "20261001-233025_H04_setfit_emrecan_h02sec_tsat_k2_s0",
+  "tsatweets_k2_s1": "20261001-233338_H04_setfit_emrecan_h02sec_tsat_k2_s1",
+  "tsatweets_k2_s2": "20261001-235944_H04_setfit_emrecan_h02sec_tsat_k2_s2",
+  "tsatweets_k2_s3": "20261002-001653_H04_setfit_emrecan_h02sec_tsat_k2_s3",
+  "tsatweets_k2_s4": "20261002-003222_H04_setfit_emrecan_h02sec_tsat_k2_s4",
+  "tsatweets_k4_s0": "20261001-233703_H04_setfit_emrecan_h02sec_tsat_k4_s0",
+  "tsatweets_k4_s1": "20261001-234753_H04_setfit_emrecan_h02sec_tsat_k4_s1",
+  "tsatweets_k4_s2": "20261002-000143_H04_setfit_emrecan_h02sec_tsat_k4_s2",
+  "tsatweets_k4_s3": "20261002-001817_H04_setfit_emrecan_h02sec_tsat_k4_s3",
+  "tsatweets_k4_s4": "20261002-003356_H04_setfit_emrecan_h02sec_tsat_k4_s4",
+  "tsatweets_k8_s0": "20261001-233200_H04_setfit_emrecan_h02sec_tsat_k8_s0",
+  "tsatweets_k8_s1": "20261001-233518_H04_setfit_emrecan_h02sec_tsat_k8_s1",
+  "tsatweets_k8_s2": "20261002-000419_H04_setfit_emrecan_h02sec_tsat_k8_s2",
+  "tsatweets_k8_s3": "20261002-002006_H04_setfit_emrecan_h02sec_tsat_k8_s3",
+  "tsatweets_k8_s4": "20261002-003603_H04_setfit_emrecan_h02sec_tsat_k8_s4",
+  "tsatweets_k16_s0": "20261001-233931_H04_setfit_emrecan_h02sec_tsat_k16_s0",
+  "tsatweets_k16_s1": "20261001-235030_H04_setfit_emrecan_h02sec_tsat_k16_s1",
+  "tsatweets_k16_s2": "20261002-000722_H04_setfit_emrecan_h02sec_tsat_k16_s2",
+  "tsatweets_k16_s3": "20261002-002318_H04_setfit_emrecan_h02sec_tsat_k16_s3",
+  "tsatweets_k16_s4": "20261002-003857_H04_setfit_emrecan_h02sec_tsat_k16_s4",
+  "tsatweets_k32_s0": "20261001-234408_H04_setfit_emrecan_h02sec_tsat_k32_s0",
+  "tsatweets_k32_s1": "20261001-235601_H04_setfit_emrecan_h02sec_tsat_k32_s1",
+  "tsatweets_k32_s2": "20261002-001316_H04_setfit_emrecan_h02sec_tsat_k32_s2",
+  "tsatweets_k32_s3": "20261002-002902_H04_setfit_emrecan_h02sec_tsat_k32_s3",
+  "tsatweets_k32_s4": "20261002-004327_H04_setfit_emrecan_h02sec_tsat_k32_s4"
+ },
+ "_h04_hucre_ort_5seed": {
+  "H04_setfit_emrecan_h02sec_offe_k2": 0.476336,
+  "H04_setfit_emrecan_h02sec_offe_k4": 0.555425,
+  "H04_setfit_emrecan_h02sec_offe_k8": 0.659542,
+  "H04_setfit_emrecan_h02sec_offe_k16": 0.679923,
+  "H04_setfit_emrecan_h02sec_offe_k32": 0.743779,
+  "H04_setfit_emrecan_h02sec_tsat_k2": 0.466917,
+  "H04_setfit_emrecan_h02sec_tsat_k4": 0.509792,
+  "H04_setfit_emrecan_h02sec_tsat_k8": 0.559644,
+  "H04_setfit_emrecan_h02sec_tsat_k16": 0.626165,
+  "H04_setfit_emrecan_h02sec_tsat_k32": 0.609363
+ },
+ "_kontrol_referansi": {
+  "varyant": "kontrol_H06a_h02kshot_offe_k8",
+  "run": "20261001-233048_H04_setfit_emrecan_h02sec_offe_k8_s0",
+  "valfs_macro_f1": 0.637060187518903,
+  "val_macro_f1": 0.6477489567532229
+ },
+ "_secim_dosyalari_sha256": {
+  "offenseval_tr_k2_s0.json": "d102c9fce3f9b7e3868904b08bc996dde8af6fb60c2040eed4e728553e3c9087",
+  "offenseval_tr_k4_s0.json": "2d9a18efb45188f0177eaa041438aebdaa853454143ebf4280aa8f220d4f9540",
+  "offenseval_tr_k8_s0.json": "0c61cac6e81347c3d3349d8d7d1290ba18b1018156534a14ebc5f5e95e748c5e",
+  "offenseval_tr_k16_s0.json": "e3c7aa0ed9b3cf53b1006c5c0984940637c4bf04421aae45d20eda1f3bfdb0fa",
+  "offenseval_tr_k32_s0.json": "46518472eeceb69af689184e726a652a15ed27e58e12630fa260e12cf8897fb8",
+  "offenseval_tr_k2_s1.json": "ceb5d78e51a8917145ad18450e67550549ec3e04e5a9490dddaef34957371f32",
+  "offenseval_tr_k4_s1.json": "25e5393e7090128019955cdf26e67cb2dc740a20368320a1ee3325113e516183",
+  "offenseval_tr_k8_s1.json": "687a0e96c3c5acca8055bc860d8244fbe5d15e563728f3abb7865461ae41cd20",
+  "offenseval_tr_k16_s1.json": "a92fa3f1ccd4f55ab54ec5ba59fc8ba90f88f708ee999c05b860cf78ccb004e7",
+  "offenseval_tr_k32_s1.json": "11b07ea73ffd41bfdcd99106f6d8c353105df48442fa80ce20883114452c1740",
+  "offenseval_tr_k2_s2.json": "f6d498673180180841d3c1d1f7c8f0bbcb68d395ad4a4e925a12abe05017fd60",
+  "offenseval_tr_k4_s2.json": "a3b5b0250b39ea6f2365cd79e5f933e18ad508495463160077a53b371e360bfb",
+  "offenseval_tr_k8_s2.json": "5818e8575704f74da90b85e375f570bc05ab5fae89c51e0e5be50e73f66233f8",
+  "offenseval_tr_k16_s2.json": "0784ff03d78b54b52115513c0f26d01dc87e27bae4fe90105ab98b1c8dbe88ef",
+  "offenseval_tr_k32_s2.json": "6d605a335a0a9e4cb6e63fc0257a6c0875f1df6e791d969ab88f504f4a3cec3c",
+  "offenseval_tr_k2_s3.json": "829fc953c9f80418aea56aca7ad83e58607975cbf4fb431852421406f9568126",
+  "offenseval_tr_k4_s3.json": "d69f789e076a5921c95f70301734d467fb352395d08ba70e3bd93352269ead09",
+  "offenseval_tr_k8_s3.json": "d60cc29745801a98e62e8e5d21d422039c8b75fc9eb91f218a6db36f83eac7db",
+  "offenseval_tr_k16_s3.json": "5c1857e746497be02f53118df64cc2f3bedd4ab72b6de409d6cb312a0a56db41",
+  "offenseval_tr_k32_s3.json": "2093195f4587637aa4c3773aae7f52fcf1741bc63c1e23d3e51aa787e6e9bd6a",
+  "offenseval_tr_k2_s4.json": "d44fdcac5ded7e117387f068783f3158c1af1bc20b51dd9359522cc7c83ef28d",
+  "offenseval_tr_k4_s4.json": "6f3e819c0f5977b3e696f85f9d137f3d317d5ed287cfe99c336e571ccdb9bd63",
+  "offenseval_tr_k8_s4.json": "2be82ed1d05d1854e888b27d0ff64079671b3afa3fff272e46bf218ab201d958",
+  "offenseval_tr_k16_s4.json": "09f7986ac2ce577f5f5fc64952e97bcec1ce9942c90f364dab9732ed9d6f6add",
+  "offenseval_tr_k32_s4.json": "a3c24f50d3476889454d8cd3f8c31213c2e5dc5b9dc77779518d3f715604e29d",
+  "tsatweets_k2_s0.json": "1b126fcae54359f9808bff7e7c8e59b4cbef56af095abdc5c6393ee53e4a0a66",
+  "tsatweets_k4_s0.json": "c2760f6ec2499a1b4d9e3ef481dc636ada244f8c349a8130309af8fb6f6ecd29",
+  "tsatweets_k8_s0.json": "25b8298d93bf72d5eca9496a1aa398705f7c0835f06318353ca7504d788c556e",
+  "tsatweets_k16_s0.json": "43e5a67f4787a13927d5b84e57f0589d0001b7be3f07e2c10beb1efa99cc43c8",
+  "tsatweets_k32_s0.json": "11d725ff15b1786729d82b31882c876133066c5a2df8e64d7ede518897c7b7cb",
+  "tsatweets_k2_s1.json": "e686b1b52cc0bae3bdc890ad299e9a9dff9775494f3ebdb440c48eb4fe49cc32",
+  "tsatweets_k4_s1.json": "7aa7a0876f15b3acecf9b9334874bdb561442ccbd645a5f31392f0be26d9d137",
+  "tsatweets_k8_s1.json": "090e187c8ba76bff84088137a46a0f2b7641f2401f168df65706eb5fbf6bf9e4",
+  "tsatweets_k16_s1.json": "f0da93e4e9a1b524fc67db7f377ecd8ca45c04cb528c601f099c27886775e66a",
+  "tsatweets_k32_s1.json": "ecb138ad7d1be7d040698c6413f3e6da28326bbe9b52ff9282d491985ea7f8c8",
+  "tsatweets_k2_s2.json": "096cf11962d12c7cd7d2f91188ec9109306a277933f6e95b76e8516d333c0729",
+  "tsatweets_k4_s2.json": "4f53faa024ca1a6f6286d33564f72cc2c939619b8954a7e51a2a34839d2bc924",
+  "tsatweets_k8_s2.json": "c355514fc820bccd358bbafa97136b47f0039062181a9485dc1922886a4dc788",
+  "tsatweets_k16_s2.json": "a4d04249d71d06b14f53f1a1dbbc0b8b8bb66950688c8cbc0a01b98f9dda8912",
+  "tsatweets_k32_s2.json": "3e6087d2dcb1f78625d25be19bdab23086d82ca7e83f7af246c8997e24f13868",
+  "tsatweets_k2_s3.json": "501f86b9d8f5caf2c468f3548a05c62ad19fe3aebd1cee0b835f06fd3081b402",
+  "tsatweets_k4_s3.json": "3956de34c9f1759ca32dc724fc30ae501bdf42d571cc13e29e403a82c79100f4",
+  "tsatweets_k8_s3.json": "e35e48afc4b27319fd98526530f0f1fced107041380dba4dc8b0ac16fe5b4b93",
+  "tsatweets_k16_s3.json": "55a551e58f966a22b91dc449670272de9983c1455d5d768e6e87b28593759caf",
+  "tsatweets_k32_s3.json": "f7a2fab87e95eff35b5d04cce57bdf04d5578e1e2513e78318e41d444f608f11",
+  "tsatweets_k2_s4.json": "fcd422fbbc96583d48c04bd9d00962ec221cdd938489e8a62260868308f593f8",
+  "tsatweets_k4_s4.json": "9526e182dc497c8153faaacfc0d291de0f2d79b7ca9d31000105c0c949395c20",
+  "tsatweets_k8_s4.json": "7bc83aa88eaafc11297a71970f40fd1fb3be0a14c9ec83b9516dfb763093e32a",
+  "tsatweets_k16_s4.json": "9f1646fd246810d9f8cba18517d2dc00701a8e12500e1ea699da9d70dee63a06",
+  "tsatweets_k32_s4.json": "af08072389693b49860575606aa9c388e1ce2de94f33f36691fe94af78040a70"
+ },
+ "_kart": {
+  "dosya": "hipotezler/H06a.md",
+  "sha256": "5a1f6f0e98fb3f957a526dd0fb468c6984d5ee80d0f4bb4f1b12d5d534af9d9e"
+ },
+ "_yazildi": "2026-10-02T00:47:22",
+ "_tahmini_dk": 73.6,
+ "_ek_sef": "2026-10-02T00:47:30 şef: plasebo yakalayıcı (varyant val+valfs H04 ile bit-bit aynı → varyant devreye girmemiş) aşama 2/3'e eklendi; arıza dedektörü, karar eşiği değil; koşumdan ÖNCE (0 koşum).",
+ "_ek_sef_devam": "2026-10-02T02:25:58 şef: k4-t3-H06a aşama-2 kapısı İHLAL (OffE k=2 TAVAN, 2 seed ort 0.6105 vs H04 5-seed 0.4763) teşhis edildi: seed-eşleşik farklar +0.093/−0.011 (ort +0.041 < +0.10); H04 referansı çöken seed'leri (s2,s3) içeriyor; mekanik alanlar 8/8 temiz; kontrol satırı H04'ü bit-bit üretti. Kısmi-seed artefaktı (tur-1 emsalleri, günlük 19:31/20:26/21:00). Kod değişmedi; koşumlar deterministik (tekrar testi 02:04) → aşama 1–2 yeniden koşulmaz. Bu kuyruk yalnız kalan 42 aşama-3 satırıdır; beklenti = özgün dosyanın aşama-3 kuralları birebir. Kartın 5-seed hücre tavanı k4_karar.py'de."
+}

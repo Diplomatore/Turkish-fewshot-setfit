@@ -1,0 +1,24 @@
+{
+ "test_accuracy": 0.6181972789115646,
+ "test_macro_f1": 0.5779882945028281,
+ "test_f1_NOT": 0.7082521117608837,
+ "test_f1_OFF": 0.44772447724477243,
+ "test_karisiklik": [
+  [
+   1635,
+   1177
+  ],
+  [
+   170,
+   546
+  ]
+ ],
+ "n_test": 3528,
+ "val_bitbit": 1,
+ "val_referans": "runs\\20261001-050114_baseline_setfit_mmpnet_offe_k32_s4\\metrics.json",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "val_macro_f1": 0.588981988230668,
+ "valfs_macro_f1": 0.6572235104345197,
+ "val_accuracy": 0.6373660995589162,
+ "valfs_accuracy": 0.66
+}

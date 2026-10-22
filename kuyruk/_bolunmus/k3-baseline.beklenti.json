@@ -1,0 +1,406 @@
+{
+  "_aciklama": "ÖN-KAYIT. Türkçe baseline matrisi {SetFit+paraphrase-multilingual-mpnet, BERTurk FT} × ['offenseval_tr', 'tsatweets'] × k∈{2,4,8,16,32} × seed 0-4. Varyant adı = baseline_<yöntem>_<set>_k<k> (leaderboard.py yalnız varyant adına göre gruplar). Metrik: val (tam, test dağılımına yakın) makro-F1; seçim metriği valfs_macro_f1 ayrıca yazılır. Şans düzeyleri: offenseval_tr rastgele=0.4480 sabit-min=0.1619, tsatweets rastgele=0.3238 sabit-min=0.1295",
+  "metrik": "val_macro_f1",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — her yöntemden 1 kısaltılmış koşum (kuyruğun ilk seti, k=2)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı gereği [0,1]"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 900
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — TAM PROTOKOL, bütün kollar (2 yöntem × setler), k∈{2 (en zor), 8}, seed 0-1; bu koşumlar aşama 3 matrisinin parçasıdır",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_offe_k2",
+          "alt": 0.1619,
+          "ust": 0.8,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i 0.1619 (val'den türetildi; altı = anti-öğrenme/etiket kayması). k=2'de (sınıf başına 2 örnek) bilgisiz ama yanlı bir sınıflandırıcı dengesiz val'de tek-biçimli şansın altına meşru olarak düşebilir (türetme: OffensEval'de %70 OFF yanlılığı → makro-F1 0.37 < şans 0.448), bu yüzden k=2'de şans şartı konmadı; şans şartı k≥4'te; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_offe_k2",
+          "alt": 0.1619,
+          "ust": 0.8,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_offe_k8",
+          "alt": 0.379,
+          "ust": 0.8,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.4480 (val dağılımından türetildi) − seed marjı 2σ/√n=0.069 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=2); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_offe_k8",
+          "alt": 0.1619,
+          "ust": 0.8,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_tsat_k2",
+          "alt": 0.1295,
+          "ust": 0.7,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i 0.1295 (val'den türetildi; altı = anti-öğrenme/etiket kayması). k=2'de (sınıf başına 2 örnek) bilgisiz ama yanlı bir sınıflandırıcı dengesiz val'de tek-biçimli şansın altına meşru olarak düşebilir (türetme: OffensEval'de %70 OFF yanlılığı → makro-F1 0.37 < şans 0.448), bu yüzden k=2'de şans şartı konmadı; şans şartı k≥4'te; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_tsat_k2",
+          "alt": 0.1295,
+          "ust": 0.7,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_tsat_k8",
+          "alt": 0.2548,
+          "ust": 0.7,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.3238 (val dağılımından türetildi) − seed marjı 2σ/√n=0.069 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=2); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_tsat_k8",
+          "alt": 0.1295,
+          "ust": 0.7,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_offe_k2",
+          "referans": "baseline_setfit_mmpnet_offe_k2",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_offe_k8",
+          "referans": "baseline_setfit_mmpnet_offe_k8",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_setfit_mmpnet_offe_k8",
+          "referans": "baseline_ft_berturk_offe_k8",
+          "en_cok": 0.3,
+          "kaynak": "literatur-cipa §5 'Genel': SetFit−FT farkı >+30 puan → teşhis (Tab.2 N=8 set başına en büyük fark ≈+30: CR +29.7, AmazonCF +31.1 MCC); k=2'de FT çöküşü beklendiğinden yalnız k=8'de uygulanır"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_tsat_k2",
+          "referans": "baseline_setfit_mmpnet_tsat_k2",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_tsat_k8",
+          "referans": "baseline_setfit_mmpnet_tsat_k8",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_setfit_mmpnet_tsat_k8",
+          "referans": "baseline_ft_berturk_tsat_k8",
+          "en_cok": 0.3,
+          "kaynak": "literatur-cipa §5 'Genel': SetFit−FT farkı >+30 puan → teşhis (Tab.2 N=8 set başına en büyük fark ≈+30: CR +29.7, AmazonCF +31.1 MCC); k=2'de FT çöküşü beklendiğinden yalnız k=8'de uygulanır"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "valfs_macro_f1",
+          "alt": 0.0,
+          "ust": 1.0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_accuracy",
+          "alt": 0.0,
+          "ust": 1.0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 900
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "gpu_tasma",
+          "alt": 0,
+          "ust": 0
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — kalan hücreler (toplam 100 koşum); son aşama kuyrukta kapılanmaz, kurallar şefin elle beklenti_kontrol.py koşumu içindir",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_offe_k2",
+          "alt": 0.1619,
+          "ust": 0.8,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i 0.1619 (val'den türetildi; altı = anti-öğrenme/etiket kayması). k=2'de (sınıf başına 2 örnek) bilgisiz ama yanlı bir sınıflandırıcı dengesiz val'de tek-biçimli şansın altına meşru olarak düşebilir (türetme: OffensEval'de %70 OFF yanlılığı → makro-F1 0.37 < şans 0.448), bu yüzden k=2'de şans şartı konmadı; şans şartı k≥4'te; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_offe_k2",
+          "alt": 0.1619,
+          "ust": 0.8,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_offe_k4",
+          "alt": 0.391,
+          "ust": 0.8,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.4480 (val dağılımından türetildi) − seed marjı 2σ/√n=0.057 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_offe_k4",
+          "alt": 0.1619,
+          "ust": 0.8,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_offe_k8",
+          "alt": 0.391,
+          "ust": 0.8,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.4480 (val dağılımından türetildi) − seed marjı 2σ/√n=0.057 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_offe_k8",
+          "alt": 0.1619,
+          "ust": 0.8,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_offe_k16",
+          "alt": 0.391,
+          "ust": 0.8,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.4480 (val dağılımından türetildi) − seed marjı 2σ/√n=0.057 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_offe_k16",
+          "alt": 0.391,
+          "ust": 0.8,
+          "kaynak": "alt: şans düzeyi 0.4480 − marj 0.057 (k≥16'da FT şans üstü beklenir: Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 FineTune N=64 tüm setlerde şans üstü); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_offe_k32",
+          "alt": 0.391,
+          "ust": 0.8,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.4480 (val dağılımından türetildi) − seed marjı 2σ/√n=0.057 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_offe_k32",
+          "alt": 0.391,
+          "ust": 0.8,
+          "kaynak": "alt: şans düzeyi 0.4480 − marj 0.057 (k≥16'da FT şans üstü beklenir: Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 FineTune N=64 tüm setlerde şans üstü); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_tsat_k2",
+          "alt": 0.1295,
+          "ust": 0.7,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i 0.1295 (val'den türetildi; altı = anti-öğrenme/etiket kayması). k=2'de (sınıf başına 2 örnek) bilgisiz ama yanlı bir sınıflandırıcı dengesiz val'de tek-biçimli şansın altına meşru olarak düşebilir (türetme: OffensEval'de %70 OFF yanlılığı → makro-F1 0.37 < şans 0.448), bu yüzden k=2'de şans şartı konmadı; şans şartı k≥4'te; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_tsat_k2",
+          "alt": 0.1295,
+          "ust": 0.7,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_tsat_k4",
+          "alt": 0.2668,
+          "ust": 0.7,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.3238 (val dağılımından türetildi) − seed marjı 2σ/√n=0.057 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_tsat_k4",
+          "alt": 0.1295,
+          "ust": 0.7,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_tsat_k8",
+          "alt": 0.2668,
+          "ust": 0.7,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.3238 (val dağılımından türetildi) − seed marjı 2σ/√n=0.057 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_tsat_k8",
+          "alt": 0.1295,
+          "ust": 0.7,
+          "kaynak": "alt: en kötü sabit tahmincinin makro-F1'i (val'den türetildi) — k≤8'de BERTurk FT tek-sınıf çöküşü literatürde sık (Dodge 2020; Mosbach 2021; Tunstall Tab.2 FineTune std'leri), bu yüzden şans şartı konmadı; altı = anti-öğrenme/etiket kayması; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_tsat_k16",
+          "alt": 0.2668,
+          "ust": 0.7,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.3238 (val dağılımından türetildi) − seed marjı 2σ/√n=0.057 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_tsat_k16",
+          "alt": 0.2668,
+          "ust": 0.7,
+          "kaynak": "alt: şans düzeyi 0.3238 − marj 0.057 (k≥16'da FT şans üstü beklenir: Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 FineTune N=64 tüm setlerde şans üstü); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit_mmpnet_tsat_k32",
+          "alt": 0.2668,
+          "ust": 0.7,
+          "kaynak": "alt: tek-biçimli rastgele tahminin makro-F1'i 0.3238 (val dağılımından türetildi) − seed marjı 2σ/√n=0.057 (σ=0.049, Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std; n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_ft_berturk_tsat_k32",
+          "alt": 0.2668,
+          "ust": 0.7,
+          "kaynak": "alt: şans düzeyi 0.3238 − marj 0.057 (k≥16'da FT şans üstü beklenir: Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 FineTune N=64 tüm setlerde şans üstü); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_offe_k2",
+          "referans": "baseline_setfit_mmpnet_offe_k2",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_offe_k4",
+          "referans": "baseline_setfit_mmpnet_offe_k4",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_offe_k8",
+          "referans": "baseline_setfit_mmpnet_offe_k8",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_setfit_mmpnet_offe_k8",
+          "referans": "baseline_ft_berturk_offe_k8",
+          "en_cok": 0.3,
+          "kaynak": "literatur-cipa §5 'Genel': SetFit−FT farkı >+30 puan → teşhis (Tab.2 N=8 set başına en büyük fark ≈+30: CR +29.7, AmazonCF +31.1 MCC); k=2'de FT çöküşü beklendiğinden yalnız k=8'de uygulanır"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_tsat_k2",
+          "referans": "baseline_setfit_mmpnet_tsat_k2",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_tsat_k4",
+          "referans": "baseline_setfit_mmpnet_tsat_k4",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_ft_berturk_tsat_k8",
+          "referans": "baseline_setfit_mmpnet_tsat_k8",
+          "en_cok": 0.1,
+          "kaynak": "literatur-cipa §5 'Genel': k≤8'de BERTurk-FT'nin SetFit'i >+10 puan geçmesi literatürdeki yönle çelişir (Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2: SetFit−FineTune N=8 ort. +19.3)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "baseline_setfit_mmpnet_tsat_k8",
+          "referans": "baseline_ft_berturk_tsat_k8",
+          "en_cok": 0.3,
+          "kaynak": "literatur-cipa §5 'Genel': SetFit−FT farkı >+30 puan → teşhis (Tab.2 N=8 set başına en büyük fark ≈+30: CR +29.7, AmazonCF +31.1 MCC); k=2'de FT çöküşü beklendiğinden yalnız k=8'de uygulanır"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "valfs_macro_f1",
+          "alt": 0.0,
+          "ust": 1.0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_accuracy",
+          "alt": 0.0,
+          "ust": 1.0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 900
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "gpu_tasma",
+          "alt": 0,
+          "ust": 0
+        }
+      ]
+    }
+  },
+  "_yazildi": "2026-10-01T01:57:22"
+}

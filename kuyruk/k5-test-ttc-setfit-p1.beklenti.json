@@ -1,0 +1,268 @@
+{
+ "_aciklama": "ÖN-KAYIT (K5 TEST, konu.md ÖN-KAYIT madde 4 + tarihli ek 2026-10-02 'Karar 2: A'; rakip SetFit mmpnet, TTC-3600, seed 0–2). Kuyruk başlatılmadan ÖNCE yazıldı; koşum sonrası değiştirilmez. YALNIZ MEKANİK/VAL KURALLARI: sonlu, min_kosum, kisaltilmis=0, gpu_tasma=0 ve her varyant için valfs_macro_f1'in val referansına EŞİTLİĞİ (alt = ust = o aşamadaki seed'lerin referans koşum değerlerinin statistics.mean ortalaması — beklenti_kontrol aynı tam-kesir ortalamayı hesaplar). Koşum-düzeyi bit-bit denetim (val/valfs makro-F1 + doğruluk, ==) rakip_kos.py --k5-test içindedir: fark → k5_test_RED.json + rc=98, test değerlendirilmez (kosum.py'nin rc=98 'zaman' koduyla aynı sayı → ayırt etmek için k5_test_RED.json'a bakılır). TEST METRİĞİ HAKKINDA HİÇBİR KURAL YOKTUR; test skoru bu kapıda okunmaz (metrics_test.json ayrı dosyadır, beklenti_kontrol yalnız .done/metrics.json okur). Aşama 1 ve 2 kapıları kuyruk.py --kademeli ile otomatik; aşama 3 son aşama → şef elle `beklenti_kontrol.py --kok WS --kuyruk k5-test-ttc-setfit-p1 --asama 3`.",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN-YERİNE (tam protokol, her yöntemden bir satır; test kipi zincirinin uçtan uca kanıtı) — 1 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_ttc_k2",
+     "alt": 0.5829428538673702,
+     "ust": 0.5829428538673702,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261002-033750_baseline_setfit_mmpnet_ttc_k2_s0 valfs_macro_f1 (seed 0; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ (birkaç satır; ızgaranın parçası) — 2 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 2
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_ttc_k2",
+     "alt": 0.8128792909212678,
+     "ust": 0.8128792909212678,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261002-035631_baseline_setfit_mmpnet_ttc_k2_s1 valfs_macro_f1 (seed 1; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_ttc_k8",
+     "alt": 0.9142632387407158,
+     "ust": 0.9142632387407158,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261002-040100_baseline_setfit_mmpnet_ttc_k8_s1 valfs_macro_f1 (seed 1; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM (kalan satırlar; ızgaranın parçası) — 12 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 12
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_ttc_k4",
+     "alt": 0.86540952982355,
+     "ust": 0.86540952982355,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261002-041544_baseline_setfit_mmpnet_ttc_k4_s0, 20261002-054553_baseline_setfit_mmpnet_ttc_k4_s1, 20261002-071854_baseline_setfit_mmpnet_ttc_k4_s2 valfs_macro_f1 (seed 0,1,2; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_ttc_k8",
+     "alt": 0.9015112593689991,
+     "ust": 0.9015112593689991,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261002-034212_baseline_setfit_mmpnet_ttc_k8_s0, 20261002-072625_baseline_setfit_mmpnet_ttc_k8_s2 valfs_macro_f1 (seed 0,2; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_ttc_k16",
+     "alt": 0.9176364472522501,
+     "ust": 0.9176364472522501,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261002-042344_baseline_setfit_mmpnet_ttc_k16_s0, 20261002-055336_baseline_setfit_mmpnet_ttc_k16_s1, 20261002-074034_baseline_setfit_mmpnet_ttc_k16_s2 valfs_macro_f1 (seed 0,1,2; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_ttc_k32",
+     "alt": 0.9309376479145024,
+     "ust": 0.9309376479145024,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261002-045156_baseline_setfit_mmpnet_ttc_k32_s0, 20261002-062056_baseline_setfit_mmpnet_ttc_k32_s1, 20261002-080839_baseline_setfit_mmpnet_ttc_k32_s2 valfs_macro_f1 (seed 0,1,2; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_ttc_k2",
+     "alt": 0.8212029467751566,
+     "ust": 0.8212029467751566,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261002-071430_baseline_setfit_mmpnet_ttc_k2_s2 valfs_macro_f1 (seed 2; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    }
+   ]
+  }
+ },
+ "_referans_esleme": [
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k2",
+   "seed": 0,
+   "asama": 1,
+   "referans_run": "20261002-033750_baseline_setfit_mmpnet_ttc_k2_s0",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k2",
+   "seed": 1,
+   "asama": 2,
+   "referans_run": "20261002-035631_baseline_setfit_mmpnet_ttc_k2_s1",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k8",
+   "seed": 1,
+   "asama": 2,
+   "referans_run": "20261002-040100_baseline_setfit_mmpnet_ttc_k8_s1",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k4",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-041544_baseline_setfit_mmpnet_ttc_k4_s0",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k8",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-034212_baseline_setfit_mmpnet_ttc_k8_s0",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k16",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-042344_baseline_setfit_mmpnet_ttc_k16_s0",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k32",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-045156_baseline_setfit_mmpnet_ttc_k32_s0",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k4",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-054553_baseline_setfit_mmpnet_ttc_k4_s1",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k16",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-055336_baseline_setfit_mmpnet_ttc_k16_s1",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k32",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-062056_baseline_setfit_mmpnet_ttc_k32_s1",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k2",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-071430_baseline_setfit_mmpnet_ttc_k2_s2",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k4",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-071854_baseline_setfit_mmpnet_ttc_k4_s2",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k8",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-072625_baseline_setfit_mmpnet_ttc_k8_s2",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k16",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-074034_baseline_setfit_mmpnet_ttc_k16_s2",
+   "referans_kuyruk": "k3-baseline-ttc"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_ttc_k32",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-080839_baseline_setfit_mmpnet_ttc_k32_s2",
+   "referans_kuyruk": "k3-baseline-ttc"
+  }
+ ],
+ "_kod_sha256": {
+  "scripts/rakip_kos.py": "0f7b5bee037b877f52902bad030c3310be543612e3b6e0134d6dd4ecec052339"
+ },
+ "_onkayit": {
+  "dosya": "konu.md",
+  "sha256": "48dc36a68257748fc902e0dbab8ccd4ed0a4108a392f96accd08fcee146e98b6",
+  "madde": "ÖN-KAYIT madde 4 + TARİHLİ EK 2026-10-02 (Karar 2: A)"
+ },
+ "_test_kilidi": "sonuclar/test-kilidi.json bu üretici tarafından YAZILMADI/OKUNMADI; açmak şefin işidir (rakip_kos eğitimden önce denetler).",
+ "_yazildi": "2026-10-02T22:20:02",
+ "_tahmin": {
+  "kuyruk": "k5-test-ttc-setfit-p1",
+  "satir": 15,
+  "asama": {
+   "1": 1,
+   "2": 2,
+   "3": 12
+  },
+  "tahmini_sa": 3.6,
+  "ref_duvar_sa": 3.57,
+  "ref_toplam_sure_sa": 3.51,
+  "test_ek_sa": 0.03,
+  "zaman_siniri_toplam_sa": 11.5,
+  "min_zaman_payi_kat": 2.9,
+  "kaynak": "referans koşumların .done sure_sn (duvar) + test ek süresi ≈ (toplam_sure_sn − egitim_sure_sn) × n_test/(n_val+n_valfs) (data/data_manifest.md boyutları; muhafazakâr)"
+ }
+}

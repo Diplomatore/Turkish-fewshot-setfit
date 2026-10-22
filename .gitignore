@@ -1,0 +1,40 @@
+# Python / ortam
+__pycache__/
+*.py[cod]
+.venv/
+env/.venv*/
+.ipynb_checkpoints/
+
+# Veri: yeniden dağıtılmaz — yalnız aşağıdaki meta dosyalar depoda
+data/*
+!data/README.md
+!data/data_manifest.md
+!data/data_manifest.json
+!data/_tablolar.md
+!data/splits/
+!data/raw/
+data/raw/*
+!data/raw/raw_lock.json
+
+# Gömme önbellekleri (cache/*.meta.json depoda kalır)
+*.npz
+
+# Ham koşum çıktıları (küçük kanıt dosyaları depoda; tahminler/loglar/ağırlıklar değil)
+runs/**/preds_*.jsonl
+runs/**/stdout.log
+runs/**/progress.json
+runs/**/.heartbeat
+runs/**/.pid
+runs/**/ckpt/
+runs/BILDIRIM.log
+runs/kuyruklar/*.log
+*.log
+
+# Rakip kodu (pinli commit'ten klonlanır, depoya kopyalanmaz)
+rakip/setfit/
+
+# Model ağırlıkları
+*.pt
+*.pth
+*.ckpt
+*.safetensors

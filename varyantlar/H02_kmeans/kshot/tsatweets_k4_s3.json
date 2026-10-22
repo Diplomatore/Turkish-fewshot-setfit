@@ -1,0 +1,82 @@
+{
+ "set": "tsatweets",
+ "k": 4,
+ "seed": 3,
+ "yontem": "kmeans_merkez_en_yakin_uye",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 40,
+ "gomme": {
+  "govde": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "sha": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu"
+ },
+ "kmeans": {
+  "n_clusters": 4,
+  "n_init": 10,
+  "random_state": 3
+ },
+ "sinif_sirasi": [
+  0,
+  1,
+  2
+ ],
+ "ids_sinif": {
+  "0": [
+   "tsat-negative-2405",
+   "tsat-negative-2420",
+   "tsat-negative-1227",
+   "tsat-negative-1552"
+  ],
+  "1": [
+   "tsat-notr-0841",
+   "tsat-notr-1429",
+   "tsat-notr-0732",
+   "tsat-notr-1114"
+  ],
+  "2": [
+   "tsat-positive-0838",
+   "tsat-positive-0821",
+   "tsat-positive-0867",
+   "tsat-positive-1488"
+  ]
+ },
+ "ids": [
+  "tsat-negative-2405",
+  "tsat-negative-2420",
+  "tsat-negative-1227",
+  "tsat-negative-1552",
+  "tsat-notr-0841",
+  "tsat-notr-1429",
+  "tsat-notr-0732",
+  "tsat-notr-1114",
+  "tsat-positive-0838",
+  "tsat-positive-0821",
+  "tsat-positive-0867",
+  "tsat-positive-1488"
+ ],
+ "ebeveyn_ids": [
+  "tsat-negative-2532",
+  "tsat-negative-2405",
+  "tsat-negative-0948",
+  "tsat-negative-2684",
+  "tsat-notr-0404",
+  "tsat-notr-0841",
+  "tsat-notr-0418",
+  "tsat-notr-1347",
+  "tsat-positive-1145",
+  "tsat-positive-1129",
+  "tsat-positive-0730",
+  "tsat-positive-0728"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 10,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "0": 21.76093235,
+  "1": 22.53649854,
+  "2": 21.54479868
+ }
+}

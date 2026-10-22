@@ -1,0 +1,17 @@
+{
+ "1_kilit_yok": "(1, ['HATA: test kilidi kapalı (sonuclar/test-kilidi.json yok ya da acik≠true)'])",
+ "2_kilit_kapali": "(1, ['HATA: test kilidi kapalı (sonuclar/test-kilidi.json yok ya da acik≠true)'])",
+ "3_referans_yok": "(1, ['HATA: --k5-test için --val-referans <val koşumu metrics.json> zorunlu'])",
+ "4_referans_uyumsuz": "(1, ['HATA: --val-referans (set, k, seed) bu koşumla uyuşmuyor'])",
+ "5_kisaltilmis": "(1, ['HATA: --k5-test yalnız Türkçe k-shot, kısaltılmamış koşumlarda'])",
+ "6_tam": "(0, ['100%|██████████| 40/40 [00:42<00:00,  1.05s/it]'])",
+ "6_val_bitbit": "True",
+ "6_sahte_test_eq_valfs": "(True, True)",
+ "6_metrics_json_test_anahtari_yok": "True",
+ "7_bozuk_ref": "(98, ['100%|██████████| 40/40 [00:42<00:00,  1.07s/it]'])",
+ "7_metrics_test_yok": "True",
+ "7_RED_var": "True",
+ "8_bayraksiz": "(0, ['100%|██████████| 40/40 [00:42<00:00,  1.07s/it]'])",
+ "8_val_bitbit": "True",
+ "8_metrics_test_yok": "True"
+}

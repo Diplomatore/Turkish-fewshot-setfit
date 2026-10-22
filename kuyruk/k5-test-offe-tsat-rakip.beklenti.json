@@ -1,0 +1,1003 @@
+{
+ "_aciklama": "ÖN-KAYIT (K5 TEST, konu.md ÖN-KAYIT madde 4 + tarihli ek 2026-10-02 'Karar 2: A'; rakipler (SetFit mmpnet + FT BERTurk), OffensEval-TR + TSATweets). Kuyruk başlatılmadan ÖNCE yazıldı; koşum sonrası değiştirilmez. YALNIZ MEKANİK/VAL KURALLARI: sonlu, min_kosum, kisaltilmis=0, gpu_tasma=0 ve her varyant için valfs_macro_f1'in val referansına EŞİTLİĞİ (alt = ust = o aşamadaki seed'lerin referans koşum değerlerinin statistics.mean ortalaması — beklenti_kontrol aynı tam-kesir ortalamayı hesaplar). Koşum-düzeyi bit-bit denetim (val/valfs makro-F1 + doğruluk, ==) rakip_kos.py --k5-test içindedir: fark → k5_test_RED.json + rc=98, test değerlendirilmez (kosum.py'nin rc=98 'zaman' koduyla aynı sayı → ayırt etmek için k5_test_RED.json'a bakılır). TEST METRİĞİ HAKKINDA HİÇBİR KURAL YOKTUR; test skoru bu kapıda okunmaz (metrics_test.json ayrı dosyadır, beklenti_kontrol yalnız .done/metrics.json okur). Aşama 1 ve 2 kapıları kuyruk.py --kademeli ile otomatik; aşama 3 son aşama → şef elle `beklenti_kontrol.py --kok WS --kuyruk k5-test-offe-tsat-rakip --asama 3`.",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN-YERİNE (tam protokol, her yöntemden bir satır; test kipi zincirinin uçtan uca kanıtı) — 2 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 2
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_offe_k2",
+     "alt": 0.5738636363636364,
+     "ust": 0.5738636363636364,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-022203_baseline_setfit_mmpnet_offe_k2_s0 valfs_macro_f1 (seed 0; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_offe_k2",
+     "alt": 0.5334201388888888,
+     "ust": 0.5334201388888888,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-022254_baseline_ft_berturk_offe_k2_s0 valfs_macro_f1 (seed 0; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ (birkaç satır; ızgaranın parçası) — 6 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 6
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_tsat_k2",
+     "alt": 0.37421632295055757,
+     "ust": 0.37421632295055757,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-022353_baseline_setfit_mmpnet_tsat_k2_s0 valfs_macro_f1 (seed 0; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_tsat_k2",
+     "alt": 0.31051129772015257,
+     "ust": 0.31051129772015257,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-022423_baseline_ft_berturk_tsat_k2_s0 valfs_macro_f1 (seed 0; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_offe_k8",
+     "alt": 0.6583257964023717,
+     "ust": 0.6583257964023717,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023224_baseline_setfit_mmpnet_offe_k8_s1 valfs_macro_f1 (seed 1; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_offe_k8",
+     "alt": 0.5803736191511413,
+     "ust": 0.5803736191511413,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023345_baseline_ft_berturk_offe_k8_s1 valfs_macro_f1 (seed 1; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_tsat_k8",
+     "alt": 0.40727137244550177,
+     "ust": 0.40727137244550177,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023509_baseline_setfit_mmpnet_tsat_k8_s1 valfs_macro_f1 (seed 1; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_tsat_k8",
+     "alt": 0.391308435154589,
+     "ust": 0.391308435154589,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023609_baseline_ft_berturk_tsat_k8_s1 valfs_macro_f1 (seed 1; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM (kalan satırlar; ızgaranın parçası) — 92 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 92
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_offe_k4",
+     "alt": 0.5690602694656778,
+     "ust": 0.5690602694656778,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023714_baseline_setfit_mmpnet_offe_k4_s0, 20261001-030437_baseline_setfit_mmpnet_offe_k4_s1, 20261001-033341_baseline_setfit_mmpnet_offe_k4_s2, 20261001-040709_baseline_setfit_mmpnet_offe_k4_s3, 20261001-044348_baseline_setfit_mmpnet_offe_k4_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_offe_k4",
+     "alt": 0.5269091846852444,
+     "ust": 0.5269091846852444,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023816_baseline_ft_berturk_offe_k4_s0, 20261001-030538_baseline_ft_berturk_offe_k4_s1, 20261001-033436_baseline_ft_berturk_offe_k4_s2, 20261001-040811_baseline_ft_berturk_offe_k4_s3, 20261001-044454_baseline_ft_berturk_offe_k4_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_tsat_k4",
+     "alt": 0.40797633526102406,
+     "ust": 0.40797633526102406,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023926_baseline_setfit_mmpnet_tsat_k4_s0, 20261001-030649_baseline_setfit_mmpnet_tsat_k4_s1, 20261001-033543_baseline_setfit_mmpnet_tsat_k4_s2, 20261001-040919_baseline_setfit_mmpnet_tsat_k4_s3, 20261001-044605_baseline_setfit_mmpnet_tsat_k4_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_tsat_k4",
+     "alt": 0.3712761291893531,
+     "ust": 0.3712761291893531,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-024006_baseline_ft_berturk_tsat_k4_s0, 20261001-030726_baseline_ft_berturk_tsat_k4_s1, 20261001-033622_baseline_ft_berturk_tsat_k4_s2, 20261001-040957_baseline_ft_berturk_tsat_k4_s3, 20261001-044645_baseline_ft_berturk_tsat_k4_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_offe_k8",
+     "alt": 0.6191404397536386,
+     "ust": 0.6191404397536386,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-022457_baseline_setfit_mmpnet_offe_k8_s0, 20261001-033703_baseline_setfit_mmpnet_offe_k8_s2, 20261001-041039_baseline_setfit_mmpnet_offe_k8_s3, 20261001-044726_baseline_setfit_mmpnet_offe_k8_s4 valfs_macro_f1 (seed 0,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_offe_k8",
+     "alt": 0.5415578287061301,
+     "ust": 0.5415578287061301,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-022618_baseline_ft_berturk_offe_k8_s0, 20261001-033831_baseline_ft_berturk_offe_k8_s2, 20261001-041200_baseline_ft_berturk_offe_k8_s3, 20261001-044905_baseline_ft_berturk_offe_k8_s4 valfs_macro_f1 (seed 0,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_tsat_k8",
+     "alt": 0.5166138819359678,
+     "ust": 0.5166138819359678,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-022743_baseline_setfit_mmpnet_tsat_k8_s0, 20261001-034000_baseline_setfit_mmpnet_tsat_k8_s2, 20261001-041325_baseline_setfit_mmpnet_tsat_k8_s3, 20261001-045037_baseline_setfit_mmpnet_tsat_k8_s4 valfs_macro_f1 (seed 0,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_tsat_k8",
+     "alt": 0.4297857235734591,
+     "ust": 0.4297857235734591,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-022839_baseline_ft_berturk_tsat_k8_s0, 20261001-034104_baseline_ft_berturk_tsat_k8_s2, 20261001-041422_baseline_ft_berturk_tsat_k8_s3, 20261001-045136_baseline_ft_berturk_tsat_k8_s4 valfs_macro_f1 (seed 0,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_offe_k16",
+     "alt": 0.6247217916207123,
+     "ust": 0.6247217916207123,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-024048_baseline_setfit_mmpnet_offe_k16_s0, 20261001-030807_baseline_setfit_mmpnet_offe_k16_s1, 20261001-034207_baseline_setfit_mmpnet_offe_k16_s2, 20261001-041525_baseline_setfit_mmpnet_offe_k16_s3, 20261001-045239_baseline_setfit_mmpnet_offe_k16_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_offe_k16",
+     "alt": 0.5950566847672392,
+     "ust": 0.5950566847672392,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-024255_baseline_ft_berturk_offe_k16_s0, 20261001-031014_baseline_ft_berturk_offe_k16_s1, 20261001-034431_baseline_ft_berturk_offe_k16_s2, 20261001-041746_baseline_ft_berturk_offe_k16_s3, 20261001-045513_baseline_ft_berturk_offe_k16_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_tsat_k16",
+     "alt": 0.5238068360755117,
+     "ust": 0.5238068360755117,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-024513_baseline_setfit_mmpnet_tsat_k16_s0, 20261001-031223_baseline_setfit_mmpnet_tsat_k16_s1, 20261001-034642_baseline_setfit_mmpnet_tsat_k16_s2, 20261001-042329_baseline_setfit_mmpnet_tsat_k16_s3, 20261001-045736_baseline_setfit_mmpnet_tsat_k16_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_tsat_k16",
+     "alt": 0.49335589829583654,
+     "ust": 0.49335589829583654,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-024651_baseline_ft_berturk_tsat_k16_s0, 20261001-031406_baseline_ft_berturk_tsat_k16_s1, 20261001-034821_baseline_ft_berturk_tsat_k16_s2, 20261001-042502_baseline_ft_berturk_tsat_k16_s3, 20261001-045912_baseline_ft_berturk_tsat_k16_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_offe_k32",
+     "alt": 0.6498315992602347,
+     "ust": 0.6498315992602347,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-024904_baseline_setfit_mmpnet_offe_k32_s0, 20261001-031610_baseline_setfit_mmpnet_offe_k32_s1, 20261001-035022_baseline_setfit_mmpnet_offe_k32_s2, 20261001-042642_baseline_setfit_mmpnet_offe_k32_s3, 20261001-050114_baseline_setfit_mmpnet_offe_k32_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_offe_k32",
+     "alt": 0.6533873175734729,
+     "ust": 0.6533873175734729,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-025321_baseline_ft_berturk_offe_k32_s0, 20261001-032022_baseline_ft_berturk_offe_k32_s1, 20261001-035416_baseline_ft_berturk_offe_k32_s2, 20261001-043048_baseline_ft_berturk_offe_k32_s3, 20261001-050533_baseline_ft_berturk_offe_k32_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_tsat_k32",
+     "alt": 0.5451716875535235,
+     "ust": 0.5451716875535235,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-025719_baseline_setfit_mmpnet_tsat_k32_s0, 20261001-032357_baseline_setfit_mmpnet_tsat_k32_s1, 20261001-035738_baseline_setfit_mmpnet_tsat_k32_s2, 20261001-043416_baseline_setfit_mmpnet_tsat_k32_s3, 20261001-050909_baseline_setfit_mmpnet_tsat_k32_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_tsat_k32",
+     "alt": 0.5759207799392095,
+     "ust": 0.5759207799392095,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-030044_baseline_ft_berturk_tsat_k32_s0, 20261001-032715_baseline_ft_berturk_tsat_k32_s1, 20261001-040035_baseline_ft_berturk_tsat_k32_s2, 20261001-043725_baseline_ft_berturk_tsat_k32_s3, 20261001-051221_baseline_ft_berturk_tsat_k32_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_offe_k2",
+     "alt": 0.4434258928249266,
+     "ust": 0.4434258928249266,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-022940_baseline_setfit_mmpnet_offe_k2_s1, 20261001-033051_baseline_setfit_mmpnet_offe_k2_s2, 20261001-040423_baseline_setfit_mmpnet_offe_k2_s3, 20261001-044052_baseline_setfit_mmpnet_offe_k2_s4 valfs_macro_f1 (seed 1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_offe_k2",
+     "alt": 0.5723334194779918,
+     "ust": 0.5723334194779918,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023025_baseline_ft_berturk_offe_k2_s1, 20261001-033141_baseline_ft_berturk_offe_k2_s2, 20261001-040511_baseline_ft_berturk_offe_k2_s3, 20261001-044145_baseline_ft_berturk_offe_k2_s4 valfs_macro_f1 (seed 1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_setfit_mmpnet_tsat_k2",
+     "alt": 0.37883072847586713,
+     "ust": 0.37883072847586713,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023123_baseline_setfit_mmpnet_tsat_k2_s1, 20261001-033240_baseline_setfit_mmpnet_tsat_k2_s2, 20261001-040609_baseline_setfit_mmpnet_tsat_k2_s3, 20261001-044247_baseline_setfit_mmpnet_tsat_k2_s4 valfs_macro_f1 (seed 1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_baseline_ft_berturk_tsat_k2",
+     "alt": 0.29682058635747716,
+     "ust": 0.29682058635747716,
+     "kaynak": "val bit-bit eşitlik: referans koşum(lar) 20261001-023151_baseline_ft_berturk_tsat_k2_s1, 20261001-033308_baseline_ft_berturk_tsat_k2_s2, 20261001-040636_baseline_ft_berturk_tsat_k2_s3, 20261001-044315_baseline_ft_berturk_tsat_k2_s4 valfs_macro_f1 (seed 1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez → val aynı olmalı."
+    }
+   ]
+  }
+ },
+ "_referans_esleme": [
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k2",
+   "seed": 0,
+   "asama": 1,
+   "referans_run": "20261001-022203_baseline_setfit_mmpnet_offe_k2_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k2",
+   "seed": 0,
+   "asama": 1,
+   "referans_run": "20261001-022254_baseline_ft_berturk_offe_k2_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k2",
+   "seed": 0,
+   "asama": 2,
+   "referans_run": "20261001-022353_baseline_setfit_mmpnet_tsat_k2_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k2",
+   "seed": 0,
+   "asama": 2,
+   "referans_run": "20261001-022423_baseline_ft_berturk_tsat_k2_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k8",
+   "seed": 1,
+   "asama": 2,
+   "referans_run": "20261001-023224_baseline_setfit_mmpnet_offe_k8_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k8",
+   "seed": 1,
+   "asama": 2,
+   "referans_run": "20261001-023345_baseline_ft_berturk_offe_k8_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k8",
+   "seed": 1,
+   "asama": 2,
+   "referans_run": "20261001-023509_baseline_setfit_mmpnet_tsat_k8_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k8",
+   "seed": 1,
+   "asama": 2,
+   "referans_run": "20261001-023609_baseline_ft_berturk_tsat_k8_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k4",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-023714_baseline_setfit_mmpnet_offe_k4_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k4",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-023816_baseline_ft_berturk_offe_k4_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k4",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-023926_baseline_setfit_mmpnet_tsat_k4_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k4",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-024006_baseline_ft_berturk_tsat_k4_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k8",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-022457_baseline_setfit_mmpnet_offe_k8_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k8",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-022618_baseline_ft_berturk_offe_k8_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k8",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-022743_baseline_setfit_mmpnet_tsat_k8_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k8",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-022839_baseline_ft_berturk_tsat_k8_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k16",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-024048_baseline_setfit_mmpnet_offe_k16_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k16",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-024255_baseline_ft_berturk_offe_k16_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k16",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-024513_baseline_setfit_mmpnet_tsat_k16_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k16",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-024651_baseline_ft_berturk_tsat_k16_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k32",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-024904_baseline_setfit_mmpnet_offe_k32_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k32",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-025321_baseline_ft_berturk_offe_k32_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k32",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-025719_baseline_setfit_mmpnet_tsat_k32_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k32",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261001-030044_baseline_ft_berturk_tsat_k32_s0",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k2",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-022940_baseline_setfit_mmpnet_offe_k2_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k2",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-023025_baseline_ft_berturk_offe_k2_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k2",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-023123_baseline_setfit_mmpnet_tsat_k2_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k2",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-023151_baseline_ft_berturk_tsat_k2_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k4",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-030437_baseline_setfit_mmpnet_offe_k4_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k4",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-030538_baseline_ft_berturk_offe_k4_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k4",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-030649_baseline_setfit_mmpnet_tsat_k4_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k4",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-030726_baseline_ft_berturk_tsat_k4_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k16",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-030807_baseline_setfit_mmpnet_offe_k16_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k16",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-031014_baseline_ft_berturk_offe_k16_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k16",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-031223_baseline_setfit_mmpnet_tsat_k16_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k16",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-031406_baseline_ft_berturk_tsat_k16_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k32",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-031610_baseline_setfit_mmpnet_offe_k32_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k32",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-032022_baseline_ft_berturk_offe_k32_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k32",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-032357_baseline_setfit_mmpnet_tsat_k32_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k32",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261001-032715_baseline_ft_berturk_tsat_k32_s1",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k2",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033051_baseline_setfit_mmpnet_offe_k2_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k2",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033141_baseline_ft_berturk_offe_k2_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k2",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033240_baseline_setfit_mmpnet_tsat_k2_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k2",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033308_baseline_ft_berturk_tsat_k2_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k4",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033341_baseline_setfit_mmpnet_offe_k4_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k4",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033436_baseline_ft_berturk_offe_k4_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k4",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033543_baseline_setfit_mmpnet_tsat_k4_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k4",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033622_baseline_ft_berturk_tsat_k4_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k8",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033703_baseline_setfit_mmpnet_offe_k8_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k8",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-033831_baseline_ft_berturk_offe_k8_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k8",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-034000_baseline_setfit_mmpnet_tsat_k8_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k8",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-034104_baseline_ft_berturk_tsat_k8_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k16",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-034207_baseline_setfit_mmpnet_offe_k16_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k16",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-034431_baseline_ft_berturk_offe_k16_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k16",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-034642_baseline_setfit_mmpnet_tsat_k16_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k16",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-034821_baseline_ft_berturk_tsat_k16_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k32",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-035022_baseline_setfit_mmpnet_offe_k32_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k32",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-035416_baseline_ft_berturk_offe_k32_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k32",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-035738_baseline_setfit_mmpnet_tsat_k32_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k32",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261001-040035_baseline_ft_berturk_tsat_k32_s2",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k2",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-040423_baseline_setfit_mmpnet_offe_k2_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k2",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-040511_baseline_ft_berturk_offe_k2_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k2",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-040609_baseline_setfit_mmpnet_tsat_k2_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k2",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-040636_baseline_ft_berturk_tsat_k2_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k4",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-040709_baseline_setfit_mmpnet_offe_k4_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k4",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-040811_baseline_ft_berturk_offe_k4_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k4",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-040919_baseline_setfit_mmpnet_tsat_k4_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k4",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-040957_baseline_ft_berturk_tsat_k4_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k8",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-041039_baseline_setfit_mmpnet_offe_k8_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k8",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-041200_baseline_ft_berturk_offe_k8_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k8",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-041325_baseline_setfit_mmpnet_tsat_k8_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k8",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-041422_baseline_ft_berturk_tsat_k8_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k16",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-041525_baseline_setfit_mmpnet_offe_k16_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k16",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-041746_baseline_ft_berturk_offe_k16_s3",
+   "referans_kuyruk": "k3-baseline"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k16",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-042329_baseline_setfit_mmpnet_tsat_k16_s3",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k16",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-042502_baseline_ft_berturk_tsat_k16_s3",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k32",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-042642_baseline_setfit_mmpnet_offe_k32_s3",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k32",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-043048_baseline_ft_berturk_offe_k32_s3",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k32",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-043416_baseline_setfit_mmpnet_tsat_k32_s3",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k32",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261001-043725_baseline_ft_berturk_tsat_k32_s3",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k2",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044052_baseline_setfit_mmpnet_offe_k2_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k2",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044145_baseline_ft_berturk_offe_k2_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k2",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044247_baseline_setfit_mmpnet_tsat_k2_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k2",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044315_baseline_ft_berturk_tsat_k2_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k4",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044348_baseline_setfit_mmpnet_offe_k4_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k4",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044454_baseline_ft_berturk_offe_k4_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k4",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044605_baseline_setfit_mmpnet_tsat_k4_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k4",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044645_baseline_ft_berturk_tsat_k4_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k8",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044726_baseline_setfit_mmpnet_offe_k8_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k8",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-044905_baseline_ft_berturk_offe_k8_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k8",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-045037_baseline_setfit_mmpnet_tsat_k8_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k8",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-045136_baseline_ft_berturk_tsat_k8_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k16",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-045239_baseline_setfit_mmpnet_offe_k16_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k16",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-045513_baseline_ft_berturk_offe_k16_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k16",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-045736_baseline_setfit_mmpnet_tsat_k16_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k16",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-045912_baseline_ft_berturk_tsat_k16_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_offe_k32",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-050114_baseline_setfit_mmpnet_offe_k32_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_offe_k32",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-050533_baseline_ft_berturk_offe_k32_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_setfit_mmpnet_tsat_k32",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-050909_baseline_setfit_mmpnet_tsat_k32_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  },
+  {
+   "varyant": "test_baseline_ft_berturk_tsat_k32",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261001-051221_baseline_ft_berturk_tsat_k32_s4",
+   "referans_kuyruk": "k3-baseline-r-p01"
+  }
+ ],
+ "_kod_sha256": {
+  "scripts/rakip_kos.py": "0f7b5bee037b877f52902bad030c3310be543612e3b6e0134d6dd4ecec052339"
+ },
+ "_onkayit": {
+  "dosya": "konu.md",
+  "sha256": "48dc36a68257748fc902e0dbab8ccd4ed0a4108a392f96accd08fcee146e98b6",
+  "madde": "ÖN-KAYIT madde 4 + TARİHLİ EK 2026-10-02 (Karar 2: A)"
+ },
+ "_test_kilidi": "sonuclar/test-kilidi.json bu üretici tarafından YAZILMADI/OKUNMADI; açmak şefin işidir (rakip_kos eğitimden önce denetler).",
+ "_yazildi": "2026-10-02T22:09:12",
+ "_tahmin": {
+  "kuyruk": "k5-test-offe-tsat-rakip",
+  "satir": 100,
+  "asama": {
+   "1": 2,
+   "2": 6,
+   "3": 92
+  },
+  "tahmini_sa": 3.17,
+  "ref_duvar_sa": 2.7,
+  "ref_toplam_sure_sa": 2.39,
+  "test_ek_sa": 0.47,
+  "zaman_siniri_toplam_sa": 25.0,
+  "min_zaman_payi_kat": 3.0,
+  "kaynak": "referans koşumların .done sure_sn (duvar) + test ek süresi ≈ (toplam_sure_sn − egitim_sure_sn) × n_test/(n_val+n_valfs) (data/data_manifest.md boyutları; muhafazakâr)"
+ }
+}

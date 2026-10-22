@@ -1,0 +1,548 @@
+{
+ "_aciklama": "ÖN-KAYIT (kart H06b: k-means temsilci kuralı: merkeze en yakın → küme içinden tekdüze rastgele (aynı kümeler); gövde mmpnet; hipotezler/H06b.md 'Beklenti dosyası taslağı'; kartta önerilen dosya adı kuyruk/k4-H06b.beklenti.json — kuyruk adı k4-t3-H06b olduğundan beklenti_kontrol.py'nin varsayılan yolu kuyruk/k4-t3-H06b.beklenti.json kullanıldı). Kuyruk başlatılmadan ÖNCE yazıldı, koşum sonrası değiştirilmez. Metrik valfs_macro_f1 (ön-kayıt madde 1), yön max. Ebeveyn H02 (H02_setfit_mmpnet_kmeans_*; aynı (set,k,seed); run id'leri _ebeveyn_runlari). TEK kuyruk: aşama 1 ve 2 kapıları kuyruk.py --kademeli tarafından otomatik koşar; aşama 3 son aşama → şef elle `beklenti_kontrol.py --kok WS --kuyruk k4-t3-H06b --asama 3`. Ebeveyn-göreli kurallar (tavan, k=32 yön/teşhis) H02'nin ölçülmüş 5-seed hücre ortalamalarından mutlak sınırlara çevrildi; aşama 3'te k∈{2,8} hücreleri yalnız seed 2–4'ü görür → kısmi-seed tavan İHLAL'i teşhis edilir, karar kartın 50-üçlü Wilcoxon kuralı + 5-seed hücre tavanıyla (k4_karar.py). Kartın dizgi eşitlikleri (secim_sha256 = H02'ninki, secim_gomme = emrecan@7e10e2fb, secim_kural = kume_ici_rastgele, govde_moduller ∋ Normalize, govde_tokenizer = XLM-R) ikincil_aralik ile sınanamadığından sarmalayıcı bayraklara çevirir (secim_sha_H02_ayni, secim_gomme_emrecan, secim_kural_rastgele, govde_normalize, govde_sozluk). Kartın 'en az bir k≥4 hücresinde kshot_ayni_H02 = 0' maddesi koşum başına sınanamaz → seçim dosyalarından koşumdan ÖNCE doğrulandı (kontrol_cpu.py) ve koşum sonrası kshot_ayni_H02 alanından k4_karar öncesi okunur. ikincil_aralik metriği olmayan koşumu atlar: metrik_ayni_<ref> yalnız kontrol satırında, kume_uyesi yalnız varyant kipinde yazılır. Aşama 1'de yalnız duman ve kontrol satırının İKİSİNDE de anlamlı olan mekanik maddeler var (kontrol satırı ebeveyn gövdesi/öneksiz/ebeveyn seçimiyle koşar); kartın varyanta özgü maddeleri aşama 2/3'te. Kartta OLMAYAN karar kuralı eklenmedi (tanı alanı plasebo_metrik_ayni_<ebeveyn> yazılır, kural değildir).",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — TSAT k=2 s0 kısaltılmış (--max-steps 10 --eval-limit 120; ebeveynin duman bayrakları) + kontrol satırı kontrol_H06b_h02kshot_offe_k8 (OffE k=8 s0, tam protokol)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 2
+    },
+    {
+     "tur": "aralik",
+     "varyant": "duman_H06b_setfit_mmpnet_kmrast_tsat_k2",
+     "alt": 0.0,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı gereği [0,1] (duman, kısaltılmış)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "kontrol_H06b_h02kshot_offe_k8",
+     "alt": 0.6038014995360967,
+     "ust": 0.6038014995360967,
+     "kaynak": "EBEVEYN-EŞDEĞERİ KONTROL (kart H06b 'Aşama-1 kontrol satırı': --kshot-dizin varyantlar/H02_kmeans/kshot, OffE k=8 s0 → 20261001-193636_H02_setfit_mmpnet_kmeans_offe_k8_s0 valfs_macro_f1 = 0.6038014995360967 bit-bit; rakip/KURULUM.md §6: aynı seed → bit-bit aynı metrik). Sarmalayıcı zincirinin ebeveyn yolunu bozmadığının kanıtı. Farklı → DUR, teşhis."
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kume_uyesi",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 278043648,
+     "ust": 278043648
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_ayni_H02",
+     "alt": 1,
+     "ust": 1
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — tam protokol, iki set × k∈{2, 8} × seed 0–1 (aşama 3 ızgarasının parçası; 8 koşum)",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k2",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: k=2: dengeli valfs'te (100/100) en kötü sabit tahmincinin makro-F1'i 0.333; altı = anti-öğrenme; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k2",
+     "alt": 0.0,
+     "ust": 0.687575,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_offe_k2 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.587575 (20261001-193528_H02_setfit_mmpnet_kmeans_offe_k2_s0, 20261001-193855_H02_setfit_mmpnet_kmeans_offe_k2_s1, 20261001-200809_H02_setfit_mmpnet_kmeans_offe_k2_s2, 20261001-202607_H02_setfit_mmpnet_kmeans_offe_k2_s3, 20261001-204423_H02_setfit_mmpnet_kmeans_offe_k2_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06b seed'leri [0, 1] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k8",
+     "alt": 0.443,
+     "ust": 0.8,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.500 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k8",
+     "alt": 0.0,
+     "ust": 0.708942,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_offe_k8 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.608942 (20261001-193636_H02_setfit_mmpnet_kmeans_offe_k8_s0, 20261001-194008_H02_setfit_mmpnet_kmeans_offe_k8_s1, 20261001-201104_H02_setfit_mmpnet_kmeans_offe_k8_s2, 20261001-202929_H02_setfit_mmpnet_kmeans_offe_k8_s3, 20261001-204744_H02_setfit_mmpnet_kmeans_offe_k8_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06b seed'leri [0, 1] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k2",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: k=2: dengeli valfs'te (100/100/100) en kötü sabit tahmincinin makro-F1'i 0.167; altı = anti-öğrenme; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k2",
+     "alt": 0.0,
+     "ust": 0.525312,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_tsat_k2 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.425312 (20261001-193612_H02_setfit_mmpnet_kmeans_tsat_k2_s0, 20261001-193941_H02_setfit_mmpnet_kmeans_tsat_k2_s1, 20261001-200855_H02_setfit_mmpnet_kmeans_tsat_k2_s2, 20261001-202701_H02_setfit_mmpnet_kmeans_tsat_k2_s3, 20261001-204519_H02_setfit_mmpnet_kmeans_tsat_k2_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06b seed'leri [0, 1] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k8",
+     "alt": 0.276,
+     "ust": 0.7,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.333 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k8",
+     "alt": 0.0,
+     "ust": 0.617768,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_tsat_k8 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.517768 (20261001-193756_H02_setfit_mmpnet_kmeans_tsat_k8_s0, 20261001-194130_H02_setfit_mmpnet_kmeans_tsat_k8_s1, 20261001-201219_H02_setfit_mmpnet_kmeans_tsat_k8_s2, 20261001-203056_H02_setfit_mmpnet_kmeans_tsat_k8_s3, 20261001-204924_H02_setfit_mmpnet_kmeans_tsat_k8_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06b seed'leri [0, 1] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 900
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kume_uyesi",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_kural_rastgele",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 278043648,
+     "ust": 278043648
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "plasebo_metrik_ayni_H02",
+     "alt": 0,
+     "ust": 0
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — kalan 42 koşum (k∈{4,16,32} × 5 seed, k∈{2,8} × seed 2–4). Kuyruğun son aşaması → otomatik kapı YOK; şef elle koşar.",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 5
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k2",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: k=2: dengeli valfs'te (100/100) en kötü sabit tahmincinin makro-F1'i 0.333; altı = anti-öğrenme; üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k2",
+     "alt": 0.0,
+     "ust": 0.687575,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_offe_k2 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.587575 (20261001-193528_H02_setfit_mmpnet_kmeans_offe_k2_s0, 20261001-193855_H02_setfit_mmpnet_kmeans_offe_k2_s1, 20261001-200809_H02_setfit_mmpnet_kmeans_offe_k2_s2, 20261001-202607_H02_setfit_mmpnet_kmeans_offe_k2_s3, 20261001-204423_H02_setfit_mmpnet_kmeans_offe_k2_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06b seed'leri [2, 3, 4] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k4",
+     "alt": 0.443,
+     "ust": 0.8,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.500 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k4",
+     "alt": 0.0,
+     "ust": 0.698122,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_offe_k4 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.598122 (20261001-194228_H02_setfit_mmpnet_kmeans_offe_k4_s0, 20261001-195438_H02_setfit_mmpnet_kmeans_offe_k4_s1, 20261001-200923_H02_setfit_mmpnet_kmeans_offe_k4_s2, 20261001-202738_H02_setfit_mmpnet_kmeans_offe_k4_s3, 20261001-204552_H02_setfit_mmpnet_kmeans_offe_k4_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k8",
+     "alt": 0.443,
+     "ust": 0.8,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.500 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k8",
+     "alt": 0.0,
+     "ust": 0.708942,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_offe_k8 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.608942 (20261001-193636_H02_setfit_mmpnet_kmeans_offe_k8_s0, 20261001-194008_H02_setfit_mmpnet_kmeans_offe_k8_s1, 20261001-201104_H02_setfit_mmpnet_kmeans_offe_k8_s2, 20261001-202929_H02_setfit_mmpnet_kmeans_offe_k8_s3, 20261001-204744_H02_setfit_mmpnet_kmeans_offe_k8_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06b seed'leri [2, 3, 4] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k16",
+     "alt": 0.443,
+     "ust": 0.8,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.500 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k16",
+     "alt": 0.0,
+     "ust": 0.76595,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_offe_k16 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.665950 (20261001-194359_H02_setfit_mmpnet_kmeans_offe_k16_s0, 20261001-195615_H02_setfit_mmpnet_kmeans_offe_k16_s1, 20261001-201323_H02_setfit_mmpnet_kmeans_offe_k16_s2, 20261001-203200_H02_setfit_mmpnet_kmeans_offe_k16_s3, 20261001-205026_H02_setfit_mmpnet_kmeans_offe_k16_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k32",
+     "alt": 0.443,
+     "ust": 0.8,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.500 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k32",
+     "alt": 0.0,
+     "ust": 0.764467,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_offe_k32 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.664467 (20261001-194735_H02_setfit_mmpnet_kmeans_offe_k32_s0, 20261001-200016_H02_setfit_mmpnet_kmeans_offe_k32_s1, 20261001-201713_H02_setfit_mmpnet_kmeans_offe_k32_s2, 20261001-203628_H02_setfit_mmpnet_kmeans_offe_k32_s3, 20261001-205432_H02_setfit_mmpnet_kmeans_offe_k32_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_offe_k32",
+     "alt": 0.564467,
+     "ust": 1.0,
+     "kaynak": "YÖN/TEŞHİS (kart H06b, k=32): varyant − H02 ≥ −0.10 (daha büyük düşüş ≈ seçim hatası: küme dışı id, sınıf karışması) → İHLAL = teşhis, ÖLDÜR değil. H02 5-seed ort 0.664467."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k2",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: k=2: dengeli valfs'te (100/100/100) en kötü sabit tahmincinin makro-F1'i 0.167; altı = anti-öğrenme; üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k2",
+     "alt": 0.0,
+     "ust": 0.525312,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_tsat_k2 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.425312 (20261001-193612_H02_setfit_mmpnet_kmeans_tsat_k2_s0, 20261001-193941_H02_setfit_mmpnet_kmeans_tsat_k2_s1, 20261001-200855_H02_setfit_mmpnet_kmeans_tsat_k2_s2, 20261001-202701_H02_setfit_mmpnet_kmeans_tsat_k2_s3, 20261001-204519_H02_setfit_mmpnet_kmeans_tsat_k2_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06b seed'leri [2, 3, 4] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k4",
+     "alt": 0.276,
+     "ust": 0.7,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.333 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k4",
+     "alt": 0.0,
+     "ust": 0.577569,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_tsat_k4 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.477569 (20261001-194320_H02_setfit_mmpnet_kmeans_tsat_k4_s0, 20261001-195535_H02_setfit_mmpnet_kmeans_tsat_k4_s1, 20261001-201023_H02_setfit_mmpnet_kmeans_tsat_k4_s2, 20261001-202844_H02_setfit_mmpnet_kmeans_tsat_k4_s3, 20261001-204702_H02_setfit_mmpnet_kmeans_tsat_k4_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k8",
+     "alt": 0.276,
+     "ust": 0.7,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.333 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k8",
+     "alt": 0.0,
+     "ust": 0.617768,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_tsat_k8 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.517768 (20261001-193756_H02_setfit_mmpnet_kmeans_tsat_k8_s0, 20261001-194130_H02_setfit_mmpnet_kmeans_tsat_k8_s1, 20261001-201219_H02_setfit_mmpnet_kmeans_tsat_k8_s2, 20261001-203056_H02_setfit_mmpnet_kmeans_tsat_k8_s3, 20261001-204924_H02_setfit_mmpnet_kmeans_tsat_k8_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada H06b seed'leri [2, 3, 4] (KISMİ): kartın tanımı 5 seed'lik hücredir — kısmi-seed İHLAL'i teşhis edilir, karar 5 seed'le verilir (k4_karar.py)."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k16",
+     "alt": 0.276,
+     "ust": 0.7,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.333 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k16",
+     "alt": 0.0,
+     "ust": 0.665328,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_tsat_k16 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.565328 (20261001-194608_H02_setfit_mmpnet_kmeans_tsat_k16_s0, 20261001-195830_H02_setfit_mmpnet_kmeans_tsat_k16_s1, 20261001-201528_H02_setfit_mmpnet_kmeans_tsat_k16_s2, 20261001-203443_H02_setfit_mmpnet_kmeans_tsat_k16_s3, 20261001-205250_H02_setfit_mmpnet_kmeans_tsat_k16_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k32",
+     "alt": 0.276,
+     "ust": 0.7,
+     "kaynak": "alt: k≥4: tek-biçimli rastgele tahminin dengeli valfs makro-F1'i 0.333 − seed marjı 2σ/√n = 0.057 (σ = 0.049 Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 N=8 ort. std, n=3); üst: TSATweets tam-veri BERTurk-LoRA 0.706±0.010 wF1 (TurkishBERTweet Tab.6) → k-shot ≥0.70 sızıntı şüphesi (literatur-cipa §5) (kart H06b beklenti taslağı 'aralik' — H01–H04 ile aynı)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k32",
+     "alt": 0.0,
+     "ust": 0.686398,
+     "kaynak": "TAVAN (ebeveyn-göreli, kart H06b 'tavan' en_cok +0.10 = kart hücre tavanı, İNCELE eşiği +0.05 (kart H06b İNCELE eşiği Δ_ana > +5.0 puan: aynı kümelerden temsilci kuralı değişimi rastgele-vs-k-means farkını (H02 +4.08) aşmamalı, × ≈1.2) × 2): H06b hücre ort. − H02_setfit_mmpnet_kmeans_tsat_k32 hücre ort. ≤ +0.10. H02 referansı = 5 seed'lik hücre ortalaması 0.586398 (20261001-195134_H02_setfit_mmpnet_kmeans_tsat_k32_s0, 20261001-200440_H02_setfit_mmpnet_kmeans_tsat_k32_s1, 20261001-202206_H02_setfit_mmpnet_kmeans_tsat_k32_s2, 20261001-204115_H02_setfit_mmpnet_kmeans_tsat_k32_s3, 20261001-205822_H02_setfit_mmpnet_kmeans_tsat_k32_s4); beklenti_kontrol 'tavan' türü yalnız aynı kuyruktaki referansı okuduğu için mutlak üst sınıra çevrildi (tur-2 ile aynı). Bu aşamada 5 seed'in hepsi var."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H06b_setfit_mmpnet_kmrast_tsat_k32",
+     "alt": 0.486398,
+     "ust": 1.0,
+     "kaynak": "YÖN/TEŞHİS (kart H06b, k=32): varyant − H02 ≥ −0.10 (daha büyük düşüş ≈ seçim hatası: küme dışı id, sınıf karışması) → İHLAL = teşhis, ÖLDÜR değil. H02 5-seed ort 0.586398."
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 900
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kume_uyesi",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_kural_rastgele",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 278043648,
+     "ust": 278043648
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "plasebo_metrik_ayni_H02",
+     "alt": 0,
+     "ust": 0
+    }
+   ]
+  }
+ },
+ "_ebeveyn_runlari": {
+  "offenseval_tr_k2_s0": "20261001-193528_H02_setfit_mmpnet_kmeans_offe_k2_s0",
+  "offenseval_tr_k2_s1": "20261001-193855_H02_setfit_mmpnet_kmeans_offe_k2_s1",
+  "offenseval_tr_k2_s2": "20261001-200809_H02_setfit_mmpnet_kmeans_offe_k2_s2",
+  "offenseval_tr_k2_s3": "20261001-202607_H02_setfit_mmpnet_kmeans_offe_k2_s3",
+  "offenseval_tr_k2_s4": "20261001-204423_H02_setfit_mmpnet_kmeans_offe_k2_s4",
+  "offenseval_tr_k4_s0": "20261001-194228_H02_setfit_mmpnet_kmeans_offe_k4_s0",
+  "offenseval_tr_k4_s1": "20261001-195438_H02_setfit_mmpnet_kmeans_offe_k4_s1",
+  "offenseval_tr_k4_s2": "20261001-200923_H02_setfit_mmpnet_kmeans_offe_k4_s2",
+  "offenseval_tr_k4_s3": "20261001-202738_H02_setfit_mmpnet_kmeans_offe_k4_s3",
+  "offenseval_tr_k4_s4": "20261001-204552_H02_setfit_mmpnet_kmeans_offe_k4_s4",
+  "offenseval_tr_k8_s0": "20261001-193636_H02_setfit_mmpnet_kmeans_offe_k8_s0",
+  "offenseval_tr_k8_s1": "20261001-194008_H02_setfit_mmpnet_kmeans_offe_k8_s1",
+  "offenseval_tr_k8_s2": "20261001-201104_H02_setfit_mmpnet_kmeans_offe_k8_s2",
+  "offenseval_tr_k8_s3": "20261001-202929_H02_setfit_mmpnet_kmeans_offe_k8_s3",
+  "offenseval_tr_k8_s4": "20261001-204744_H02_setfit_mmpnet_kmeans_offe_k8_s4",
+  "offenseval_tr_k16_s0": "20261001-194359_H02_setfit_mmpnet_kmeans_offe_k16_s0",
+  "offenseval_tr_k16_s1": "20261001-195615_H02_setfit_mmpnet_kmeans_offe_k16_s1",
+  "offenseval_tr_k16_s2": "20261001-201323_H02_setfit_mmpnet_kmeans_offe_k16_s2",
+  "offenseval_tr_k16_s3": "20261001-203200_H02_setfit_mmpnet_kmeans_offe_k16_s3",
+  "offenseval_tr_k16_s4": "20261001-205026_H02_setfit_mmpnet_kmeans_offe_k16_s4",
+  "offenseval_tr_k32_s0": "20261001-194735_H02_setfit_mmpnet_kmeans_offe_k32_s0",
+  "offenseval_tr_k32_s1": "20261001-200016_H02_setfit_mmpnet_kmeans_offe_k32_s1",
+  "offenseval_tr_k32_s2": "20261001-201713_H02_setfit_mmpnet_kmeans_offe_k32_s2",
+  "offenseval_tr_k32_s3": "20261001-203628_H02_setfit_mmpnet_kmeans_offe_k32_s3",
+  "offenseval_tr_k32_s4": "20261001-205432_H02_setfit_mmpnet_kmeans_offe_k32_s4",
+  "tsatweets_k2_s0": "20261001-193612_H02_setfit_mmpnet_kmeans_tsat_k2_s0",
+  "tsatweets_k2_s1": "20261001-193941_H02_setfit_mmpnet_kmeans_tsat_k2_s1",
+  "tsatweets_k2_s2": "20261001-200855_H02_setfit_mmpnet_kmeans_tsat_k2_s2",
+  "tsatweets_k2_s3": "20261001-202701_H02_setfit_mmpnet_kmeans_tsat_k2_s3",
+  "tsatweets_k2_s4": "20261001-204519_H02_setfit_mmpnet_kmeans_tsat_k2_s4",
+  "tsatweets_k4_s0": "20261001-194320_H02_setfit_mmpnet_kmeans_tsat_k4_s0",
+  "tsatweets_k4_s1": "20261001-195535_H02_setfit_mmpnet_kmeans_tsat_k4_s1",
+  "tsatweets_k4_s2": "20261001-201023_H02_setfit_mmpnet_kmeans_tsat_k4_s2",
+  "tsatweets_k4_s3": "20261001-202844_H02_setfit_mmpnet_kmeans_tsat_k4_s3",
+  "tsatweets_k4_s4": "20261001-204702_H02_setfit_mmpnet_kmeans_tsat_k4_s4",
+  "tsatweets_k8_s0": "20261001-193756_H02_setfit_mmpnet_kmeans_tsat_k8_s0",
+  "tsatweets_k8_s1": "20261001-194130_H02_setfit_mmpnet_kmeans_tsat_k8_s1",
+  "tsatweets_k8_s2": "20261001-201219_H02_setfit_mmpnet_kmeans_tsat_k8_s2",
+  "tsatweets_k8_s3": "20261001-203056_H02_setfit_mmpnet_kmeans_tsat_k8_s3",
+  "tsatweets_k8_s4": "20261001-204924_H02_setfit_mmpnet_kmeans_tsat_k8_s4",
+  "tsatweets_k16_s0": "20261001-194608_H02_setfit_mmpnet_kmeans_tsat_k16_s0",
+  "tsatweets_k16_s1": "20261001-195830_H02_setfit_mmpnet_kmeans_tsat_k16_s1",
+  "tsatweets_k16_s2": "20261001-201528_H02_setfit_mmpnet_kmeans_tsat_k16_s2",
+  "tsatweets_k16_s3": "20261001-203443_H02_setfit_mmpnet_kmeans_tsat_k16_s3",
+  "tsatweets_k16_s4": "20261001-205250_H02_setfit_mmpnet_kmeans_tsat_k16_s4",
+  "tsatweets_k32_s0": "20261001-195134_H02_setfit_mmpnet_kmeans_tsat_k32_s0",
+  "tsatweets_k32_s1": "20261001-200440_H02_setfit_mmpnet_kmeans_tsat_k32_s1",
+  "tsatweets_k32_s2": "20261001-202206_H02_setfit_mmpnet_kmeans_tsat_k32_s2",
+  "tsatweets_k32_s3": "20261001-204115_H02_setfit_mmpnet_kmeans_tsat_k32_s3",
+  "tsatweets_k32_s4": "20261001-205822_H02_setfit_mmpnet_kmeans_tsat_k32_s4"
+ },
+ "_h02_hucre_ort_5seed": {
+  "H02_setfit_mmpnet_kmeans_offe_k2": 0.587575,
+  "H02_setfit_mmpnet_kmeans_offe_k4": 0.598122,
+  "H02_setfit_mmpnet_kmeans_offe_k8": 0.608942,
+  "H02_setfit_mmpnet_kmeans_offe_k16": 0.66595,
+  "H02_setfit_mmpnet_kmeans_offe_k32": 0.664467,
+  "H02_setfit_mmpnet_kmeans_tsat_k2": 0.425312,
+  "H02_setfit_mmpnet_kmeans_tsat_k4": 0.477569,
+  "H02_setfit_mmpnet_kmeans_tsat_k8": 0.517768,
+  "H02_setfit_mmpnet_kmeans_tsat_k16": 0.565328,
+  "H02_setfit_mmpnet_kmeans_tsat_k32": 0.586398
+ },
+ "_kontrol_referansi": {
+  "varyant": "kontrol_H06b_h02kshot_offe_k8",
+  "run": "20261001-193636_H02_setfit_mmpnet_kmeans_offe_k8_s0",
+  "valfs_macro_f1": 0.6038014995360967,
+  "val_macro_f1": 0.5473581288203797
+ },
+ "_secim_dosyalari_sha256": {
+  "offenseval_tr_k2_s0.json": "ee1392f916d9af694ac02655e971916b03d4a07169f96704662d81e2999d8fe9",
+  "offenseval_tr_k4_s0.json": "04a6335d08322d729cbd9e149c6040821ce6e93bc173e706f6cb714f28196dc2",
+  "offenseval_tr_k8_s0.json": "750b12b2e35af16a2f72ed7fb5d812881111a399501a25ba3010a62d7d1b6548",
+  "offenseval_tr_k16_s0.json": "f1f271881ab2ba7ecb0709854ac3c5ec27822c2ff6d087b83d66be3cb8dae5eb",
+  "offenseval_tr_k32_s0.json": "8cd16de7beef77b0f1f7dbb31306f54b67dc4784a075442a5e688a6333bda686",
+  "offenseval_tr_k2_s1.json": "218130195c94e4c2cf92614a8fbc6da582319cbca6e3b54b9218f8bda7e66a4f",
+  "offenseval_tr_k4_s1.json": "38f42a347e5155226d0cf5ea4babd764969fbc34e8691cd95e09608678a6a401",
+  "offenseval_tr_k8_s1.json": "e67a68bd087345aeb9d7cc580548460fe6e7b69ed591f709f2fe0f3ef32234d9",
+  "offenseval_tr_k16_s1.json": "a047021e52824d8dae80eb2fb7a1e8efb6cedafade13a12215e2291ed7f41e81",
+  "offenseval_tr_k32_s1.json": "2745e1cb7f42bf28c1f23d089ea46918c2f0c1eecebb94ef871556f3cffb008c",
+  "offenseval_tr_k2_s2.json": "ed070cbb86e8b1e0c30116b5aa3c53ec4814e09423c566336f2f961553f20a06",
+  "offenseval_tr_k4_s2.json": "14d948080df186c140fa8928e07c000abc30def577d1b4950d6f501ad38a53f0",
+  "offenseval_tr_k8_s2.json": "e1cc7774bc674536b5c069f8b038ffc6e7eb7d1a034a21b93260d2501f038226",
+  "offenseval_tr_k16_s2.json": "6b7f2f165c00eade479f2770c3dc3f5c47ac01b445bfcb0f6aceca00eec60204",
+  "offenseval_tr_k32_s2.json": "465986c595f20d8621e0d4bf50948b3479c0baf88684d103e0fe167f3f1454b1",
+  "offenseval_tr_k2_s3.json": "6ce819e315d98ceefb63b270b4b91c97e8c82965cd90e04cc3bc2233b27c2046",
+  "offenseval_tr_k4_s3.json": "d9621ef2220b8555e197104e4377ac0b790d58cdc8ef5465dd6c6f7fea3028dc",
+  "offenseval_tr_k8_s3.json": "8021bf05acdba1c54e93a2e4f47006e5ff6ceac32d9fb630a9d6b71d73aa08a7",
+  "offenseval_tr_k16_s3.json": "18c9ea5635f52c761864a63216e277cb1540efe7fbd1efaed024e23ad13c5063",
+  "offenseval_tr_k32_s3.json": "5e2cd750504c27aa680ffdce4aaf63c6c68ce797e896da5b67f16598ac0ca14b",
+  "offenseval_tr_k2_s4.json": "9fea7593e8688e887a56eb97b8261b29c397d6493dff6783448c5ea315e8939f",
+  "offenseval_tr_k4_s4.json": "4295cc06e89e1d696eb52576d4653246f71b07d7d37d0201461b8a2cc8cf58d0",
+  "offenseval_tr_k8_s4.json": "a21b02d5ca3043d7fd3ed37fd7e1e97648a80238325894c959124efc122dccce",
+  "offenseval_tr_k16_s4.json": "d8e6b6b547fc30a0247c83791032b365f2a50bae15287df0e5e00eb5745700af",
+  "offenseval_tr_k32_s4.json": "5f39f2d1fc60dff78c989a482503b000137440c772ae7b76da0e49c96f10b4fa",
+  "tsatweets_k2_s0.json": "d871f9ba000a2604783d1d4e52e6b7d41157ab9d31028f169de8311b940efbef",
+  "tsatweets_k4_s0.json": "bc66f7d554989467b4bd1c6638dacfd1198846e6128552bc47eb2bd7f4d806d3",
+  "tsatweets_k8_s0.json": "132a0b378467cdf83cf9eb1a6182c1a33ada68450884ad41fee29bca5a6a9aad",
+  "tsatweets_k16_s0.json": "a3cf155d24e3f766fb4298ab3a222971c10bcdd12912fec1a93b112e355aeece",
+  "tsatweets_k32_s0.json": "e6695cc37fa6c1c32719d40a495ba905b03df00ccf244b5da5beb1f70d702155",
+  "tsatweets_k2_s1.json": "22eba8b7e6277a97c3d720280504e3db65a2eeeee7eec2684a9eaef15db271e9",
+  "tsatweets_k4_s1.json": "682666c259a29de21e27775e20023cd402aaaccebb06c6db78c3208b20684028",
+  "tsatweets_k8_s1.json": "ca1b72dab9de41d7f4ae0f49c169cc68021f112479c56c97c25f57b3d9e73869",
+  "tsatweets_k16_s1.json": "90d73c937f466759655c86c0b760f0f99158bc399ea3ad3196cc7c9ef51c1a6e",
+  "tsatweets_k32_s1.json": "9b3189089de62750f74a837082c3f5b9ebec9f4cdcb8a431205dbb968be142d6",
+  "tsatweets_k2_s2.json": "c8164c12b70cf6f9f12e28c3bdfe0af021eaeaf30d78d7ed0ce67293299d1a01",
+  "tsatweets_k4_s2.json": "072f70bb2187287c99eb7beb53c5296af5b8e368c9d443604d199b4e2171c3d1",
+  "tsatweets_k8_s2.json": "4d8aafd61e0083220459a15d2ed556345c5c04648a88d616a1eb5454025fe2a4",
+  "tsatweets_k16_s2.json": "572257ccd25da5e586de483acd49fd7511706e667bf4a2b2105b5718b3bef6a2",
+  "tsatweets_k32_s2.json": "87ce404068692a8663fb9b690f714a283e8ac2a05373715c41f2f3a51705282b",
+  "tsatweets_k2_s3.json": "20296abb477160d90153866e9b5adabf48e421711b422d7f1d18e524b0672257",
+  "tsatweets_k4_s3.json": "a4c980540b1181992a221eff5f2d4e3fcc4dd686b57e9ce908d7d1ef5dfba176",
+  "tsatweets_k8_s3.json": "210a5d74998ec95d5a09b397fadc8e88d07092c96df18ab4bc4aa66c2a14105e",
+  "tsatweets_k16_s3.json": "6c2c6877e5668f0a4b0d3639ea9ac15351abfe11da95b8a37f2f47909381c867",
+  "tsatweets_k32_s3.json": "29be6db476c74c4f1cf35e74a00ad8179a1ad1632fc48f0ef49093cd3f818c5c",
+  "tsatweets_k2_s4.json": "91456982ce89b0c64c6a8ae5f2a9f073eeb9e299ceafc0ef8b191296e895fca1",
+  "tsatweets_k4_s4.json": "aed85a6f41a0bb653bee746397841d1f4738e13bd77521020b10c7ecc2647663",
+  "tsatweets_k8_s4.json": "021575e9885fbd65787d987d05f3626c41edb3616d751710264dd1348e53cf8f",
+  "tsatweets_k16_s4.json": "eef1c7e69f0b077bede9d673b5bc904e1c242e54850c09ee3ff0ee17d51d492e",
+  "tsatweets_k32_s4.json": "15d47937478f1dd3b1966f86c4da2766bdfe372cf58be1b40eef3cd0e1cf4981"
+ },
+ "_kart": {
+  "dosya": "hipotezler/H06b.md",
+  "sha256": "75a6bab7890cf34160c6e89b8a92085577fd1caaf22453eae651a1156fe2b1ab"
+ },
+ "_yazildi": "2026-10-02T00:19:36",
+ "_tahmini_dk": 83.5,
+ "_ek_sef": "2026-10-02T00:27:35 şef: tur-2 ile tutarlılık için plasebo yakalayıcı (varyant val+valfs ebeveynle bit-bit aynı → varyant devreye girmemiş) aşama 2/3'e eklendi. Arıza dedektörüdür, karar eşiği değildir; koşumdan ÖNCE eklendi (0 koşum)."
+}

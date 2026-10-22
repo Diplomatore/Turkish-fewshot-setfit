@@ -1,0 +1,130 @@
+{
+ "kutuphaneler": {
+  "setfit": {
+   "surum": "1.2.0",
+   "kaynak": "env/requirements.lock satır 46"
+  },
+  "torch": {
+   "surum": "2.5.1+cu121",
+   "kaynak": "env/requirements.lock satır 51"
+  },
+  "transformers": {
+   "surum": "4.57.6",
+   "kaynak": "env/requirements.lock satır 53"
+  },
+  "sentence-transformers": {
+   "surum": "5.7.0",
+   "kaynak": "env/requirements.lock satır 45"
+  },
+  "scikit-learn": {
+   "surum": "1.9.1",
+   "kaynak": "env/requirements.lock satır 43"
+  },
+  "scipy": {
+   "surum": "1.17.1",
+   "kaynak": "env/requirements.lock satır 44"
+  },
+  "numpy": {
+   "surum": "2.4.6",
+   "kaynak": "env/requirements.lock satır 32"
+  },
+  "datasets": {
+   "surum": "4.8.5",
+   "kaynak": "env/requirements.lock satır 12"
+  }
+ },
+ "rakip_setfit": {
+  "tag": "v1.2.0",
+  "commit": "6cb5556359ca558c6321e34986cf0b37320042af",
+  "kaynak": "rakip/KURULUM.md satır 9"
+ },
+ "modeller": {
+  "dbmdz/bert-base-turkish-cased": {
+   "sha": "b6e1de16c983e0f2c70664591ea3f22810072608",
+   "kosum_sayisi": 160,
+   "kaynak": "runs/*/metrics.json model_sha; rakip/KURULUM.md satır 17"
+  },
+  "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr": {
+   "sha": "7e10e2fbd7627fd0228eb2dbdc9e9da264442bbe",
+   "kosum_sayisi": 258,
+   "kaynak": "runs/*/metrics.json model_sha"
+  },
+  "intfloat/multilingual-e5-base": {
+   "sha": "d128750597153bb5987e10b1c3493a34e5a4502a",
+   "kosum_sayisi": 51,
+   "kaynak": "runs/*/metrics.json model_sha"
+  },
+  "sentence-transformers/paraphrase-mpnet-base-v2": {
+   "sha": "6cc9279c672dc57f94445ef259b28a1b736fec8f",
+   "kosum_sayisi": 22,
+   "kaynak": "runs/*/metrics.json model_sha; rakip/KURULUM.md satır 15"
+  },
+  "sentence-transformers/paraphrase-multilingual-mpnet-base-v2": {
+   "sha": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+   "kosum_sayisi": 257,
+   "kaynak": "runs/*/metrics.json model_sha; rakip/KURULUM.md satır 16"
+  }
+ },
+ "bolmeler": {
+  "offenseval_tr_seed42.json": {
+   "sha256": "1dfd94c760f31697f28056ef67662bb02ff4e54e5bd81d824f2f92da3bb3ab3f",
+   "kaynak": "data/data_manifest.md (Split dosyaları satırı) ile birebir"
+  },
+  "tsatweets_seed42.json": {
+   "sha256": "8d4fb9c1e20923f6bc70d8f8ac853c9e6f0bb8fb91f74500d5c274c949a86f1e",
+   "kaynak": "data/data_manifest.md (Split dosyaları satırı) ile birebir"
+  },
+  "ttc3600_seed42.json": {
+   "sha256": "cb6c65a270fe67ee9c4aa5d4667f3ecd8a85afbb350f694ec1fece164d581c08",
+   "kaynak": "data/data_manifest.md (Split dosyaları satırı) ile birebir"
+  }
+ },
+ "kshot_dondurulmus": {
+  "varyantlar/H02_kmeans/kshot": {
+   "dosya_sayisi": 50,
+   "dizin_ozeti_sha256": "d428dbcbe5ef80e329e4052607182399276e3817cf192bbf06818c0011a4aa94",
+   "ozet_tanimi": "sha256( sıralı '<dosya> <sha256>' satırları, '\\n' ile birleştirilmiş, UTF-8 )",
+   "tek_tek": "her dosyanın sha256'sı _ozet.json'daki kayıtla birebir"
+  },
+  "varyantlar/K5_H04_ttc/kshot": {
+   "dosya_sayisi": 25,
+   "dizin_ozeti_sha256": "825107fe5809a4b484c951924dcd4f40bbcf44929094084429bbe467ea835fe5",
+   "ozet_tanimi": "sha256( sıralı '<dosya> <sha256>' satırları, '\\n' ile birleştirilmiş, UTF-8 )",
+   "tek_tek": "her dosyanın sha256'sı _ozet.json'daki kayıtla birebir"
+  }
+ },
+ "kshot_test_kosumlari": {
+  "setfit_mmpnet": {
+   "kosum": 75,
+   "ozet_sha256": "d4e76ab2f3577664062d1be17b99ec14652ac84963a17bacca8d1f44c17b8202",
+   "ozet_tanimi": "sha256( '<set> <k> <tohum> <id1,id2,...>' satırları (set offe,tsat,ttc; k artan; tohum artan), '\\n', UTF-8 ) — runs/<kosum_id>/kshot_ids.json"
+  },
+  "ft_berturk": {
+   "kosum": 75,
+   "ozet_sha256": "d4e76ab2f3577664062d1be17b99ec14652ac84963a17bacca8d1f44c17b8202",
+   "ozet_tanimi": "sha256( '<set> <k> <tohum> <id1,id2,...>' satırları (set offe,tsat,ttc; k artan; tohum artan), '\\n', UTF-8 ) — runs/<kosum_id>/kshot_ids.json"
+  },
+  "H04": {
+   "kosum": 75,
+   "ozet_sha256": "90d0e7b7531dfab6f988be80b237ff9d7b30c3b3c54df74310d4fd9dba48afd2",
+   "ozet_tanimi": "sha256( '<set> <k> <tohum> <id1,id2,...>' satırları (set offe,tsat,ttc; k artan; tohum artan), '\\n', UTF-8 ) — runs/<kosum_id>/kshot_ids.json"
+  }
+ },
+ "ic_ice_kshot_denetimi": {
+  "setfit_mmpnet": {
+   "ic_ice": 60,
+   "toplam": 60,
+   "tanim": "aynı (set,tohum) için S(k) ⊂ S(2k), k ∈ {2,4,8,16}"
+  },
+  "ft_berturk": {
+   "ic_ice": 60,
+   "toplam": 60,
+   "tanim": "aynı (set,tohum) için S(k) ⊂ S(2k), k ∈ {2,4,8,16}"
+  },
+  "H04": {
+   "ic_ice": 0,
+   "toplam": 60,
+   "tanim": "aynı (set,tohum) için S(k) ⊂ S(2k), k ∈ {2,4,8,16}"
+  }
+ }
+}

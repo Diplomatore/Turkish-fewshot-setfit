@@ -1,0 +1,696 @@
+{
+ "tur2_faktoriyel": [
+  {
+   "kapsam": "tumu",
+   "sistem": "H04",
+   "ablasyon": 0.588689,
+   "faktoriyel": 0.58869,
+   "ok": true
+  },
+  {
+   "kapsam": "tumu",
+   "sistem": "H01",
+   "ablasyon": 0.567019,
+   "faktoriyel": 0.56702,
+   "ok": true
+  },
+  {
+   "kapsam": "tumu",
+   "sistem": "H02",
+   "ablasyon": 0.569743,
+   "faktoriyel": 0.56974,
+   "ok": true
+  },
+  {
+   "kapsam": "tumu",
+   "sistem": "EB",
+   "ablasyon": 0.528971,
+   "faktoriyel": 0.52897,
+   "ok": true
+  },
+  {
+   "kapsam": "tumu",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.018946,
+   "faktoriyel": 0.01895,
+   "ok": true
+  },
+  {
+   "kapsam": "tumu",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.02167,
+   "faktoriyel": 0.02167,
+   "ok": true
+  },
+  {
+   "kapsam": "offe",
+   "sistem": "H04",
+   "ablasyon": 0.623001,
+   "faktoriyel": 0.623,
+   "ok": true
+  },
+  {
+   "kapsam": "offe",
+   "sistem": "H01",
+   "ablasyon": 0.624363,
+   "faktoriyel": 0.62436,
+   "ok": true
+  },
+  {
+   "kapsam": "offe",
+   "sistem": "H02",
+   "ablasyon": 0.625011,
+   "faktoriyel": 0.62501,
+   "ok": true
+  },
+  {
+   "kapsam": "offe",
+   "sistem": "EB",
+   "ablasyon": 0.588021,
+   "faktoriyel": 0.58802,
+   "ok": true
+  },
+  {
+   "kapsam": "offe",
+   "olcu": "govde_kmeans",
+   "ablasyon": -0.00201,
+   "faktoriyel": -0.00201,
+   "ok": true
+  },
+  {
+   "kapsam": "offe",
+   "olcu": "secim_emrecan",
+   "ablasyon": -0.001362,
+   "faktoriyel": -0.00136,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat",
+   "sistem": "H04",
+   "ablasyon": 0.554376,
+   "faktoriyel": 0.55438,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat",
+   "sistem": "H01",
+   "ablasyon": 0.509674,
+   "faktoriyel": 0.50967,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat",
+   "sistem": "H02",
+   "ablasyon": 0.514475,
+   "faktoriyel": 0.51448,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat",
+   "sistem": "EB",
+   "ablasyon": 0.469922,
+   "faktoriyel": 0.46992,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.039901,
+   "faktoriyel": 0.0399,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.044702,
+   "faktoriyel": 0.0447,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k<=4",
+   "sistem": "H04",
+   "ablasyon": 0.515881,
+   "faktoriyel": 0.51588,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k<=4",
+   "sistem": "H01",
+   "ablasyon": 0.566665,
+   "faktoriyel": 0.56667,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k<=4",
+   "sistem": "H02",
+   "ablasyon": 0.592848,
+   "faktoriyel": 0.59285,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k<=4",
+   "sistem": "EB",
+   "ablasyon": 0.519287,
+   "faktoriyel": 0.51929,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k<=4",
+   "olcu": "govde_kmeans",
+   "ablasyon": -0.076967,
+   "faktoriyel": -0.07697,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k<=4",
+   "olcu": "secim_emrecan",
+   "ablasyon": -0.050784,
+   "faktoriyel": -0.05078,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k8",
+   "sistem": "H04",
+   "ablasyon": 0.659542,
+   "faktoriyel": 0.65954,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k8",
+   "sistem": "H01",
+   "ablasyon": 0.639313,
+   "faktoriyel": 0.63931,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k8",
+   "sistem": "H02",
+   "ablasyon": 0.608942,
+   "faktoriyel": 0.60894,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k8",
+   "sistem": "EB",
+   "ablasyon": 0.626978,
+   "faktoriyel": 0.62698,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k8",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.0506,
+   "faktoriyel": 0.0506,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k8",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.020229,
+   "faktoriyel": 0.02023,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k<=4",
+   "sistem": "H04",
+   "ablasyon": 0.488355,
+   "faktoriyel": 0.48835,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k<=4",
+   "sistem": "H01",
+   "ablasyon": 0.439416,
+   "faktoriyel": 0.43942,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k<=4",
+   "sistem": "H02",
+   "ablasyon": 0.451441,
+   "faktoriyel": 0.45144,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k<=4",
+   "sistem": "EB",
+   "ablasyon": 0.392942,
+   "faktoriyel": 0.39294,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k<=4",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.036914,
+   "faktoriyel": 0.03691,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k<=4",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.048939,
+   "faktoriyel": 0.04894,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k8",
+   "sistem": "H04",
+   "ablasyon": 0.559644,
+   "faktoriyel": 0.55964,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k8",
+   "sistem": "H01",
+   "ablasyon": 0.530051,
+   "faktoriyel": 0.53005,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k8",
+   "sistem": "H02",
+   "ablasyon": 0.517768,
+   "faktoriyel": 0.51777,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k8",
+   "sistem": "EB",
+   "ablasyon": 0.494745,
+   "faktoriyel": 0.49475,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k8",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.041876,
+   "faktoriyel": 0.04188,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k8",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.029593,
+   "faktoriyel": 0.02959,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k2",
+   "sistem": "H04",
+   "ablasyon": 0.476336,
+   "faktoriyel": 0.47634,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k2",
+   "sistem": "H01",
+   "ablasyon": 0.557735,
+   "faktoriyel": 0.55774,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k2",
+   "sistem": "H02",
+   "ablasyon": 0.587575,
+   "faktoriyel": 0.58757,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k2",
+   "sistem": "EB",
+   "ablasyon": 0.469513,
+   "faktoriyel": 0.46951,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k2",
+   "olcu": "govde_kmeans",
+   "ablasyon": -0.111238,
+   "faktoriyel": -0.11124,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k2",
+   "olcu": "secim_emrecan",
+   "ablasyon": -0.081399,
+   "faktoriyel": -0.0814,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k4",
+   "sistem": "H04",
+   "ablasyon": 0.555425,
+   "faktoriyel": 0.55543,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k4",
+   "sistem": "H01",
+   "ablasyon": 0.575595,
+   "faktoriyel": 0.57559,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k4",
+   "sistem": "H02",
+   "ablasyon": 0.598122,
+   "faktoriyel": 0.59812,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k4",
+   "sistem": "EB",
+   "ablasyon": 0.56906,
+   "faktoriyel": 0.56906,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k4",
+   "olcu": "govde_kmeans",
+   "ablasyon": -0.042696,
+   "faktoriyel": -0.0427,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k4",
+   "olcu": "secim_emrecan",
+   "ablasyon": -0.02017,
+   "faktoriyel": -0.02017,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k16",
+   "sistem": "H04",
+   "ablasyon": 0.679923,
+   "faktoriyel": 0.67992,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k16",
+   "sistem": "H01",
+   "ablasyon": 0.640837,
+   "faktoriyel": 0.64084,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k16",
+   "sistem": "H02",
+   "ablasyon": 0.66595,
+   "faktoriyel": 0.66595,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k16",
+   "sistem": "EB",
+   "ablasyon": 0.624722,
+   "faktoriyel": 0.62472,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k16",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.013973,
+   "faktoriyel": 0.01397,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k16",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.039087,
+   "faktoriyel": 0.03909,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k32",
+   "sistem": "H04",
+   "ablasyon": 0.743779,
+   "faktoriyel": 0.74378,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k32",
+   "sistem": "H01",
+   "ablasyon": 0.708336,
+   "faktoriyel": 0.70834,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k32",
+   "sistem": "H02",
+   "ablasyon": 0.664467,
+   "faktoriyel": 0.66447,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k32",
+   "sistem": "EB",
+   "ablasyon": 0.649832,
+   "faktoriyel": 0.64983,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k32",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.079312,
+   "faktoriyel": 0.07931,
+   "ok": true
+  },
+  {
+   "kapsam": "offe_k32",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.035443,
+   "faktoriyel": 0.03544,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k2",
+   "sistem": "H04",
+   "ablasyon": 0.466917,
+   "faktoriyel": 0.46692,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k2",
+   "sistem": "H01",
+   "ablasyon": 0.405568,
+   "faktoriyel": 0.40557,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k2",
+   "sistem": "H02",
+   "ablasyon": 0.425312,
+   "faktoriyel": 0.42531,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k2",
+   "sistem": "EB",
+   "ablasyon": 0.377908,
+   "faktoriyel": 0.37791,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k2",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.041605,
+   "faktoriyel": 0.04161,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k2",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.06135,
+   "faktoriyel": 0.06135,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k4",
+   "sistem": "H04",
+   "ablasyon": 0.509792,
+   "faktoriyel": 0.50979,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k4",
+   "sistem": "H01",
+   "ablasyon": 0.473264,
+   "faktoriyel": 0.47326,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k4",
+   "sistem": "H02",
+   "ablasyon": 0.477569,
+   "faktoriyel": 0.47757,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k4",
+   "sistem": "EB",
+   "ablasyon": 0.407976,
+   "faktoriyel": 0.40798,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k4",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.032223,
+   "faktoriyel": 0.03222,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k4",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.036528,
+   "faktoriyel": 0.03653,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k16",
+   "sistem": "H04",
+   "ablasyon": 0.626165,
+   "faktoriyel": 0.62617,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k16",
+   "sistem": "H01",
+   "ablasyon": 0.55594,
+   "faktoriyel": 0.55594,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k16",
+   "sistem": "H02",
+   "ablasyon": 0.565328,
+   "faktoriyel": 0.56533,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k16",
+   "sistem": "EB",
+   "ablasyon": 0.523807,
+   "faktoriyel": 0.52381,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k16",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.060837,
+   "faktoriyel": 0.06084,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k16",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.070225,
+   "faktoriyel": 0.07022,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k32",
+   "sistem": "H04",
+   "ablasyon": 0.609363,
+   "faktoriyel": 0.60936,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k32",
+   "sistem": "H01",
+   "ablasyon": 0.583547,
+   "faktoriyel": 0.58355,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k32",
+   "sistem": "H02",
+   "ablasyon": 0.586398,
+   "faktoriyel": 0.5864,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k32",
+   "sistem": "EB",
+   "ablasyon": 0.545172,
+   "faktoriyel": 0.54517,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k32",
+   "olcu": "govde_kmeans",
+   "ablasyon": 0.022964,
+   "faktoriyel": 0.02296,
+   "ok": true
+  },
+  {
+   "kapsam": "tsat_k32",
+   "olcu": "secim_emrecan",
+   "ablasyon": 0.025816,
+   "faktoriyel": 0.02582,
+   "ok": true
+  }
+ ],
+ "karar": [
+  {
+   "sistem": "H04",
+   "ablasyon": 0.588689,
+   "karar_dosyasi": 0.5887,
+   "ok": true
+  },
+  {
+   "sistem": "H01",
+   "ablasyon": 0.567019,
+   "karar_dosyasi": 0.567,
+   "ok": true
+  },
+  {
+   "sistem": "H02",
+   "ablasyon": 0.569743,
+   "karar_dosyasi": 0.5697,
+   "ok": true
+  },
+  {
+   "sistem": "EB",
+   "ablasyon": 0.528971,
+   "karar_dosyasi": 0.529,
+   "ok": true
+  },
+  {
+   "sistem": "H06a",
+   "ablasyon": 0.606071,
+   "karar_dosyasi": 0.6061,
+   "ok": true
+  },
+  {
+   "sistem": "H05a",
+   "ablasyon": 0.528173,
+   "karar_dosyasi": 0.5282,
+   "ok": true
+  },
+  {
+   "olcu": "karar-H04 p (H04>H02, tek yönlü)",
+   "ablasyon": 0.001714,
+   "karar_dosyasi": 0.001714,
+   "ok": true
+  },
+  {
+   "olcu": "karar-H06a Δ (H06a−H04)",
+   "ablasyon": 0.017383,
+   "karar_dosyasi": 0.0174,
+   "ok": true
+  },
+  {
+   "olcu": "karar-H05a Δ (H05a−H04)",
+   "ablasyon": -0.060516,
+   "karar_dosyasi": -0.0605,
+   "ok": true
+  }
+ ],
+ "hata": 0,
+ "kshot_EB_eq_H01": 50,
+ "kshot_H02_eq_H04": 50,
+ "kshot_H05a_eq_H04": 50,
+ "kshot_H06a_eq_H04": 0,
+ "test_onekli_kosum_kullanildi": 0
+}

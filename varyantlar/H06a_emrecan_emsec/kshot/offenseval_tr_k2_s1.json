@@ -1,0 +1,63 @@
+{
+ "set": "offenseval_tr",
+ "k": 2,
+ "seed": 1,
+ "yontem": "kmeans_merkez_en_yakin_uye",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 20,
+ "gomme": {
+  "govde": "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+  "sha": "7e10e2fbd7627fd0228eb2dbdc9e9da264442bbe",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu"
+ },
+ "secim_gomme": "emrecan@7e10e2fb",
+ "kmeans": {
+  "n_clusters": 2,
+  "n_init": 10,
+  "random_state": 1
+ },
+ "sinif_sirasi": [
+  1,
+  0
+ ],
+ "ids_sinif": {
+  "1": [
+   "offtr-21763",
+   "offtr-38998"
+  ],
+  "0": [
+   "offtr-40603",
+   "offtr-34829"
+  ]
+ },
+ "ids": [
+  "offtr-21763",
+  "offtr-38998",
+  "offtr-40603",
+  "offtr-34829"
+ ],
+ "ebeveyn_ids": [
+  "offtr-45671",
+  "offtr-26732",
+  "offtr-28278",
+  "offtr-45614"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 4,
+ "h02_ids": [
+  "offtr-17111",
+  "offtr-43572",
+  "offtr-24870",
+  "offtr-40603"
+ ],
+ "ayni_H02": false,
+ "ortak_H02": 1,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "1": 13.19188549,
+  "0": 14.93770485
+ }
+}

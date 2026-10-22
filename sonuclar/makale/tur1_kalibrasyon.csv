@@ -1,0 +1,13 @@
+bolme,kapsam,karsilastirma,n,ece_H04,ece_ref,delta,d_pos,d_neg,p_iki,test_turu
+test,offe,H04 vs setfit_mmpnet,25,0.194872683,0.2035583161,-0.008685633095,11,14,0.3387878537,"Wilcoxon iki yönlü, düzeltmesiz, (k,tohum) çiftleri (tanımlayıcı; iç içe k-shot → anti-konservatif)"
+test,offe,H04 vs ft_berturk,25,0.194872683,0.4150055264,-0.2201328433,2,23,4.172325134e-06,"Wilcoxon iki yönlü, düzeltmesiz, (k,tohum) çiftleri (tanımlayıcı; iç içe k-shot → anti-konservatif)"
+test,tsat,H04 vs setfit_mmpnet,25,0.2619740981,0.2145600804,0.04741401774,20,5,0.001452744007,"Wilcoxon iki yönlü, düzeltmesiz, (k,tohum) çiftleri (tanımlayıcı; iç içe k-shot → anti-konservatif)"
+test,tsat,H04 vs ft_berturk,25,0.2619740981,0.4322337634,-0.1702596653,1,24,1.132488251e-06,"Wilcoxon iki yönlü, düzeltmesiz, (k,tohum) çiftleri (tanımlayıcı; iç içe k-shot → anti-konservatif)"
+test,ttc,H04 vs setfit_mmpnet,25,0.08789205247,0.1164954132,-0.02860336071,7,18,0.004604637623,"Wilcoxon iki yönlü, düzeltmesiz, (k,tohum) çiftleri (tanımlayıcı; iç içe k-shot → anti-konservatif)"
+test,ttc,H04 vs ft_berturk,25,0.08789205247,0.07640684129,0.01148521118,9,16,0.9158032537,"Wilcoxon iki yönlü, düzeltmesiz, (k,tohum) çiftleri (tanımlayıcı; iç içe k-shot → anti-konservatif)"
+test,uc_set,H04 vs setfit_mmpnet,75,0.1815796112,0.1782046032,0.00337500798,38,37,0.9915736071,"Wilcoxon iki yönlü, düzeltmesiz, (k,tohum) çiftleri (tanımlayıcı; iç içe k-shot → anti-konservatif)"
+test,uc_set,H04 vs ft_berturk,75,0.1815796112,0.3078820437,-0.1263024325,12,63,2.691164463e-08,"Wilcoxon iki yönlü, düzeltmesiz, (k,tohum) çiftleri (tanımlayıcı; iç içe k-shot → anti-konservatif)"
+val,OffE+TSAT,H04 vs H02,50,0.2089302762,0.1357274162,0.07320285998,38,12,2.833898197e-06,"Wilcoxon iki yönlü, düzeltmesiz, 50 üçlü (tahlil-tur2 §2 öngörü 1 ile aynı test)"
+val,offe_k2,H04 vs H02,5,0.3168858658,0.06839850712,0.2484873587,,,,hücre ortalaması (tanımlayıcı)
+valfs,OffE+TSAT,H04 vs H02,50,0.208953367,0.1453757983,0.06357756867,42,8,2.124677323e-09,"Wilcoxon iki yönlü, düzeltmesiz, 50 üçlü (tahlil-tur2 §2 öngörü 1 ile aynı test)"
+valfs,offe_k2,H04 vs H02,5,0.187717413,0.056916656,0.130800757,,,,hücre ortalaması (tanımlayıcı)

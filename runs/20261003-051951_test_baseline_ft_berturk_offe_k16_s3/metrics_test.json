@@ -1,0 +1,24 @@
+{
+ "test_accuracy": 0.42658730158730157,
+ "test_macro_f1": 0.4205199983144512,
+ "test_f1_NOT": 0.47981486243250193,
+ "test_f1_OFF": 0.3612251341964004,
+ "test_karisiklik": [
+  [
+   933,
+   1879
+  ],
+  [
+   144,
+   572
+  ]
+ ],
+ "n_test": 3528,
+ "val_bitbit": 1,
+ "val_referans": "runs\\20261001-041746_baseline_ft_berturk_offe_k16_s3\\metrics.json",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "val_macro_f1": 0.44112111792123126,
+ "valfs_macro_f1": 0.5495495495495495,
+ "val_accuracy": 0.45022054190296157,
+ "valfs_accuracy": 0.58
+}

@@ -1,0 +1,62 @@
+{
+ "n_kosum": 100,
+ "yontemler": [
+  "ft_berturk",
+  "setfit_mmpnet"
+ ],
+ "max_metrik_yeniden_hesap_farki": 0.0,
+ "seedler_arasi_kshot_ortusme_max": {
+  "offe_k2": 0,
+  "offe_k4": 0,
+  "offe_k8": 0,
+  "offe_k16": 1,
+  "offe_k32": 1,
+  "tsat_k2": 0,
+  "tsat_k4": 0,
+  "tsat_k8": 1,
+  "tsat_k16": 2,
+  "tsat_k32": 6
+ },
+ "kshot_yontemler_ayni_ornek_hepsi": true,
+ "kshot_ic_ice_hepsi": true,
+ "tsat_url_kisayolu": {
+  "ft_berturk": {
+   "yanlis_positive_url_var": 0.4197,
+   "yanlis_positive_url_yok": 0.2091,
+   "spearman_kshotURL_vs_fark": 0.2263,
+   "p": 0.2768,
+   "n": 25
+  },
+  "setfit_mmpnet": {
+   "yanlis_positive_url_var": 0.6116,
+   "yanlis_positive_url_yok": 0.2172,
+   "spearman_kshotURL_vs_fark": 0.6032,
+   "p": 0.0014,
+   "n": 25
+  }
+ },
+ "bir_ornek": {
+  "offe": {
+   "n_valfs": 200,
+   "acc_puan": 0.5,
+   "mf1_puan_ort": 0.5617,
+   "mf1_puan_p90": 0.681
+  },
+  "tsat": {
+   "n_valfs": 300,
+   "acc_puan": 0.3333,
+   "mf1_puan_ort": 0.3615,
+   "mf1_puan_p90": 0.4819
+  }
+ },
+ "bootstrap": {
+  "offe": {
+   "valfs_mf1_bootstrap_se_ort": 0.034,
+   "setfit_ft_fark_bootstrap_se_ort": 0.0432
+  },
+  "tsat": {
+   "valfs_mf1_bootstrap_se_ort": 0.0277,
+   "setfit_ft_fark_bootstrap_se_ort": 0.0352
+  }
+ }
+}

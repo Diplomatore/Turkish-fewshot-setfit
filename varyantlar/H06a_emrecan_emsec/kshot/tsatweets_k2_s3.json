@@ -1,0 +1,75 @@
+{
+ "set": "tsatweets",
+ "k": 2,
+ "seed": 3,
+ "yontem": "kmeans_merkez_en_yakin_uye",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 20,
+ "gomme": {
+  "govde": "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+  "sha": "7e10e2fbd7627fd0228eb2dbdc9e9da264442bbe",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu"
+ },
+ "secim_gomme": "emrecan@7e10e2fb",
+ "kmeans": {
+  "n_clusters": 2,
+  "n_init": 10,
+  "random_state": 3
+ },
+ "sinif_sirasi": [
+  0,
+  1,
+  2
+ ],
+ "ids_sinif": {
+  "0": [
+   "tsat-negative-0708",
+   "tsat-negative-2554"
+  ],
+  "1": [
+   "tsat-notr-0418",
+   "tsat-notr-1429"
+  ],
+  "2": [
+   "tsat-positive-1129",
+   "tsat-positive-0405"
+  ]
+ },
+ "ids": [
+  "tsat-negative-0708",
+  "tsat-negative-2554",
+  "tsat-notr-0418",
+  "tsat-notr-1429",
+  "tsat-positive-1129",
+  "tsat-positive-0405"
+ ],
+ "ebeveyn_ids": [
+  "tsat-negative-2532",
+  "tsat-negative-2405",
+  "tsat-notr-0404",
+  "tsat-notr-0841",
+  "tsat-positive-1145",
+  "tsat-positive-1129"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 5,
+ "h02_ids": [
+  "tsat-negative-0948",
+  "tsat-negative-1227",
+  "tsat-notr-0695",
+  "tsat-notr-0371",
+  "tsat-positive-0838",
+  "tsat-positive-0251"
+ ],
+ "ayni_H02": false,
+ "ortak_H02": 0,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "0": 14.50514811,
+  "1": 14.65777308,
+  "2": 14.40744656
+ }
+}

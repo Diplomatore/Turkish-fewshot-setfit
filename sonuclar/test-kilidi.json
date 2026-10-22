@@ -1,0 +1,11 @@
+{
+ "acik": true,
+ "acilis": "2026-10-03T03:06:16",
+ "gerekce": "konu.md ÖN-KAYIT madde 4 + tarihli ek 2026-10-02 (Karar 2: A); TTC val doğrulama kararı verildi ve kaydedildi (kullanıcı talimatı)",
+ "karar_k5_ttc": {
+  "dosya": "sonuclar/karar-K5-ttc.md",
+  "sha256": "1df39c6f2839d4ad98feee7b493caf6f19edcb8bc669ba7d937e363f6cd19b85",
+  "karar": "GENELLEŞTİ"
+ },
+ "kural": "Test BİR KEZ; kuyruklar bitene kadar hiçbir test skoru okunmaz/yorumlanmaz; rc=98 veya beklenti ihlali → DUR; test sonucuna göre seçim/ayar/kapsam değişmez."
+}

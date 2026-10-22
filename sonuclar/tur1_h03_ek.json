@@ -1,0 +1,800 @@
+{
+ "kollar": {
+  "EB": "baseline_setfit_mmpnet",
+  "H03": "H03_setfit_mmpnet_metasil"
+ },
+ "mekanik": {
+  "offe": {
+   "onisleme_silinen_belirtec_val": {
+    "min": 2335,
+    "max": 2335
+   },
+   "onisleme_silinen_url_val": {
+    "min": 0,
+    "max": 0
+   },
+   "onisleme_silinen_user_val": {
+    "min": 2335,
+    "max": 2335
+   },
+   "onisleme_silinen_checkin_val": {
+    "min": 0,
+    "max": 0
+   },
+   "onisleme_degisen_metin_val": {
+    "min": 1521,
+    "max": 1521
+   },
+   "onisleme_bos_kalan": {
+    "min": 0,
+    "max": 0
+   },
+   "onisleme_n_val": {
+    "min": 3174,
+    "max": 3174
+   },
+   "onisleme_silinen_belirtec_valfs": {
+    "min": 155,
+    "max": 155
+   },
+   "onisleme_degisen_metin_valfs": {
+    "min": 98,
+    "max": 98
+   },
+   "onisleme_bos_kalan_valfs": {
+    "min": 0,
+    "max": 0
+   },
+   "onisleme_silinen_belirtec_train": {
+    "min": 1,
+    "max": 62
+   },
+   "onisleme_degisen_metin_train": {
+    "min": 1,
+    "max": 37
+   },
+   "onisleme_n_train": {
+    "min": 4,
+    "max": 64
+   },
+   "kshot_ayni_ebeveyn": {
+    "min": 1,
+    "max": 1
+   },
+   "onisleme": [
+    "metasil"
+   ]
+  },
+  "tsat": {
+   "onisleme_silinen_belirtec_val": {
+    "min": 241,
+    "max": 241
+   },
+   "onisleme_silinen_url_val": {
+    "min": 141,
+    "max": 141
+   },
+   "onisleme_silinen_user_val": {
+    "min": 45,
+    "max": 45
+   },
+   "onisleme_silinen_checkin_val": {
+    "min": 55,
+    "max": 55
+   },
+   "onisleme_degisen_metin_val": {
+    "min": 161,
+    "max": 161
+   },
+   "onisleme_bos_kalan": {
+    "min": 1,
+    "max": 1
+   },
+   "onisleme_n_val": {
+    "min": 593,
+    "max": 593
+   },
+   "onisleme_silinen_belirtec_valfs": {
+    "min": 149,
+    "max": 149
+   },
+   "onisleme_degisen_metin_valfs": {
+    "min": 94,
+    "max": 94
+   },
+   "onisleme_bos_kalan_valfs": {
+    "min": 1,
+    "max": 1
+   },
+   "onisleme_silinen_belirtec_train": {
+    "min": 0,
+    "max": 57
+   },
+   "onisleme_degisen_metin_train": {
+    "min": 0,
+    "max": 35
+   },
+   "onisleme_n_train": {
+    "min": 6,
+    "max": 96
+   },
+   "kshot_ayni_ebeveyn": {
+    "min": 1,
+    "max": 1
+   },
+   "onisleme": [
+    "metasil"
+   ]
+  }
+ },
+ "mekanik_yeniden_hesap": {
+  "offe": {
+   "val_degisen": 1521,
+   "valfs_degisen": 98,
+   "val_bos": 0,
+   "val_n": 3174,
+   "val_url": 0,
+   "val_user": 1521,
+   "val_checkin": 0,
+   "valfs_url": 0,
+   "valfs_user": 98
+  },
+  "tsat": {
+   "val_degisen": 161,
+   "valfs_degisen": 94,
+   "val_bos": 1,
+   "val_n": 593,
+   "val_url": 134,
+   "val_user": 55,
+   "val_checkin": 55,
+   "valfs_url": 83,
+   "valfs_user": 31
+  }
+ },
+ "onsel_altgrup": {
+  "offe_val_user": {
+   "n_var": 1521,
+   "n_yok": 1653,
+   "NOT_var": 0.78,
+   "OFF_var": 0.22,
+   "NOT_yok": 0.832,
+   "OFF_yok": 0.168
+  },
+  "offe_val_fewshot_user": {
+   "n_var": 98,
+   "n_yok": 102,
+   "NOT_var": 0.48,
+   "OFF_var": 0.52,
+   "NOT_yok": 0.52,
+   "OFF_yok": 0.48
+  },
+  "tsat_val_url": {
+   "n_var": 134,
+   "n_yok": 459,
+   "negative_var": 0.194,
+   "notr_var": 0.321,
+   "positive_var": 0.485,
+   "negative_yok": 0.588,
+   "notr_yok": 0.218,
+   "positive_yok": 0.194
+  },
+  "tsat_val_user": {
+   "n_var": 55,
+   "n_yok": 538,
+   "negative_var": 0.309,
+   "notr_var": 0.218,
+   "positive_var": 0.473,
+   "negative_yok": 0.519,
+   "notr_yok": 0.243,
+   "positive_yok": 0.238
+  },
+  "tsat_val_checkin": {
+   "n_var": 55,
+   "n_yok": 538,
+   "negative_var": 0.127,
+   "notr_var": 0.4,
+   "positive_var": 0.473,
+   "negative_yok": 0.537,
+   "notr_yok": 0.225,
+   "positive_yok": 0.238
+  },
+  "tsat_val_fewshot_url": {
+   "n_var": 83,
+   "n_yok": 217,
+   "negative_var": 0.084,
+   "notr_var": 0.41,
+   "positive_var": 0.506,
+   "negative_yok": 0.429,
+   "notr_yok": 0.304,
+   "positive_yok": 0.267
+  },
+  "tsat_val_fewshot_user": {
+   "n_var": 31,
+   "n_yok": 269,
+   "negative_var": 0.161,
+   "notr_var": 0.258,
+   "positive_var": 0.581,
+   "negative_yok": 0.353,
+   "notr_yok": 0.342,
+   "positive_yok": 0.305
+  },
+  "tsat_val_fewshot_checkin": {
+   "n_var": 35,
+   "n_yok": 265,
+   "negative_var": 0.029,
+   "notr_var": 0.429,
+   "positive_var": 0.543,
+   "negative_yok": 0.374,
+   "notr_yok": 0.321,
+   "positive_yok": 0.306
+  }
+ },
+ "eslesik": {
+  "offe:val_dogru_degisen": {
+   "n": 25,
+   "ebeveyn": 855.04,
+   "h03": 894.52,
+   "delta_puan": 3948.0,
+   "arti": 16,
+   "eksi": 9,
+   "p": 0.08028610906161522
+  },
+  "offe:val_dogru_degismeyen": {
+   "n": 25,
+   "ebeveyn": 993.12,
+   "h03": 956.88,
+   "delta_puan": -3624.0,
+   "arti": 8,
+   "eksi": 17,
+   "p": 0.06724975168512769
+  },
+  "offe:val_mf1_user": {
+   "n": 25,
+   "ebeveyn": 0.5147,
+   "h03": 0.5387,
+   "delta_puan": 2.41,
+   "arti": 15,
+   "eksi": 10,
+   "p": 0.05157625675201416
+  },
+  "offe:val_mf1_usersiz": {
+   "n": 25,
+   "ebeveyn": 0.5145,
+   "h03": 0.5018,
+   "delta_puan": -1.27,
+   "arti": 6,
+   "eksi": 19,
+   "p": 0.02747941017150879
+  },
+  "offe:val_off_user": {
+   "n": 25,
+   "ebeveyn": 0.5378,
+   "h03": 0.4963,
+   "delta_puan": -4.15,
+   "arti": 7,
+   "eksi": 18,
+   "p": 0.07798781522143003
+  },
+  "offe:val_off_user_fark": {
+   "n": 25,
+   "ebeveyn": 0.1005,
+   "h03": 0.0298,
+   "delta_puan": -7.07,
+   "arti": 8,
+   "eksi": 17,
+   "p": 0.05875152349472046
+  },
+  "offe:val_off_usersiz": {
+   "n": 25,
+   "ebeveyn": 0.4373,
+   "h03": 0.4665,
+   "delta_puan": 2.92,
+   "arti": 17,
+   "eksi": 8,
+   "p": 0.12841597247042036
+  },
+  "offe:valfs_dogru_degisen": {
+   "n": 25,
+   "ebeveyn": 59.8,
+   "h03": 59.84,
+   "delta_puan": 4.0,
+   "arti": 11,
+   "eksi": 12,
+   "p": 0.9149782595721606
+  },
+  "offe:valfs_dogru_degismeyen": {
+   "n": 25,
+   "ebeveyn": 61.52,
+   "h03": 60.44,
+   "delta_puan": -108.0,
+   "arti": 8,
+   "eksi": 13,
+   "p": 0.06362437240320082
+  },
+  "offe:valfs_mf1_user": {
+   "n": 25,
+   "ebeveyn": 0.5789,
+   "h03": 0.5893,
+   "delta_puan": 1.04,
+   "arti": 14,
+   "eksi": 11,
+   "p": 0.3809836506843567
+  },
+  "offe:valfs_mf1_usersiz": {
+   "n": 25,
+   "ebeveyn": 0.584,
+   "h03": 0.571,
+   "delta_puan": -1.3,
+   "arti": 8,
+   "eksi": 14,
+   "p": 0.04951016737334315
+  },
+  "offe:valfs_off_user": {
+   "n": 25,
+   "ebeveyn": 0.5943,
+   "h03": 0.5669,
+   "delta_puan": -2.73,
+   "arti": 8,
+   "eksi": 16,
+   "p": 0.1792960462664116
+  },
+  "offe:valfs_off_user_fark": {
+   "n": 25,
+   "ebeveyn": 0.0653,
+   "h03": 0.0187,
+   "delta_puan": -4.66,
+   "arti": 8,
+   "eksi": 16,
+   "p": 0.09185084396186832
+  },
+  "offe:valfs_off_usersiz": {
+   "n": 25,
+   "ebeveyn": 0.529,
+   "h03": 0.5482,
+   "delta_puan": 1.92,
+   "arti": 15,
+   "eksi": 7,
+   "p": 0.2625603013701645
+  },
+  "tsat:val_R_pos_checkin": {
+   "n": 25,
+   "ebeveyn": 0.8631,
+   "h03": 0.4708,
+   "delta_puan": -39.23,
+   "arti": 1,
+   "eksi": 24,
+   "p": 3.0283174379527865e-05
+  },
+  "tsat:val_R_pos_url": {
+   "n": 25,
+   "ebeveyn": 0.7649,
+   "h03": 0.544,
+   "delta_puan": -22.09,
+   "arti": 0,
+   "eksi": 24,
+   "p": 1.816160646059112e-05
+  },
+  "tsat:val_R_pos_urlsiz": {
+   "n": 25,
+   "ebeveyn": 0.4746,
+   "h03": 0.4656,
+   "delta_puan": -0.9,
+   "arti": 10,
+   "eksi": 13,
+   "p": 0.7609067270751141
+  },
+  "tsat:val_checkin_tahmin_pos": {
+   "n": 25,
+   "ebeveyn": 0.8182,
+   "h03": 0.392,
+   "delta_puan": -42.62,
+   "arti": 1,
+   "eksi": 24,
+   "p": 2.6899964136066632e-05
+  },
+  "tsat:val_dogru_degisen": {
+   "n": 25,
+   "ebeveyn": 80.04,
+   "h03": 77.96,
+   "delta_puan": -208.0,
+   "arti": 10,
+   "eksi": 13,
+   "p": 0.5028942040062896
+  },
+  "tsat:val_dogru_degismeyen": {
+   "n": 25,
+   "ebeveyn": 206.4,
+   "h03": 210.56,
+   "delta_puan": 416.0,
+   "arti": 14,
+   "eksi": 8,
+   "p": 0.3806247005026838
+  },
+  "tsat:val_fp_checkin": {
+   "n": 25,
+   "ebeveyn": 0.7779,
+   "h03": 0.3214,
+   "delta_puan": -45.66,
+   "arti": 1,
+   "eksi": 24,
+   "p": 2.680980853906155e-05
+  },
+  "tsat:val_fp_fark": {
+   "n": 25,
+   "ebeveyn": 0.3944,
+   "h03": 0.153,
+   "delta_puan": -24.14,
+   "arti": 2,
+   "eksi": 23,
+   "p": 5.245208740234375e-06
+  },
+  "tsat:val_fp_url_var": {
+   "n": 25,
+   "ebeveyn": 0.6116,
+   "h03": 0.3513,
+   "delta_puan": -26.03,
+   "arti": 2,
+   "eksi": 23,
+   "p": 1.7657410479326745e-05
+  },
+  "tsat:val_fp_url_yok": {
+   "n": 25,
+   "ebeveyn": 0.2172,
+   "h03": 0.1983,
+   "delta_puan": -1.89,
+   "arti": 11,
+   "eksi": 14,
+   "p": 0.3529964170975983
+  },
+  "tsat:val_fp_yalniz_url": {
+   "n": 25,
+   "ebeveyn": 0.491,
+   "h03": 0.373,
+   "delta_puan": -11.8,
+   "arti": 4,
+   "eksi": 20,
+   "p": 0.0013634053516012007
+  },
+  "tsat:val_mf1_meta_var": {
+   "n": 25,
+   "ebeveyn": 0.4114,
+   "h03": 0.451,
+   "delta_puan": 3.96,
+   "arti": 18,
+   "eksi": 7,
+   "p": 0.011453330516815186
+  },
+  "tsat:val_mf1_meta_yok": {
+   "n": 25,
+   "ebeveyn": 0.424,
+   "h03": 0.4344,
+   "delta_puan": 1.04,
+   "arti": 16,
+   "eksi": 8,
+   "p": 0.09185084396186832
+  },
+  "tsat:val_tahmin_negative_meta_yok": {
+   "n": 25,
+   "ebeveyn": 0.4145,
+   "h03": 0.4208,
+   "delta_puan": 0.63,
+   "arti": 12,
+   "eksi": 12,
+   "p": 0.9544267516048244
+  },
+  "tsat:val_tahmin_notr_meta_yok": {
+   "n": 25,
+   "ebeveyn": 0.3388,
+   "h03": 0.3335,
+   "delta_puan": -0.53,
+   "arti": 11,
+   "eksi": 13,
+   "p": 0.9772052367637482
+  },
+  "tsat:val_tahmin_positive_meta_yok": {
+   "n": 25,
+   "ebeveyn": 0.2467,
+   "h03": 0.2456,
+   "delta_puan": -0.1,
+   "arti": 13,
+   "eksi": 11,
+   "p": 0.46612733782322324
+  },
+  "tsat:valfs_R_pos_checkin": {
+   "n": 25,
+   "ebeveyn": 0.8779,
+   "h03": 0.4989,
+   "delta_puan": -37.89,
+   "arti": 1,
+   "eksi": 24,
+   "p": 3.144065409294515e-05
+  },
+  "tsat:valfs_R_pos_url": {
+   "n": 25,
+   "ebeveyn": 0.7952,
+   "h03": 0.5686,
+   "delta_puan": -22.67,
+   "arti": 1,
+   "eksi": 24,
+   "p": 1.6456911697685275e-05
+  },
+  "tsat:valfs_R_pos_urlsiz": {
+   "n": 25,
+   "ebeveyn": 0.4566,
+   "h03": 0.4572,
+   "delta_puan": 0.07,
+   "arti": 12,
+   "eksi": 11,
+   "p": 0.8671175261917602
+  },
+  "tsat:valfs_checkin_tahmin_pos": {
+   "n": 25,
+   "ebeveyn": 0.8274,
+   "h03": 0.4309,
+   "delta_puan": -39.66,
+   "arti": 1,
+   "eksi": 24,
+   "p": 4.563018208036594e-05
+  },
+  "tsat:valfs_dogru_degisen": {
+   "n": 25,
+   "ebeveyn": 49.72,
+   "h03": 47.2,
+   "delta_puan": -252.0,
+   "arti": 7,
+   "eksi": 15,
+   "p": 0.19366083580357685
+  },
+  "tsat:valfs_dogru_degismeyen": {
+   "n": 25,
+   "ebeveyn": 95.92,
+   "h03": 98.44,
+   "delta_puan": 252.0,
+   "arti": 13,
+   "eksi": 9,
+   "p": 0.2292324268772984
+  },
+  "tsat:valfs_fp_fark": {
+   "n": 25,
+   "ebeveyn": 0.3774,
+   "h03": 0.1659,
+   "delta_puan": -21.15,
+   "arti": 3,
+   "eksi": 22,
+   "p": 3.1948089599609375e-05
+  },
+  "tsat:valfs_fp_url_var": {
+   "n": 25,
+   "ebeveyn": 0.6078,
+   "h03": 0.3805,
+   "delta_puan": -22.73,
+   "arti": 2,
+   "eksi": 23,
+   "p": 3.398470666256029e-05
+  },
+  "tsat:valfs_fp_url_yok": {
+   "n": 25,
+   "ebeveyn": 0.2304,
+   "h03": 0.2146,
+   "delta_puan": -1.58,
+   "arti": 9,
+   "eksi": 16,
+   "p": 0.4509880605291412
+  }
+ },
+ "hucre": {
+  "tsat:val_fp_url_var:k2": {
+   "EB": 0.696,
+   "H03": 0.426
+  },
+  "tsat:val_fp_url_var:k4": {
+   "EB": 0.658,
+   "H03": 0.391
+  },
+  "tsat:val_fp_url_var:k8": {
+   "EB": 0.606,
+   "H03": 0.368
+  },
+  "tsat:val_fp_url_var:k16": {
+   "EB": 0.594,
+   "H03": 0.336
+  },
+  "tsat:val_fp_url_var:k32": {
+   "EB": 0.504,
+   "H03": 0.235
+  },
+  "tsat:val_fp_fark:k2": {
+   "EB": 0.425,
+   "H03": 0.143
+  },
+  "tsat:val_fp_fark:k4": {
+   "EB": 0.32,
+   "H03": 0.164
+  },
+  "tsat:val_fp_fark:k8": {
+   "EB": 0.423,
+   "H03": 0.191
+  },
+  "tsat:val_fp_fark:k16": {
+   "EB": 0.44,
+   "H03": 0.16
+  },
+  "tsat:val_fp_fark:k32": {
+   "EB": 0.364,
+   "H03": 0.107
+  },
+  "tsat:val_checkin_tahmin_pos:k2": {
+   "EB": 0.829,
+   "H03": 0.378
+  },
+  "tsat:val_checkin_tahmin_pos:k4": {
+   "EB": 0.789,
+   "H03": 0.415
+  },
+  "tsat:val_checkin_tahmin_pos:k8": {
+   "EB": 0.818,
+   "H03": 0.4
+  },
+  "tsat:val_checkin_tahmin_pos:k16": {
+   "EB": 0.844,
+   "H03": 0.393
+  },
+  "tsat:val_checkin_tahmin_pos:k32": {
+   "EB": 0.811,
+   "H03": 0.375
+  },
+  "tsat:val_R_pos_url:k2": {
+   "EB": 0.732,
+   "H03": 0.422
+  },
+  "tsat:val_R_pos_url:k4": {
+   "EB": 0.766,
+   "H03": 0.498
+  },
+  "tsat:val_R_pos_url:k8": {
+   "EB": 0.745,
+   "H03": 0.545
+  },
+  "tsat:val_R_pos_url:k16": {
+   "EB": 0.763,
+   "H03": 0.612
+  },
+  "tsat:val_R_pos_url:k32": {
+   "EB": 0.818,
+   "H03": 0.643
+  },
+  "offe:val_off_user_fark:k2": {
+   "EB": 0.053,
+   "H03": 0.035
+  },
+  "offe:val_off_user_fark:k4": {
+   "EB": -0.147,
+   "H03": 0.001
+  },
+  "offe:val_off_user_fark:k8": {
+   "EB": 0.126,
+   "H03": 0.024
+  },
+  "offe:val_off_user_fark:k16": {
+   "EB": 0.237,
+   "H03": 0.032
+  },
+  "offe:val_off_user_fark:k32": {
+   "EB": 0.234,
+   "H03": 0.056
+  },
+  "offe:val_off_user:k2": {
+   "EB": 0.606,
+   "H03": 0.642
+  },
+  "offe:val_off_user:k4": {
+   "EB": 0.336,
+   "H03": 0.421
+  },
+  "offe:val_off_user:k8": {
+   "EB": 0.574,
+   "H03": 0.498
+  },
+  "offe:val_off_user:k16": {
+   "EB": 0.576,
+   "H03": 0.435
+  },
+  "offe:val_off_user:k32": {
+   "EB": 0.596,
+   "H03": 0.485
+  },
+  "offe:val_off_usersiz:k2": {
+   "EB": 0.554,
+   "H03": 0.607
+  },
+  "offe:val_off_usersiz:k4": {
+   "EB": 0.482,
+   "H03": 0.42
+  },
+  "offe:val_off_usersiz:k8": {
+   "EB": 0.449,
+   "H03": 0.474
+  },
+  "offe:val_off_usersiz:k16": {
+   "EB": 0.339,
+   "H03": 0.403
+  },
+  "offe:val_off_usersiz:k32": {
+   "EB": 0.363,
+   "H03": 0.428
+  }
+ },
+ "ornek_duzeyi_ayristirma": {
+  "offe_valfs": {
+   "meta_var_n": 98.0,
+   "meta_var_tahmin_degisen_pay": 0.154,
+   "meta_var_net_dogru": 0.04,
+   "meta_var_NOT_net_dogru": 1.36,
+   "meta_var_OFF_net_dogru": -1.32,
+   "meta_yok_n": 102.0,
+   "meta_yok_tahmin_degisen_pay": 0.106,
+   "meta_yok_net_dogru": -1.08,
+   "meta_yok_NOT_net_dogru": -1.52,
+   "meta_yok_OFF_net_dogru": 0.44
+  },
+  "offe_val": {
+   "meta_var_n": 1521.0,
+   "meta_var_tahmin_degisen_pay": 0.162,
+   "meta_var_net_dogru": 39.48,
+   "meta_var_NOT_net_dogru": 51.28,
+   "meta_var_OFF_net_dogru": -11.8,
+   "meta_yok_n": 1653.0,
+   "meta_yok_tahmin_degisen_pay": 0.124,
+   "meta_yok_net_dogru": -36.24,
+   "meta_yok_NOT_net_dogru": -42.28,
+   "meta_yok_OFF_net_dogru": 6.04
+  },
+  "tsat_valfs": {
+   "meta_var_n": 94.0,
+   "meta_var_tahmin_degisen_pay": 0.34,
+   "meta_var_net_dogru": -2.52,
+   "meta_var_negative_net_dogru": 1.48,
+   "meta_var_notr_net_dogru": 6.32,
+   "meta_var_positive_net_dogru": -10.32,
+   "meta_yok_n": 206.0,
+   "meta_yok_tahmin_degisen_pay": 0.21,
+   "meta_yok_net_dogru": 2.52,
+   "meta_yok_negative_net_dogru": 2.16,
+   "meta_yok_notr_net_dogru": -0.48,
+   "meta_yok_positive_net_dogru": 0.84
+  },
+  "tsat_val": {
+   "meta_var_n": 161.0,
+   "meta_var_tahmin_degisen_pay": 0.359,
+   "meta_var_net_dogru": -2.08,
+   "meta_var_negative_net_dogru": 5.04,
+   "meta_var_notr_net_dogru": 9.36,
+   "meta_var_positive_net_dogru": -16.48,
+   "meta_yok_n": 432.0,
+   "meta_yok_tahmin_degisen_pay": 0.201,
+   "meta_yok_net_dogru": 4.16,
+   "meta_yok_negative_net_dogru": 3.44,
+   "meta_yok_notr_net_dogru": -0.6,
+   "meta_yok_positive_net_dogru": 1.32
+  }
+ },
+ "egitimde_silme_olmayan_kosumlar": [
+  {
+   "set": "tsat",
+   "k": 2,
+   "seed": 2,
+   "meta_yok_tahmin_degisen": 0,
+   "meta_yok_n": 432,
+   "meta_var_tahmin_degisen": 14,
+   "meta_var_n": 161
+  }
+ ],
+ "EB_Z1_spearman": {
+  "rho": 0.603,
+  "p": 0.0014
+ },
+ "H03_Z1_spearman": {
+  "rho": -0.033,
+  "p": 0.8768
+ }
+}

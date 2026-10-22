@@ -1,0 +1,101 @@
+{
+ "spearman_d1_d2": {
+  "rho": 0.6160384153661465,
+  "p": 1.9141050132635e-06
+ },
+ "pearson_d1_d2": {
+  "r": 0.7645471041608666,
+  "p": 1.0341217077718731e-10
+ },
+ "spearman_d1_ebeveyn": -0.41512605042016804,
+ "spearman_d2_ebeveyn": -0.5225930372148859,
+ "spearman_v1_v2_hucre_ici": 0.23999999999999994,
+ "dort_ceyrek": {
+  "ikisi_arti": 31,
+  "yalniz_H01": 7,
+  "yalniz_H02": 4,
+  "ikisi_eksi": 8
+ },
+ "kahin_max_delta": 0.05924925148559004,
+ "toplamsal_delta": 0.07881922268870704,
+ "H02_eksi_H01": {
+  "delta": 0.002724457209601887,
+  "p_iki_yonlu": 0.5720861414815896,
+  "H02_onde": 26
+ },
+ "band_delta_puan": {
+  "offe_k<=4": {
+   "H01": 4.74,
+   "H02": 7.36
+  },
+  "offe_k8": {
+   "H01": 1.23,
+   "H02": -1.8
+  },
+  "offe_k>=16": {
+   "H01": 3.73,
+   "H02": 2.79
+  },
+  "tsat_k<=4": {
+   "H01": 4.65,
+   "H02": 5.85
+  },
+  "tsat_k8": {
+   "H01": 3.53,
+   "H02": 2.3
+  },
+  "tsat_k>=16": {
+   "H01": 3.53,
+   "H02": 4.14
+  }
+ },
+ "ebeveyn_alt_ceyrek": {
+  "n": 13,
+  "H01": 0.09152621412726324,
+  "H02": 0.11493852061267086,
+  "H01_ust": 0.01925752306278938,
+  "H02_ust": 0.014713276472783844
+ },
+ "ornek_duzeyi_val": {
+  "duzelt_H01": 306.76,
+  "duzelt_H02": 388.98,
+  "duzelt_jaccard": 0.3033201352924468,
+  "boz_jaccard": 0.2309772365930797,
+  "H01_H02_tahmin_uyum": 0.558289421533093,
+  "EB_H01_uyum": 0.6293260056678897,
+  "EB_H02_uyum": 0.5783612318043633,
+  "hata_ortak_H01_H02": 0.38446490560765034,
+  "ikisi_de_dogru_eb_yanlis_pay": 0.18784252982369712,
+  "phi_dogruluk_H01_H02": 0.19882634007357938,
+  "phi_dogruluk_EB_H01": 0.3509008663572367,
+  "phi_dogruluk_EB_H02": 0.25467961010063295
+ },
+ "ornek_duzeyi_val_offe": {
+  "duzelt_H01": 506.84,
+  "duzelt_H02": 659.08,
+  "duzelt_jaccard": 0.3289705396352926,
+  "boz_jaccard": 0.21627756205874862,
+  "H01_H02_tahmin_uyum": 0.6288216761184625,
+  "EB_H01_uyum": 0.6796975425330812,
+  "EB_H02_uyum": 0.6428607435412728,
+  "hata_ortak_H01_H02": 0.3575893687779497,
+  "ikisi_de_dogru_eb_yanlis_pay": 0.21598461127066945,
+  "phi_dogruluk_H01_H02": 0.21879592395511768,
+  "phi_dogruluk_EB_H01": 0.35049263934433533,
+  "phi_dogruluk_EB_H02": 0.2617482787153898
+ },
+ "ornek_duzeyi_val_tsat": {
+  "duzelt_H01": 106.68,
+  "duzelt_H02": 118.88,
+  "duzelt_jaccard": 0.2776697309496009,
+  "boz_jaccard": 0.24567691112741083,
+  "H01_H02_tahmin_uyum": 0.4877571669477235,
+  "EB_H01_uyum": 0.5789544688026982,
+  "EB_H02_uyum": 0.5138617200674537,
+  "hata_ortak_H01_H02": 0.41134044243735096,
+  "ikisi_de_dogru_eb_yanlis_pay": 0.1597004483767248,
+  "phi_dogruluk_H01_H02": 0.1788567561920412,
+  "phi_dogruluk_EB_H01": 0.35130909337013827,
+  "phi_dogruluk_EB_H02": 0.24761094148587603
+ }
+}

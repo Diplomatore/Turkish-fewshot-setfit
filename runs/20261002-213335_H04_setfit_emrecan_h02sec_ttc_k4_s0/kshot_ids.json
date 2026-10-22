@@ -1,0 +1,32 @@
+{
+ "set": "ttc3600",
+ "k": "4",
+ "seed": 0,
+ "n": 24,
+ "ids": [
+  "ttc3600-ekonomi-461",
+  "ttc3600-ekonomi-513",
+  "ttc3600-ekonomi-423",
+  "ttc3600-ekonomi-412",
+  "ttc3600-kultursanat-444",
+  "ttc3600-kultursanat-480",
+  "ttc3600-kultursanat-170",
+  "ttc3600-kultursanat-362",
+  "ttc3600-saglik-510",
+  "ttc3600-saglik-592",
+  "ttc3600-saglik-394",
+  "ttc3600-saglik-462",
+  "ttc3600-siyaset-188",
+  "ttc3600-siyaset-529",
+  "ttc3600-siyaset-305",
+  "ttc3600-siyaset-489",
+  "ttc3600-spor-170",
+  "ttc3600-spor-099",
+  "ttc3600-spor-232",
+  "ttc3600-spor-126",
+  "ttc3600-teknoloji-492",
+  "ttc3600-teknoloji-003",
+  "ttc3600-teknoloji-398",
+  "ttc3600-teknoloji-404"
+ ]
+}

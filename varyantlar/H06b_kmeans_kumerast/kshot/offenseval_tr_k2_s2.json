@@ -1,0 +1,120 @@
+{
+ "set": "offenseval_tr",
+ "k": 2,
+ "seed": 2,
+ "yontem": "kmeans_kume_ici_rastgele_uye",
+ "secim_kural": "kume_ici_rastgele",
+ "rng": "numpy.random.default_rng([seed, k, int(sinif_etiketi)]); küme 0..k-1; üyeler id sırasıyla; rng.choice",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 20,
+ "gomme": {
+  "govde": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "sha": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu",
+  "onbellek": "varyantlar/H02_kmeans/cache (salt-okunur)"
+ },
+ "kmeans": {
+  "n_clusters": 2,
+  "n_init": 10,
+  "random_state": 2
+ },
+ "sinif_sirasi": [
+  1,
+  0
+ ],
+ "ids_sinif": {
+  "1": [
+   "offtr-14660",
+   "offtr-11754"
+  ],
+  "0": [
+   "offtr-24861",
+   "offtr-40488"
+  ]
+ },
+ "ids": [
+  "offtr-14660",
+  "offtr-11754",
+  "offtr-24861",
+  "offtr-40488"
+ ],
+ "kume_uyeleri": {
+  "1": [
+   [
+    "offtr-43956",
+    "offtr-44574",
+    "offtr-18399",
+    "offtr-31256",
+    "offtr-12058",
+    "offtr-36462",
+    "offtr-17336",
+    "offtr-29026",
+    "offtr-38369",
+    "offtr-20519",
+    "offtr-33705",
+    "offtr-14660"
+   ],
+   [
+    "offtr-14947",
+    "offtr-10482",
+    "offtr-11295",
+    "offtr-28874",
+    "offtr-37949",
+    "offtr-40066",
+    "offtr-23153",
+    "offtr-11754"
+   ]
+  ],
+  "0": [
+   [
+    "offtr-10212",
+    "offtr-24861",
+    "offtr-15211",
+    "offtr-45235",
+    "offtr-13786",
+    "offtr-26926"
+   ],
+   [
+    "offtr-27715",
+    "offtr-40600",
+    "offtr-34016",
+    "offtr-12437",
+    "offtr-39342",
+    "offtr-24219",
+    "offtr-32811",
+    "offtr-35517",
+    "offtr-28675",
+    "offtr-44465",
+    "offtr-39715",
+    "offtr-40488",
+    "offtr-23965",
+    "offtr-14957"
+   ]
+  ]
+ },
+ "kume_uyesi": 1,
+ "ebeveyn_ids": [
+  "offtr-14947",
+  "offtr-43956",
+  "offtr-27715",
+  "offtr-10212"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 4,
+ "h02_ids": [
+  "offtr-14947",
+  "offtr-33705",
+  "offtr-27715",
+  "offtr-26926"
+ ],
+ "ayni_H02": false,
+ "ortak_H02": 0,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "1": 9.709194,
+  "0": 10.71326752
+ }
+}

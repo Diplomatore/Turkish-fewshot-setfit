@@ -1,0 +1,32 @@
+{
+  "ttc3600/TTC-3600_Orj.rar": {
+    "url": "https://raw.githubusercontent.com/denopas/TTC-3600/e72a02dc79403a754b2964f81ca1ab43bfbd36e6/TTC-3600_Orj.rar",
+    "sha256": "378dfe445aea9697fabcbeb0892f9eb49407fb27d6df38929d6bf1f00f458994",
+    "bytes": 4050353,
+    "indirme_tarihi": "2026-09-30"
+  },
+  "tsatweets/positive.txt": {
+    "url": "https://raw.githubusercontent.com/sercankulcu/sentiment-analysis-of-tweets-in-Turkish/9647a08a9f0f6ac117d6f79a65578315b27682d9/training%20data/positive.txt",
+    "sha256": "67c938b1da2345bc8ef40f607330f434b642bf3f9176642261e025458029f28d",
+    "bytes": 124912,
+    "indirme_tarihi": "2026-09-30"
+  },
+  "tsatweets/notr.txt": {
+    "url": "https://raw.githubusercontent.com/sercankulcu/sentiment-analysis-of-tweets-in-Turkish/9647a08a9f0f6ac117d6f79a65578315b27682d9/training%20data/notr.txt",
+    "sha256": "a8f0c1da85df82eeedb289896b3c147f858dd704efdbc82e86334f9e9eba78e6",
+    "bytes": 110869,
+    "indirme_tarihi": "2026-09-30"
+  },
+  "tsatweets/negative.txt": {
+    "url": "https://raw.githubusercontent.com/sercankulcu/sentiment-analysis-of-tweets-in-Turkish/9647a08a9f0f6ac117d6f79a65578315b27682d9/training%20data/negative.txt",
+    "sha256": "d8e8680470fde6d5d83397e7a4d1bd92f81be62b9df12307c96dd6c16a67ede2",
+    "bytes": 214634,
+    "indirme_tarihi": "2026-09-30"
+  },
+  "offenseval_tr/offenseval2020-turkish.zip": {
+    "url": "https://coltekin.github.io/offensive-turkish/offenseval2020-turkish.zip",
+    "sha256": "7977e96255dbc9b8d14893f1b14cbe3dec53c70358503c062c5a59720ec9c2f2",
+    "bytes": 2048258,
+    "indirme_tarihi": "2026-09-30"
+  }
+}

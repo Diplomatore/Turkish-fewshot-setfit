@@ -1,0 +1,21 @@
+{
+  "kuyruk": "k3-kapiB-v2-p03",
+  "toplam": 1,
+  "koşulan": 1,
+  "basarili": 1,
+  "basarisiz": 0,
+  "sure_sn": 4079.8,
+  "bitis": "2026-10-01T17:05:11",
+  "kademeli": true,
+  "durduruldu_asama": null,
+  "kapi_raporlari": [],
+  "sonuclar": [
+    {
+      "sira": 0,
+      "varyant": "kapiB_ft_berturk_offe_full",
+      "seed": "1",
+      "asama": 3,
+      "rc": 0
+    }
+  ]
+}

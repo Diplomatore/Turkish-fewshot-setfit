@@ -1,0 +1,68 @@
+{
+ "test_accuracy": 0.9588235294117647,
+ "test_macro_f1": 0.9592087678150728,
+ "test_f1_ekonomi": 0.9203539823008849,
+ "test_f1_kultursanat": 0.98,
+ "test_f1_saglik": 0.972972972972973,
+ "test_f1_siyaset": 0.9411764705882353,
+ "test_f1_spor": 0.9915966386554622,
+ "test_f1_teknoloji": 0.9491525423728814,
+ "test_karisiklik": [
+  [
+   52,
+   0,
+   0,
+   2,
+   1,
+   3
+  ],
+  [
+   0,
+   49,
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   1,
+   54,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   0,
+   0,
+   56,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   59,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   1,
+   0,
+   56
+  ]
+ ],
+ "n_test": 340,
+ "val_bitbit": 1,
+ "val_referans": "runs\\20261002-225815_H04_setfit_emrecan_h02sec_ttc_k32_s1\\metrics.json",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "val_macro_f1": 0.9615228461442276,
+ "valfs_macro_f1": 0.9615228461442276,
+ "val_accuracy": 0.961764705882353,
+ "valfs_accuracy": 0.961764705882353
+}

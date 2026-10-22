@@ -1,0 +1,65 @@
+--- scripts/rakip_kos.py	2026-10-01 01:55:26.519785300 +0300
++++ <gecici>/claude/<gecici>	2026-10-02 07:46:41.492013800 +0300
+@@ -82,6 +82,12 @@
+     p.add_argument("--out", required=True, help="{RUN_DIR}/metrics.json")
+     p.add_argument("--rep-test", action="store_true",
+                    help="kapı B: offenseval_tr + k=full + ft için resmî testte rep_* (belgeli test istisnası)")
++    p.add_argument("--k5-test", action="store_true",
++                   help="K5 test kipi (konu.md tarihli ek 2026-10-02): eğitimden SONRA Türkçe testi değerlendirir; "
++                        "sonuçlar ayrı metrics_test.json'a yazılır. sonuclar/test-kilidi.json açık olmalı.")
++    p.add_argument("--val-referans", default=None,
++                   help="--k5-test ile zorunlu: karşılık gelen val koşumunun metrics.json yolu; val metrikleri "
++                        "bit-bit eşleşmezse test değerlendirilmez, rc=98")
+     # protokol (varsayılanlar = makale/resmî betik; değiştirmek protokol sapmasıdır)
+     p.add_argument("--num-iterations", type=int, default=None, help="SetFit R (varsayılan 20)")
+     p.add_argument("--epochs", type=int, default=None, help="FT epoch (k-shot 50, full 15)")
+@@ -214,6 +220,20 @@
+     kisaltilmis = any(x is not None for x in (a.max_steps, a.eval_limit, a.train_limit)) or \
+         (a.num_iterations is not None and a.num_iterations != 20) or \
+         (a.epochs is not None and a.epochs != (15 if full else 50))
++    k5_kilit = k5_ref = None
++    if a.k5_test:  # yalnız denetim; eğitim yolunu değiştirmez
++        if a.set in KAPI_A_SETLERI or full or a.rep_test or kisaltilmis:
++            raise SystemExit("HATA: --k5-test yalnız Türkçe k-shot, kısaltılmamış koşumlarda")
++        kp = WS / "sonuclar" / "test-kilidi.json"
++        if not kp.exists() or not json.loads(kp.read_text(encoding="utf-8")).get("acik"):
++            raise SystemExit("HATA: test kilidi kapalı (sonuclar/test-kilidi.json yok ya da acik≠true)")
++        if not a.val_referans or not Path(a.val_referans).exists():
++            raise SystemExit("HATA: --k5-test için --val-referans <val koşumu metrics.json> zorunlu")
++        import hashlib
++        k5_kilit = hashlib.sha256(kp.read_bytes()).hexdigest()
++        k5_ref = json.loads(Path(a.val_referans).read_text(encoding="utf-8"))
++        if (k5_ref.get("set"), str(k5_ref.get("k")), k5_ref.get("seed")) != (a.set, str(k), a.seed):
++            raise SystemExit("HATA: --val-referans (set, k, seed) bu koşumla uyuşmuyor")
+ 
+     seed_bagla(a.seed)
+     dd = WS / "data" / a.set
+@@ -460,6 +480,28 @@
+             for s in preds_satir:
+                 f.write(json.dumps(s, ensure_ascii=False) + "\n")
+     atomik_yaz(run_dir / "karisiklik.json", karis)
++    if a.k5_test:  # ── K5 test kipi: val tahminlerinden SONRA; önce bit-bit val denetimi ──
++        anahtarlar = ("val_macro_f1", "valfs_macro_f1", "val_accuracy", "valfs_accuracy")
++        fark = {kk: (M.get(kk), k5_ref.get(kk)) for kk in anahtarlar if M.get(kk) != k5_ref.get(kk)}
++        if fark:
++            atomik_yaz(run_dir / "k5_test_RED.json", {"neden": "val bit-bit eşleşmedi; test DEĞERLENDİRİLMEDİ",
++                                                      "referans": a.val_referans, "fark": fark})
++            print(f"[rakip_kos] K5-TEST RED: val bit-bit eşleşmedi {fark}", flush=True)
++            return 98
++        test = oku_jsonl(dd / "test.jsonl")
++        p, pr = tahmin(test)
++        y = [int(r["label"]) for r in test]
++        m = metrikler(y, p.tolist(), C)
++        mt = {"test_accuracy": m["accuracy"], "test_macro_f1": m["macro_f1"],
++              **{f"test_f1_{etiket_adi[i]}": f for i, f in enumerate(m["sinif_f1"])},
++              "test_karisiklik": m["karisiklik"], "n_test": len(test), "val_bitbit": 1,
++              "val_referans": a.val_referans, "test_kilidi_sha256": k5_kilit,
++              **{kk: M[kk] for kk in anahtarlar if kk in M}}
++        atomik_yaz(run_dir / "metrics_test.json", mt)
++        with open(run_dir / "preds_test.jsonl", "w", encoding="utf-8") as f:
++            for r, pi, pri in zip(test, p.tolist(), pr.tolist()):
++                f.write(json.dumps({"bolme": "test", "id": r["id"], "y": int(r["label"]), "tahmin": int(pi),
++                                    "olasilik": [round(x, 6) for x in pri]}, ensure_ascii=False) + "\n")
+ 
+     toplam = time.time() - t0
+     metrics = {

@@ -1,0 +1,105 @@
+{
+ "kollar": {
+  "EB": "baseline_setfit_mmpnet",
+  "H01": "H01_setfit_emrecan",
+  "H02": "H02_setfit_mmpnet_kmeans",
+  "H03": "H03_setfit_mmpnet_metasil"
+ },
+ "H01_kshot_ebeveynle_ayni": 50,
+ "H01_bitbit_ayni_valfs": 0,
+ "H02_kshot_ebeveynle_ayni": 0,
+ "H02_bitbit_ayni_valfs": 0,
+ "H03_kshot_ebeveynle_ayni": 50,
+ "H03_bitbit_ayni_valfs": 0,
+ "H01_std_orani_k<=8": {
+  "offe_k2": 0.466,
+  "offe_k4": 0.973,
+  "offe_k8": 0.896,
+  "tsat_k2": 0.975,
+  "tsat_k4": 0.83,
+  "tsat_k8": 0.532
+ },
+ "H01_std_orani_k<=8_ortanca": 0.863,
+ "H01_std_orani_k>=16": {
+  "offe_k16": 0.884,
+  "offe_k32": 1.069,
+  "tsat_k16": 1.468,
+  "tsat_k32": 1.835
+ },
+ "H02_std_orani_k<=8": {
+  "offe_k2": 0.518,
+  "offe_k4": 1.084,
+  "offe_k8": 1.768,
+  "tsat_k2": 0.272,
+  "tsat_k4": 0.531,
+  "tsat_k8": 0.34
+ },
+ "H02_std_orani_k<=8_ortanca": 0.5245,
+ "H02_std_orani_k>=16": {
+  "offe_k16": 0.681,
+  "offe_k32": 1.629,
+  "tsat_k16": 1.214,
+  "tsat_k32": 1.384
+ },
+ "H03_std_orani_k<=8": {
+  "offe_k2": 1.027,
+  "offe_k4": 1.306,
+  "offe_k8": 1.387,
+  "tsat_k2": 0.739,
+  "tsat_k4": 1.071,
+  "tsat_k8": 0.715
+ },
+ "H03_std_orani_k<=8_ortanca": 1.049,
+ "H03_std_orani_k>=16": {
+  "offe_k16": 0.645,
+  "offe_k32": 0.594,
+  "tsat_k16": 1.463,
+  "tsat_k32": 2.421
+ },
+ "EB_cokme_valfs": 2,
+ "EB_cokme_val": 1,
+ "EB_cokme_listesi": [
+  "offe_k2_s3",
+  "offe_k2_s4"
+ ],
+ "EB_ana": 0.5289712699261417,
+ "EB_ana_val": 0.48842266848065,
+ "EB_std_ort_k<=8": 0.07113333333333334,
+ "H01_cokme_valfs": 0,
+ "H01_cokme_val": 0,
+ "H01_cokme_listesi": [],
+ "H01_ana": 0.5670186526656944,
+ "H01_ana_val": 0.5163779818700827,
+ "H01_std_ort_k<=8": 0.05403333333333334,
+ "H02_cokme_valfs": 0,
+ "H02_cokme_val": 0,
+ "H02_cokme_listesi": [],
+ "H02_ana": 0.5697431098752963,
+ "H02_ana_val": 0.5328291658799578,
+ "H02_std_ort_k<=8": 0.0463,
+ "H03_cokme_valfs": 2,
+ "H03_cokme_val": 1,
+ "H03_cokme_listesi": [
+  "offe_k2_s3",
+  "offe_k2_s4"
+ ],
+ "H03_ana": 0.5254562498454652,
+ "H03_ana_val": 0.48845734937346846,
+ "H03_std_ort_k<=8": 0.07186666666666666,
+ "EB_Z1_spearman_ksURL_vs_fpfark": {
+  "rho": 0.6032254903402289,
+  "p": 0.0014125627143912445
+ },
+ "H01_Z1_spearman_ksURL_vs_fpfark": {
+  "rho": 0.13142681916088483,
+  "p": 0.5311726333608455
+ },
+ "H02_Z1_spearman_ksURL_vs_fpfark": {
+  "rho": 0.09357522850436134,
+  "p": 0.6563912633474047
+ },
+ "H03_Z1_spearman_ksURL_vs_fpfark": {
+  "rho": -0.03265995805495042,
+  "p": 0.876836783864251
+ }
+}

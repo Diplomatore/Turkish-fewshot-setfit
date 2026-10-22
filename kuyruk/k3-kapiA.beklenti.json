@@ -1,0 +1,143 @@
+{
+  "_aciklama": "ÖN-KAYIT (koşumdan önce). Kapı A: SetFit makale protokolü, SST-5 k=8 (+ yedek CR k=8), paraphrase-mpnet-base-v2. Metrik resmî İngilizce TEST üzerinden rep_accuracy (literatür değeri testte bildirildiği için; Türkçe test kilidinden bağımsız).",
+  "metrik": "rep_accuracy",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — 10 adım, 300 test örneği: kod yolu çalışıyor, çıktı şans üstü mü",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.2,
+          "ust": 1.0,
+          "kaynak": "SST-5 5 sınıf → tek-biçimli şans 1/C=0.20; 10 adımlık ince ayar bile donmuş gövde + LR (arşiv linear-probe SST-5 k=8: 36.7±2.1, setfit final_results) düzeyine yakın olmalı; alt sınır şans düzeyi"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 900
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — R=5 (kısaltılmış: çift sayısı 1/4), seed 0-1, bütün kollar (SST-5 makale-birebir, SST-5 TR SetFit ayarı, CR makale-birebir)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kapiA_onucus_sst5_R5",
+          "alt": 0.36,
+          "ust": 0.46,
+          "kaynak": "SetFit yazarlarının arşivlenmiş R=5 sonuçları (rakip/setfit/final_results/setfit/paraphrase-mpnet-base-v2-epochs_5, SST-5 train-8-*): 10 bölme 41.38±2.97, bölme 0-1 38.33/42.17; tolerans 2σ/√2=0.042→0.05. Kısaltılmış eğitim için R=20 aralığı [0.406,0.474] yerine R=5 arşivi kullanıldı (gevşetme gerekçesi: çift sayısı 1/4)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kapiA_onucus_sst5_R5_trcfg",
+          "alt": 0.36,
+          "ust": 0.46,
+          "kaynak": "aynı (R=5 arşivi); TR SetFit ayarı (sözcük gömme matrisi dondurulmuş — XLM-R gövdesinin 4 GB'a sığması için) makale ayarıyla aynı aralıkta olmalı"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kapiA_onucus_cr_R5",
+          "alt": 0.84,
+          "ust": 0.92,
+          "kaynak": "arşiv R=5 CR (paraphrase-mpnet-base-v2-epochs_5/SentEval-CR): 10 bölme 88.02±2.77, bölme 0-1 89.77/89.64; tol 2σ/√2=0.039→0.04"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "kapiA_onucus_sst5_R5_trcfg",
+          "referans": "kapiA_onucus_sst5_R5",
+          "beklenen": "+",
+          "en_az": -0.03
+        },
+        {
+          "tur": "tavan",
+          "varyant": "kapiA_onucus_sst5_R5_trcfg",
+          "referans": "kapiA_onucus_sst5_R5",
+          "en_cok": 0.03,
+          "kaynak": "TR SetFit ayarı (dondurulmuş sözcük gömmesi) küçük bir eğitim farkıdır; aynı bölmelerde fark kapı toleransı 0.03'ü (Tunstall Tab.2 σ=3.0 → 2σ/√5) aşmamalı (yon_vs en_az=-0.03 ile birlikte |fark|≤0.03 eşdeğerlik kuralı)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "gpu_tasma",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "sure_orani",
+          "referans": "kapiA_onucus_sst5_R5",
+          "en_cok": 3.0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 900
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — 5 seed; kapı kararı replikasyon_kapisi.py'dedir (bu aşama kuyrukta kapılanmaz, bilgi amaçlı)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kapiA_setfit_sst5_k8",
+          "alt": 0.406,
+          "ust": 0.474,
+          "kaynak": "Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 SST-5 N=8 43.6±3.0 + Helmeczi 2023 Tab.10 44.4±0.8 → [0.436,0.444] ± 0.03 (literatur-cipa §2.4 A)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kapiA_setfit_sst5_k8_trcfg",
+          "alt": 0.406,
+          "ust": 0.474,
+          "kaynak": "aynı (kapı A aralığı); TR SetFit ayarının (dondurulmuş gömme) kapıyı geçmesi Türkçe SetFit kod yolunu doğrular"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kapiA2_setfit_cr_k8",
+          "alt": 0.865,
+          "ust": 0.905,
+          "kaynak": "Tunstall ve ark. 2022 arXiv:2209.11055 Tab.2 CR N=8 88.5±1.9 → ±0.02 (literatur-cipa §2.4 A2)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 900
+        }
+      ]
+    }
+  },
+  "_yazildi": "2026-10-01T01:57:22"
+}

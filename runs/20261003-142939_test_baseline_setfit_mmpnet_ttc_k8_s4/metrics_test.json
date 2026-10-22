@@ -1,0 +1,68 @@
+{
+ "test_accuracy": 0.9088235294117647,
+ "test_macro_f1": 0.9075581976632799,
+ "test_f1_ekonomi": 0.8807339449541285,
+ "test_f1_kultursanat": 0.9320388349514563,
+ "test_f1_saglik": 0.8925619834710744,
+ "test_f1_siyaset": 0.9421487603305785,
+ "test_f1_spor": 0.9830508474576272,
+ "test_f1_teknoloji": 0.8148148148148148,
+ "test_karisiklik": [
+  [
+   48,
+   1,
+   2,
+   2,
+   0,
+   5
+  ],
+  [
+   1,
+   48,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   54,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   57,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   58,
+   0
+  ],
+  [
+   2,
+   2,
+   8,
+   1,
+   1,
+   44
+  ]
+ ],
+ "n_test": 340,
+ "val_bitbit": 1,
+ "val_referans": "runs\\20261002-110746_baseline_setfit_mmpnet_ttc_k8_s4\\metrics.json",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "val_macro_f1": 0.873970026218046,
+ "valfs_macro_f1": 0.873970026218046,
+ "val_accuracy": 0.8764705882352941,
+ "valfs_accuracy": 0.8764705882352941
+}

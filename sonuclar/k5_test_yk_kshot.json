@@ -1,0 +1,2187 @@
+{
+ "betik": "scripts/k5_test_yk_kshot.py",
+ "yko_sha256": "8f10c7194baa575607d675c0ff7acb06c57431c8fdd98360cb6ac0ba9a030971",
+ "setler": {
+  "ttc": {
+   "n_yk": 38,
+   "ozet": {
+    "ft_berturk": {
+     "kosum": 25,
+     "ort_ikiz_kshotta_kosum_basina": 0.84,
+     "ikiz_kshotta_k": {
+      "2": 0.2,
+      "4": 0.2,
+      "8": 0.6,
+      "16": 1.2,
+      "32": 2.0
+     },
+     "dogruluk_ikiz_kshotta": 1.0,
+     "dogruluk_diger": 0.8234660925726588
+    },
+    "setfit_mmpnet": {
+     "kosum": 25,
+     "ort_ikiz_kshotta_kosum_basina": 0.84,
+     "ikiz_kshotta_k": {
+      "2": 0.2,
+      "4": 0.2,
+      "8": 0.6,
+      "16": 1.2,
+      "32": 2.0
+     },
+     "dogruluk_ikiz_kshotta": 1.0,
+     "dogruluk_diger": 0.9192680301399354
+    },
+    "H04": {
+     "kosum": 25,
+     "ort_ikiz_kshotta_kosum_basina": 1.44,
+     "ikiz_kshotta_k": {
+      "2": 0.2,
+      "4": 0.4,
+      "8": 0.8,
+      "16": 1.6,
+      "32": 4.2
+     },
+     "dogruluk_ikiz_kshotta": 1.0,
+     "dogruluk_diger": 0.9715536105032823
+    }
+   },
+   "kosumlar": {
+    "ft_berturk": [
+     {
+      "run": "20261003-074256_test_baseline_ft_berturk_ttc_k2_s0",
+      "k": 2,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-074444_test_baseline_ft_berturk_ttc_k2_s1",
+      "k": 2,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 20,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-074631_test_baseline_ft_berturk_ttc_k8_s1",
+      "k": 8,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 34,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-075143_test_baseline_ft_berturk_ttc_k4_s0",
+      "k": 4,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 32,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-075439_test_baseline_ft_berturk_ttc_k8_s0",
+      "k": 8,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 36,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-075957_test_baseline_ft_berturk_ttc_k16_s0",
+      "k": 16,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 37,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-080926_test_baseline_ft_berturk_ttc_k32_s0",
+      "k": 32,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 37,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-082745_test_baseline_ft_berturk_ttc_k4_s1",
+      "k": 4,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 31,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-083039_test_baseline_ft_berturk_ttc_k16_s1",
+      "k": 16,
+      "seed": 1,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 36,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-084012_test_baseline_ft_berturk_ttc_k32_s1",
+      "k": 32,
+      "seed": 1,
+      "n_ikiz_kshotta": 3,
+      "dogru_ikiz_kshotta": 3,
+      "dogru_diger": 35,
+      "n_diger": 35
+     },
+     {
+      "run": "20261003-085826_test_baseline_ft_berturk_ttc_k2_s2",
+      "k": 2,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 11,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-090012_test_baseline_ft_berturk_ttc_k4_s2",
+      "k": 4,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 15,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-090311_test_baseline_ft_berturk_ttc_k8_s2",
+      "k": 8,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 37,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-090822_test_baseline_ft_berturk_ttc_k16_s2",
+      "k": 16,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 36,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-091745_test_baseline_ft_berturk_ttc_k32_s2",
+      "k": 32,
+      "seed": 2,
+      "n_ikiz_kshotta": 2,
+      "dogru_ikiz_kshotta": 2,
+      "dogru_diger": 36,
+      "n_diger": 36
+     },
+     {
+      "run": "20261003-093601_test_baseline_ft_berturk_ttc_k2_s3",
+      "k": 2,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 22,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-093754_test_baseline_ft_berturk_ttc_k4_s3",
+      "k": 4,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 33,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-094056_test_baseline_ft_berturk_ttc_k8_s3",
+      "k": 8,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 34,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-094614_test_baseline_ft_berturk_ttc_k16_s3",
+      "k": 16,
+      "seed": 3,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 36,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-095545_test_baseline_ft_berturk_ttc_k32_s3",
+      "k": 32,
+      "seed": 3,
+      "n_ikiz_kshotta": 2,
+      "dogru_ikiz_kshotta": 2,
+      "dogru_diger": 35,
+      "n_diger": 36
+     },
+     {
+      "run": "20261003-101403_test_baseline_ft_berturk_ttc_k2_s4",
+      "k": 2,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 19,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-101550_test_baseline_ft_berturk_ttc_k4_s4",
+      "k": 4,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 35,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-101854_test_baseline_ft_berturk_ttc_k8_s4",
+      "k": 8,
+      "seed": 4,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 37,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-102410_test_baseline_ft_berturk_ttc_k16_s4",
+      "k": 16,
+      "seed": 4,
+      "n_ikiz_kshotta": 2,
+      "dogru_ikiz_kshotta": 2,
+      "dogru_diger": 36,
+      "n_diger": 36
+     },
+     {
+      "run": "20261003-103329_test_baseline_ft_berturk_ttc_k32_s4",
+      "k": 32,
+      "seed": 4,
+      "n_ikiz_kshotta": 2,
+      "dogru_ikiz_kshotta": 2,
+      "dogru_diger": 36,
+      "n_diger": 36
+     }
+    ],
+    "setfit_mmpnet": [
+     {
+      "run": "20261003-105133_test_baseline_setfit_mmpnet_ttc_k2_s0",
+      "k": 2,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 23,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-105425_test_baseline_setfit_mmpnet_ttc_k2_s1",
+      "k": 2,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 35,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-105716_test_baseline_setfit_mmpnet_ttc_k8_s1",
+      "k": 8,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 37,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-110635_test_baseline_setfit_mmpnet_ttc_k4_s0",
+      "k": 4,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 34,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-111134_test_baseline_setfit_mmpnet_ttc_k8_s0",
+      "k": 8,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 36,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-112054_test_baseline_setfit_mmpnet_ttc_k16_s0",
+      "k": 16,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 36,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-113855_test_baseline_setfit_mmpnet_ttc_k32_s0",
+      "k": 32,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 37,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-121420_test_baseline_setfit_mmpnet_ttc_k4_s1",
+      "k": 4,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 36,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-121921_test_baseline_setfit_mmpnet_ttc_k16_s1",
+      "k": 16,
+      "seed": 1,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 37,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-123724_test_baseline_setfit_mmpnet_ttc_k32_s1",
+      "k": 32,
+      "seed": 1,
+      "n_ikiz_kshotta": 3,
+      "dogru_ikiz_kshotta": 3,
+      "dogru_diger": 35,
+      "n_diger": 35
+     },
+     {
+      "run": "20261003-131248_test_baseline_setfit_mmpnet_ttc_k2_s2",
+      "k": 2,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 25,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-131542_test_baseline_setfit_mmpnet_ttc_k4_s2",
+      "k": 4,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 32,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-132044_test_baseline_setfit_mmpnet_ttc_k8_s2",
+      "k": 8,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 35,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-133005_test_baseline_setfit_mmpnet_ttc_k16_s2",
+      "k": 16,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 36,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-134807_test_baseline_setfit_mmpnet_ttc_k32_s2",
+      "k": 32,
+      "seed": 2,
+      "n_ikiz_kshotta": 2,
+      "dogru_ikiz_kshotta": 2,
+      "dogru_diger": 36,
+      "n_diger": 36
+     },
+     {
+      "run": "20261003-142354_test_baseline_setfit_mmpnet_ttc_k2_s3",
+      "k": 2,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 34,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-142646_test_baseline_setfit_mmpnet_ttc_k2_s4",
+      "k": 2,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 26,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-142939_test_baseline_setfit_mmpnet_ttc_k8_s4",
+      "k": 8,
+      "seed": 4,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 35,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-143904_test_baseline_setfit_mmpnet_ttc_k4_s3",
+      "k": 4,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 37,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-144407_test_baseline_setfit_mmpnet_ttc_k8_s3",
+      "k": 8,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 38,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-145332_test_baseline_setfit_mmpnet_ttc_k16_s3",
+      "k": 16,
+      "seed": 3,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 35,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-151150_test_baseline_setfit_mmpnet_ttc_k32_s3",
+      "k": 32,
+      "seed": 3,
+      "n_ikiz_kshotta": 2,
+      "dogru_ikiz_kshotta": 2,
+      "dogru_diger": 35,
+      "n_diger": 36
+     },
+     {
+      "run": "20261003-154804_test_baseline_setfit_mmpnet_ttc_k4_s4",
+      "k": 4,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 33,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-155328_test_baseline_setfit_mmpnet_ttc_k16_s4",
+      "k": 16,
+      "seed": 4,
+      "n_ikiz_kshotta": 2,
+      "dogru_ikiz_kshotta": 2,
+      "dogru_diger": 36,
+      "n_diger": 36
+     },
+     {
+      "run": "20261003-161154_test_baseline_setfit_mmpnet_ttc_k32_s4",
+      "k": 32,
+      "seed": 4,
+      "n_ikiz_kshotta": 2,
+      "dogru_ikiz_kshotta": 2,
+      "dogru_diger": 35,
+      "n_diger": 36
+     }
+    ],
+    "H04": [
+     {
+      "run": "20261003-164919_test_H04_setfit_emrecan_h02sec_ttc_k2_s0",
+      "k": 2,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 36,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-165215_test_H04_setfit_emrecan_h02sec_ttc_k2_s1",
+      "k": 2,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 33,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-165518_test_H04_setfit_emrecan_h02sec_ttc_k8_s1",
+      "k": 8,
+      "seed": 1,
+      "n_ikiz_kshotta": 3,
+      "dogru_ikiz_kshotta": 3,
+      "dogru_diger": 35,
+      "n_diger": 35
+     },
+     {
+      "run": "20261003-170504_test_H04_setfit_emrecan_h02sec_ttc_k4_s0",
+      "k": 4,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 37,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-171019_test_H04_setfit_emrecan_h02sec_ttc_k8_s0",
+      "k": 8,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 37,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-172002_test_H04_setfit_emrecan_h02sec_ttc_k16_s0",
+      "k": 16,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 37,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-173837_test_H04_setfit_emrecan_h02sec_ttc_k32_s0",
+      "k": 32,
+      "seed": 0,
+      "n_ikiz_kshotta": 8,
+      "dogru_ikiz_kshotta": 8,
+      "dogru_diger": 30,
+      "n_diger": 30
+     },
+     {
+      "run": "20261003-181500_test_H04_setfit_emrecan_h02sec_ttc_k4_s1",
+      "k": 4,
+      "seed": 1,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 36,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-182015_test_H04_setfit_emrecan_h02sec_ttc_k16_s1",
+      "k": 16,
+      "seed": 1,
+      "n_ikiz_kshotta": 3,
+      "dogru_ikiz_kshotta": 3,
+      "dogru_diger": 35,
+      "n_diger": 35
+     },
+     {
+      "run": "20261003-183842_test_H04_setfit_emrecan_h02sec_ttc_k32_s1",
+      "k": 32,
+      "seed": 1,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 37,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-191506_test_H04_setfit_emrecan_h02sec_ttc_k2_s2",
+      "k": 2,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 33,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-191808_test_H04_setfit_emrecan_h02sec_ttc_k4_s2",
+      "k": 4,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 37,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-192330_test_H04_setfit_emrecan_h02sec_ttc_k8_s2",
+      "k": 8,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 37,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-193306_test_H04_setfit_emrecan_h02sec_ttc_k16_s2",
+      "k": 16,
+      "seed": 2,
+      "n_ikiz_kshotta": 4,
+      "dogru_ikiz_kshotta": 4,
+      "dogru_diger": 34,
+      "n_diger": 34
+     },
+     {
+      "run": "20261003-195136_test_H04_setfit_emrecan_h02sec_ttc_k32_s2",
+      "k": 32,
+      "seed": 2,
+      "n_ikiz_kshotta": 4,
+      "dogru_ikiz_kshotta": 4,
+      "dogru_diger": 34,
+      "n_diger": 34
+     },
+     {
+      "run": "20261003-202805_test_H04_setfit_emrecan_h02sec_ttc_k2_s3",
+      "k": 2,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 35,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-203106_test_H04_setfit_emrecan_h02sec_ttc_k4_s3",
+      "k": 4,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 37,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-203628_test_H04_setfit_emrecan_h02sec_ttc_k8_s3",
+      "k": 8,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 38,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-204600_test_H04_setfit_emrecan_h02sec_ttc_k16_s3",
+      "k": 16,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 38,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-210441_test_H04_setfit_emrecan_h02sec_ttc_k32_s3",
+      "k": 32,
+      "seed": 3,
+      "n_ikiz_kshotta": 4,
+      "dogru_ikiz_kshotta": 4,
+      "dogru_diger": 34,
+      "n_diger": 34
+     },
+     {
+      "run": "20261003-214109_test_H04_setfit_emrecan_h02sec_ttc_k2_s4",
+      "k": 2,
+      "seed": 4,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 34,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-214402_test_H04_setfit_emrecan_h02sec_ttc_k4_s4",
+      "k": 4,
+      "seed": 4,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 35,
+      "n_diger": 37
+     },
+     {
+      "run": "20261003-214920_test_H04_setfit_emrecan_h02sec_ttc_k8_s4",
+      "k": 8,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 38,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-215908_test_H04_setfit_emrecan_h02sec_ttc_k16_s4",
+      "k": 16,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 37,
+      "n_diger": 38
+     },
+     {
+      "run": "20261003-221757_test_H04_setfit_emrecan_h02sec_ttc_k32_s4",
+      "k": 32,
+      "seed": 4,
+      "n_ikiz_kshotta": 4,
+      "dogru_ikiz_kshotta": 4,
+      "dogru_diger": 34,
+      "n_diger": 34
+     }
+    ]
+   }
+  },
+  "offe": {
+   "n_yk": 24,
+   "ozet": {
+    "setfit_mmpnet": {
+     "kosum": 25,
+     "ort_ikiz_kshotta_kosum_basina": 0.0,
+     "ikiz_kshotta_k": {
+      "2": 0.0,
+      "4": 0.0,
+      "8": 0.0,
+      "16": 0.0,
+      "32": 0.0
+     },
+     "dogruluk_ikiz_kshotta": null,
+     "dogruluk_diger": 0.615
+    },
+    "ft_berturk": {
+     "kosum": 25,
+     "ort_ikiz_kshotta_kosum_basina": 0.0,
+     "ikiz_kshotta_k": {
+      "2": 0.0,
+      "4": 0.0,
+      "8": 0.0,
+      "16": 0.0,
+      "32": 0.0
+     },
+     "dogruluk_ikiz_kshotta": null,
+     "dogruluk_diger": 0.49833333333333335
+    },
+    "H04": {
+     "kosum": 25,
+     "ort_ikiz_kshotta_kosum_basina": 0.0,
+     "ikiz_kshotta_k": {
+      "2": 0.0,
+      "4": 0.0,
+      "8": 0.0,
+      "16": 0.0,
+      "32": 0.0
+     },
+     "dogruluk_ikiz_kshotta": null,
+     "dogruluk_diger": 0.7116666666666667
+    }
+   },
+   "kosumlar": {
+    "setfit_mmpnet": [
+     {
+      "run": "20261003-030629_test_baseline_setfit_mmpnet_offe_k2_s0",
+      "k": 2,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 15,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-031030_test_baseline_setfit_mmpnet_offe_k8_s1",
+      "k": 8,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 21,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-031622_test_baseline_setfit_mmpnet_offe_k4_s0",
+      "k": 4,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 14,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-032103_test_baseline_setfit_mmpnet_offe_k8_s0",
+      "k": 8,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 11,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-032652_test_baseline_setfit_mmpnet_offe_k16_s0",
+      "k": 16,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 11,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-033526_test_baseline_setfit_mmpnet_offe_k32_s0",
+      "k": 32,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-034932_test_baseline_setfit_mmpnet_offe_k2_s1",
+      "k": 2,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 19,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-035321_test_baseline_setfit_mmpnet_offe_k4_s1",
+      "k": 4,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 23,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-035750_test_baseline_setfit_mmpnet_offe_k16_s1",
+      "k": 16,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 20,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-040619_test_baseline_setfit_mmpnet_offe_k32_s1",
+      "k": 32,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 21,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-042113_test_baseline_setfit_mmpnet_offe_k2_s2",
+      "k": 2,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 16,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-042501_test_baseline_setfit_mmpnet_offe_k4_s2",
+      "k": 4,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 16,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-042941_test_baseline_setfit_mmpnet_offe_k8_s2",
+      "k": 8,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 19,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-043715_test_baseline_setfit_mmpnet_offe_k16_s2",
+      "k": 16,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 20,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-044807_test_baseline_setfit_mmpnet_offe_k32_s2",
+      "k": 32,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 16,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-050246_test_baseline_setfit_mmpnet_offe_k2_s3",
+      "k": 2,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 1,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-050636_test_baseline_setfit_mmpnet_offe_k4_s3",
+      "k": 4,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 13,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-051119_test_baseline_setfit_mmpnet_offe_k8_s3",
+      "k": 8,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-051709_test_baseline_setfit_mmpnet_offe_k16_s3",
+      "k": 16,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 16,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-052553_test_baseline_setfit_mmpnet_offe_k32_s3",
+      "k": 32,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-054038_test_baseline_setfit_mmpnet_offe_k2_s4",
+      "k": 2,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 5,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-054437_test_baseline_setfit_mmpnet_offe_k4_s4",
+      "k": 4,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 11,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-054918_test_baseline_setfit_mmpnet_offe_k8_s4",
+      "k": 8,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 14,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-055533_test_baseline_setfit_mmpnet_offe_k16_s4",
+      "k": 16,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 13,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-060436_test_baseline_setfit_mmpnet_offe_k32_s4",
+      "k": 32,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 18,
+      "n_diger": 24
+     }
+    ],
+    "ft_berturk": [
+     {
+      "run": "20261003-030741_test_baseline_ft_berturk_offe_k2_s0",
+      "k": 2,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-031212_test_baseline_ft_berturk_offe_k8_s1",
+      "k": 8,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 11,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-031749_test_baseline_ft_berturk_offe_k4_s0",
+      "k": 4,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-032247_test_baseline_ft_berturk_offe_k8_s0",
+      "k": 8,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 13,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-032922_test_baseline_ft_berturk_offe_k16_s0",
+      "k": 16,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 13,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-033917_test_baseline_ft_berturk_offe_k32_s0",
+      "k": 32,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-035040_test_baseline_ft_berturk_offe_k2_s1",
+      "k": 2,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-035443_test_baseline_ft_berturk_offe_k4_s1",
+      "k": 4,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-040017_test_baseline_ft_berturk_offe_k16_s1",
+      "k": 16,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-041044_test_baseline_ft_berturk_offe_k32_s1",
+      "k": 32,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 22,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-042221_test_baseline_ft_berturk_offe_k2_s2",
+      "k": 2,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-042618_test_baseline_ft_berturk_offe_k4_s2",
+      "k": 4,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-043141_test_baseline_ft_berturk_offe_k8_s2",
+      "k": 8,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 14,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-044032_test_baseline_ft_berturk_offe_k16_s2",
+      "k": 16,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 14,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-045224_test_baseline_ft_berturk_offe_k32_s2",
+      "k": 32,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 23,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-050355_test_baseline_ft_berturk_offe_k2_s3",
+      "k": 2,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 6,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-050802_test_baseline_ft_berturk_offe_k4_s3",
+      "k": 4,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-051303_test_baseline_ft_berturk_offe_k8_s3",
+      "k": 8,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-051951_test_baseline_ft_berturk_offe_k16_s3",
+      "k": 16,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-053022_test_baseline_ft_berturk_offe_k32_s3",
+      "k": 32,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-054153_test_baseline_ft_berturk_offe_k2_s4",
+      "k": 2,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 4,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-054606_test_baseline_ft_berturk_offe_k4_s4",
+      "k": 4,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 14,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-055119_test_baseline_ft_berturk_offe_k8_s4",
+      "k": 8,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 22,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-055826_test_baseline_ft_berturk_offe_k16_s4",
+      "k": 16,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 14,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-060913_test_baseline_ft_berturk_offe_k32_s4",
+      "k": 32,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 15,
+      "n_diger": 24
+     }
+    ],
+    "H04": [
+     {
+      "run": "20261003-062029_test_H04_setfit_emrecan_h02sec_offe_k2_s0",
+      "k": 2,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 15,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-062158_test_H04_setfit_emrecan_h02sec_offe_k8_s1",
+      "k": 8,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 16,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-062426_test_H04_setfit_emrecan_h02sec_offe_k4_s0",
+      "k": 4,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 23,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-062618_test_H04_setfit_emrecan_h02sec_offe_k8_s0",
+      "k": 8,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 21,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-062853_test_H04_setfit_emrecan_h02sec_offe_k16_s0",
+      "k": 16,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 21,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-063226_test_H04_setfit_emrecan_h02sec_offe_k32_s0",
+      "k": 32,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 22,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-063841_test_H04_setfit_emrecan_h02sec_offe_k2_s1",
+      "k": 2,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 16,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-064015_test_H04_setfit_emrecan_h02sec_offe_k4_s1",
+      "k": 4,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 15,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-064206_test_H04_setfit_emrecan_h02sec_offe_k16_s1",
+      "k": 16,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 23,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-064600_test_H04_setfit_emrecan_h02sec_offe_k32_s1",
+      "k": 32,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 23,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-065249_test_H04_setfit_emrecan_h02sec_offe_k2_s2",
+      "k": 2,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 1,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-065421_test_H04_setfit_emrecan_h02sec_offe_k4_s2",
+      "k": 4,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 17,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-065612_test_H04_setfit_emrecan_h02sec_offe_k8_s2",
+      "k": 8,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 17,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-065840_test_H04_setfit_emrecan_h02sec_offe_k16_s2",
+      "k": 16,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 17,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-070220_test_H04_setfit_emrecan_h02sec_offe_k32_s2",
+      "k": 32,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 20,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-070918_test_H04_setfit_emrecan_h02sec_offe_k2_s3",
+      "k": 2,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 3,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-071053_test_H04_setfit_emrecan_h02sec_offe_k4_s3",
+      "k": 4,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 13,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-071245_test_H04_setfit_emrecan_h02sec_offe_k8_s3",
+      "k": 8,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 22,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-071515_test_H04_setfit_emrecan_h02sec_offe_k16_s3",
+      "k": 16,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 19,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-071926_test_H04_setfit_emrecan_h02sec_offe_k32_s3",
+      "k": 32,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 21,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-072618_test_H04_setfit_emrecan_h02sec_offe_k2_s4",
+      "k": 2,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 11,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-072808_test_H04_setfit_emrecan_h02sec_offe_k4_s4",
+      "k": 4,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-073012_test_H04_setfit_emrecan_h02sec_offe_k8_s4",
+      "k": 8,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 19,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-073257_test_H04_setfit_emrecan_h02sec_offe_k16_s4",
+      "k": 16,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 21,
+      "n_diger": 24
+     },
+     {
+      "run": "20261003-073641_test_H04_setfit_emrecan_h02sec_offe_k32_s4",
+      "k": 32,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 24,
+      "n_diger": 24
+     }
+    ]
+   }
+  },
+  "tsat": {
+   "n_yk": 16,
+   "ozet": {
+    "setfit_mmpnet": {
+     "kosum": 25,
+     "ort_ikiz_kshotta_kosum_basina": 0.12,
+     "ikiz_kshotta_k": {
+      "2": 0.0,
+      "4": 0.0,
+      "8": 0.0,
+      "16": 0.2,
+      "32": 0.4
+     },
+     "dogruluk_ikiz_kshotta": 1.0,
+     "dogruluk_diger": 0.5012594458438288
+    },
+    "ft_berturk": {
+     "kosum": 25,
+     "ort_ikiz_kshotta_kosum_basina": 0.12,
+     "ikiz_kshotta_k": {
+      "2": 0.0,
+      "4": 0.0,
+      "8": 0.0,
+      "16": 0.2,
+      "32": 0.4
+     },
+     "dogruluk_ikiz_kshotta": 1.0,
+     "dogruluk_diger": 0.4987405541561713
+    },
+    "H04": {
+     "kosum": 25,
+     "ort_ikiz_kshotta_kosum_basina": 0.16,
+     "ikiz_kshotta_k": {
+      "2": 0.0,
+      "4": 0.2,
+      "8": 0.0,
+      "16": 0.2,
+      "32": 0.4
+     },
+     "dogruluk_ikiz_kshotta": 1.0,
+     "dogruluk_diger": 0.5580808080808081
+    }
+   },
+   "kosumlar": {
+    "setfit_mmpnet": [
+     {
+      "run": "20261003-030918_test_baseline_setfit_mmpnet_tsat_k2_s0",
+      "k": 2,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-031413_test_baseline_setfit_mmpnet_tsat_k8_s1",
+      "k": 8,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-031936_test_baseline_setfit_mmpnet_tsat_k4_s0",
+      "k": 4,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-032449_test_baseline_setfit_mmpnet_tsat_k8_s0",
+      "k": 8,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 11,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-033159_test_baseline_setfit_mmpnet_tsat_k16_s0",
+      "k": 16,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-034310_test_baseline_setfit_mmpnet_tsat_k32_s0",
+      "k": 32,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 10,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-035215_test_baseline_setfit_mmpnet_tsat_k2_s1",
+      "k": 2,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-035628_test_baseline_setfit_mmpnet_tsat_k4_s1",
+      "k": 4,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 5,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-040251_test_baseline_setfit_mmpnet_tsat_k16_s1",
+      "k": 16,
+      "seed": 1,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 4,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-041444_test_baseline_setfit_mmpnet_tsat_k32_s1",
+      "k": 32,
+      "seed": 1,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 5,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-042356_test_baseline_setfit_mmpnet_tsat_k2_s2",
+      "k": 2,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 6,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-042801_test_baseline_setfit_mmpnet_tsat_k4_s2",
+      "k": 4,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 5,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-043411_test_baseline_setfit_mmpnet_tsat_k8_s2",
+      "k": 8,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-044354_test_baseline_setfit_mmpnet_tsat_k16_s2",
+      "k": 16,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-045623_test_baseline_setfit_mmpnet_tsat_k32_s2",
+      "k": 32,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-050531_test_baseline_setfit_mmpnet_tsat_k2_s3",
+      "k": 2,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 5,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-050950_test_baseline_setfit_mmpnet_tsat_k4_s3",
+      "k": 4,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-051503_test_baseline_setfit_mmpnet_tsat_k8_s3",
+      "k": 8,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-052226_test_baseline_setfit_mmpnet_tsat_k16_s3",
+      "k": 16,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-053417_test_baseline_setfit_mmpnet_tsat_k32_s3",
+      "k": 32,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-054331_test_baseline_setfit_mmpnet_tsat_k2_s4",
+      "k": 2,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-054753_test_baseline_setfit_mmpnet_tsat_k4_s4",
+      "k": 4,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-055326_test_baseline_setfit_mmpnet_tsat_k8_s4",
+      "k": 8,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 6,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-060108_test_baseline_setfit_mmpnet_tsat_k16_s4",
+      "k": 16,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-061322_test_baseline_setfit_mmpnet_tsat_k32_s4",
+      "k": 32,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     }
+    ],
+    "ft_berturk": [
+     {
+      "run": "20261003-030952_test_baseline_ft_berturk_tsat_k2_s0",
+      "k": 2,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-031516_test_baseline_ft_berturk_tsat_k8_s1",
+      "k": 8,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 6,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-032018_test_baseline_ft_berturk_tsat_k4_s0",
+      "k": 4,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-032548_test_baseline_ft_berturk_tsat_k8_s0",
+      "k": 8,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-033338_test_baseline_ft_berturk_tsat_k16_s0",
+      "k": 16,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-034606_test_baseline_ft_berturk_tsat_k32_s0",
+      "k": 32,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 10,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-035245_test_baseline_ft_berturk_tsat_k2_s1",
+      "k": 2,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 6,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-035707_test_baseline_ft_berturk_tsat_k4_s1",
+      "k": 4,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 3,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-040433_test_baseline_ft_berturk_tsat_k16_s1",
+      "k": 16,
+      "seed": 1,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 7,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-041746_test_baseline_ft_berturk_tsat_k32_s1",
+      "k": 32,
+      "seed": 1,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 11,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-042426_test_baseline_ft_berturk_tsat_k2_s2",
+      "k": 2,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 5,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-042841_test_baseline_ft_berturk_tsat_k4_s2",
+      "k": 4,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-043538_test_baseline_ft_berturk_tsat_k8_s2",
+      "k": 8,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-044552_test_baseline_ft_berturk_tsat_k16_s2",
+      "k": 16,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-045919_test_baseline_ft_berturk_tsat_k32_s2",
+      "k": 32,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-050600_test_baseline_ft_berturk_tsat_k2_s3",
+      "k": 2,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-051032_test_baseline_ft_berturk_tsat_k4_s3",
+      "k": 4,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 6,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-051604_test_baseline_ft_berturk_tsat_k8_s3",
+      "k": 8,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-052406_test_baseline_ft_berturk_tsat_k16_s3",
+      "k": 16,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-053714_test_baseline_ft_berturk_tsat_k32_s3",
+      "k": 32,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 13,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-054401_test_baseline_ft_berturk_tsat_k2_s4",
+      "k": 2,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-054834_test_baseline_ft_berturk_tsat_k4_s4",
+      "k": 4,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-055428_test_baseline_ft_berturk_tsat_k8_s4",
+      "k": 8,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-060247_test_baseline_ft_berturk_tsat_k16_s4",
+      "k": 16,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-061627_test_baseline_ft_berturk_tsat_k32_s4",
+      "k": 32,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     }
+    ],
+    "H04": [
+     {
+      "run": "20261003-062132_test_H04_setfit_emrecan_h02sec_tsat_k2_s0",
+      "k": 2,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-062330_test_H04_setfit_emrecan_h02sec_tsat_k8_s1",
+      "k": 8,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-062536_test_H04_setfit_emrecan_h02sec_tsat_k4_s0",
+      "k": 4,
+      "seed": 0,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 8,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-062755_test_H04_setfit_emrecan_h02sec_tsat_k8_s0",
+      "k": 8,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-063104_test_H04_setfit_emrecan_h02sec_tsat_k16_s0",
+      "k": 16,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-063605_test_H04_setfit_emrecan_h02sec_tsat_k32_s0",
+      "k": 32,
+      "seed": 0,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-063946_test_H04_setfit_emrecan_h02sec_tsat_k2_s1",
+      "k": 2,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-064126_test_H04_setfit_emrecan_h02sec_tsat_k4_s1",
+      "k": 4,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-064422_test_H04_setfit_emrecan_h02sec_tsat_k16_s1",
+      "k": 16,
+      "seed": 1,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-064958_test_H04_setfit_emrecan_h02sec_tsat_k32_s1",
+      "k": 32,
+      "seed": 1,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 9,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-065354_test_H04_setfit_emrecan_h02sec_tsat_k2_s2",
+      "k": 2,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 4,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-065536_test_H04_setfit_emrecan_h02sec_tsat_k4_s2",
+      "k": 4,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-065742_test_H04_setfit_emrecan_h02sec_tsat_k8_s2",
+      "k": 8,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-070045_test_H04_setfit_emrecan_h02sec_tsat_k16_s2",
+      "k": 16,
+      "seed": 2,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-070637_test_H04_setfit_emrecan_h02sec_tsat_k32_s2",
+      "k": 32,
+      "seed": 2,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 7,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-071025_test_H04_setfit_emrecan_h02sec_tsat_k2_s3",
+      "k": 2,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-071209_test_H04_setfit_emrecan_h02sec_tsat_k4_s3",
+      "k": 4,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-071418_test_H04_setfit_emrecan_h02sec_tsat_k8_s3",
+      "k": 8,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 12,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-071748_test_H04_setfit_emrecan_h02sec_tsat_k16_s3",
+      "k": 16,
+      "seed": 3,
+      "n_ikiz_kshotta": 1,
+      "dogru_ikiz_kshotta": 1,
+      "dogru_diger": 7,
+      "n_diger": 15
+     },
+     {
+      "run": "20261003-072347_test_H04_setfit_emrecan_h02sec_tsat_k32_s3",
+      "k": 32,
+      "seed": 3,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-072735_test_H04_setfit_emrecan_h02sec_tsat_k2_s4",
+      "k": 2,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 6,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-072932_test_H04_setfit_emrecan_h02sec_tsat_k4_s4",
+      "k": 4,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 9,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-073159_test_H04_setfit_emrecan_h02sec_tsat_k8_s4",
+      "k": 8,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 7,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-073513_test_H04_setfit_emrecan_h02sec_tsat_k16_s4",
+      "k": 16,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 10,
+      "n_diger": 16
+     },
+     {
+      "run": "20261003-073959_test_H04_setfit_emrecan_h02sec_tsat_k32_s4",
+      "k": 32,
+      "seed": 4,
+      "n_ikiz_kshotta": 0,
+      "dogru_ikiz_kshotta": 0,
+      "dogru_diger": 8,
+      "n_diger": 16
+     }
+    ]
+   }
+  }
+ }
+}

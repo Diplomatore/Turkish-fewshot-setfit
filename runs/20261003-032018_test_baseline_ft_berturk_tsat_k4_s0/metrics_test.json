@@ -1,0 +1,32 @@
+{
+ "test_accuracy": 0.403035413153457,
+ "test_macro_f1": 0.3985047787910405,
+ "test_f1_negative": 0.45951859956236324,
+ "test_f1_notr": 0.36613272311212813,
+ "test_f1_positive": 0.3698630136986301,
+ "test_karisiklik": [
+  [
+   105,
+   137,
+   54
+  ],
+  [
+   33,
+   80,
+   30
+  ],
+  [
+   23,
+   77,
+   54
+  ]
+ ],
+ "n_test": 593,
+ "val_bitbit": 1,
+ "val_referans": "runs\\20261001-024006_baseline_ft_berturk_tsat_k4_s0\\metrics.json",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "val_macro_f1": 0.39407750441651457,
+ "valfs_macro_f1": 0.42684789811861235,
+ "val_accuracy": 0.40134907251264756,
+ "valfs_accuracy": 0.43333333333333335
+}

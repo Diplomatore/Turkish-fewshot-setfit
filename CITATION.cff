@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Bu yazılımı kullanırsanız lütfen aşağıdaki gibi atıf yapın. Makale henüz yayımlanmadı; yayımlandığında preferred-citation güncellenecektir."
+type: software
+title: "turkish-fewshot-setfit: Türkçe az-örnekli SetFit deney kodu"
+version: "1.0.0"
+date-released: "2026-10-22"
+license: MIT
+authors:
+  - given-names: "Kürşat"
+    family-names: "Küçükay"
+    affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
+    email: "250801012@ostimteknik.edu.tr"
+  - given-names: "İlker"
+    family-names: "Yoncacı"
+    affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
+  - given-names: "Ufuk"
+    family-names: "Asil"
+    affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
+keywords:
+  - few-shot learning
+  - SetFit
+  - Turkish NLP
+  - text classification
+  - sentence embeddings
+  - k-means example selection
+preferred-citation:
+  type: article
+  title: "Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Gövdesi ve Kümeleme Tabanlı Örnek Seçimi"
+  status: preprint
+  notes: "Yayımlanmamış makale (2026); dergi/künye bilgisi kabulde eklenecektir."
+  year: 2026
+  authors:
+    - given-names: "Kürşat"
+      family-names: "Küçükay"
+      affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
+      email: "250801012@ostimteknik.edu.tr"
+    - given-names: "İlker"
+      family-names: "Yoncacı"
+      affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
+    - given-names: "Ufuk"
+      family-names: "Asil"
+      affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"

@@ -1,0 +1,111 @@
+{
+ "set": "ttc3600",
+ "k": 2,
+ "seed": 0,
+ "yontem": "kmeans_merkez_en_yakin_uye",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 20,
+ "gomme": {
+  "govde": "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+  "sha": "7e10e2fbd7627fd0228eb2dbdc9e9da264442bbe",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu"
+ },
+ "secim_gomme": "emrecan@7e10e2fb",
+ "kmeans": {
+  "n_clusters": 2,
+  "n_init": 10,
+  "random_state": 0
+ },
+ "sinif_sirasi": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "ids_sinif": {
+  "0": [
+   "ttc3600-ekonomi-498",
+   "ttc3600-ekonomi-538"
+  ],
+  "1": [
+   "ttc3600-kultursanat-502",
+   "ttc3600-kultursanat-469"
+  ],
+  "2": [
+   "ttc3600-saglik-510",
+   "ttc3600-saglik-012"
+  ],
+  "3": [
+   "ttc3600-siyaset-388",
+   "ttc3600-siyaset-188"
+  ],
+  "4": [
+   "ttc3600-spor-600",
+   "ttc3600-spor-255"
+  ],
+  "5": [
+   "ttc3600-teknoloji-436",
+   "ttc3600-teknoloji-341"
+  ]
+ },
+ "ids": [
+  "ttc3600-ekonomi-498",
+  "ttc3600-ekonomi-538",
+  "ttc3600-kultursanat-502",
+  "ttc3600-kultursanat-469",
+  "ttc3600-saglik-510",
+  "ttc3600-saglik-012",
+  "ttc3600-siyaset-388",
+  "ttc3600-siyaset-188",
+  "ttc3600-spor-600",
+  "ttc3600-spor-255",
+  "ttc3600-teknoloji-436",
+  "ttc3600-teknoloji-341"
+ ],
+ "ebeveyn_ids": [
+  "ttc3600-ekonomi-278",
+  "ttc3600-ekonomi-238",
+  "ttc3600-kultursanat-592",
+  "ttc3600-kultursanat-335",
+  "ttc3600-saglik-159",
+  "ttc3600-saglik-068",
+  "ttc3600-siyaset-127",
+  "ttc3600-siyaset-096",
+  "ttc3600-spor-387",
+  "ttc3600-spor-284",
+  "ttc3600-teknoloji-436",
+  "ttc3600-teknoloji-220"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 11,
+ "h02_ids": [
+  "ttc3600-ekonomi-136",
+  "ttc3600-ekonomi-461",
+  "ttc3600-kultursanat-170",
+  "ttc3600-kultursanat-469",
+  "ttc3600-saglik-524",
+  "ttc3600-saglik-095",
+  "ttc3600-siyaset-188",
+  "ttc3600-siyaset-294",
+  "ttc3600-spor-284",
+  "ttc3600-spor-529",
+  "ttc3600-teknoloji-436",
+  "ttc3600-teknoloji-194"
+ ],
+ "ayni_H02": false,
+ "ortak_H02": 3,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "0": 12.1255556,
+  "1": 11.23880415,
+  "2": 11.55786959,
+  "3": 10.41072178,
+  "4": 9.34869233,
+  "5": 11.03104424
+ }
+}

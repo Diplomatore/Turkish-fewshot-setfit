@@ -1,0 +1,24 @@
+{
+ "set": "sentevalcr",
+ "k": "8",
+ "seed": 1,
+ "n": 16,
+ "ids": [
+  "sentevalcr-train-00459",
+  "sentevalcr-train-00950",
+  "sentevalcr-train-00962",
+  "sentevalcr-train-00126",
+  "sentevalcr-train-00678",
+  "sentevalcr-train-00099",
+  "sentevalcr-train-00049",
+  "sentevalcr-train-00283",
+  "sentevalcr-train-01740",
+  "sentevalcr-train-02126",
+  "sentevalcr-train-01722",
+  "sentevalcr-train-02643",
+  "sentevalcr-train-02585",
+  "sentevalcr-train-02276",
+  "sentevalcr-train-01388",
+  "sentevalcr-train-01702"
+ ]
+}

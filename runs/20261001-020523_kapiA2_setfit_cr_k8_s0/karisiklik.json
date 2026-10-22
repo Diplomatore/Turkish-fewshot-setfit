@@ -1,0 +1,16 @@
+{
+ "etiketler": [
+  "negative",
+  "positive"
+ ],
+ "rep_test": [
+  [
+   257,
+   29
+  ],
+  [
+   45,
+   422
+  ]
+ ]
+}

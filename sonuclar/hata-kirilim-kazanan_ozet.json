@@ -1,0 +1,94 @@
+{
+ "n_val_kosum": 150,
+ "n_test_kosum": 150,
+ "metrik_yeniden_hesap_max_fark": 0.0,
+ "test_val_bitbit_degil": 0,
+ "uzunluk_ceyrek_siniri_val": {
+  "offe": [
+   56.0,
+   86.0,
+   141.0
+  ],
+  "tsat": [
+   40.0,
+   59.0,
+   82.0
+  ],
+  "ttc": [
+   847.75,
+   1471.5,
+   2519.75
+  ]
+ },
+ "alt_grup_n": {
+  "offe": {
+   "val": {
+    "url": 0,
+    "user": 1521,
+    "emoji_kayip": 20,
+    "checkin": 0,
+    "n": 3174
+   },
+   "val_fewshot": {
+    "url": 0,
+    "user": 98,
+    "emoji_kayip": 2,
+    "checkin": 0,
+    "n": 200
+   },
+   "test": {
+    "url": 0,
+    "user": 1684,
+    "emoji_kayip": 22,
+    "checkin": 0,
+    "n": 3528
+   }
+  },
+  "tsat": {
+   "val": {
+    "url": 134,
+    "user": 55,
+    "emoji_kayip": 72,
+    "checkin": 55,
+    "n": 593
+   },
+   "val_fewshot": {
+    "url": 83,
+    "user": 31,
+    "emoji_kayip": 45,
+    "checkin": 35,
+    "n": 300
+   },
+   "test": {
+    "url": 133,
+    "user": 47,
+    "emoji_kayip": 72,
+    "checkin": 53,
+    "n": 593
+   }
+  },
+  "ttc": {
+   "val": {
+    "url": 2,
+    "user": 0,
+    "emoji_kayip": 0,
+    "checkin": 0,
+    "n": 340
+   },
+   "val_fewshot": {
+    "url": 2,
+    "user": 0,
+    "emoji_kayip": 0,
+    "checkin": 0,
+    "n": 340
+   },
+   "test": {
+    "url": 0,
+    "user": 0,
+    "emoji_kayip": 0,
+    "checkin": 0,
+    "n": 340
+   }
+  }
+ }
+}

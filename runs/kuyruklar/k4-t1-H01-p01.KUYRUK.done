@@ -1,0 +1,242 @@
+{
+  "kuyruk": "k4-t1-H01-p01",
+  "toplam": 31,
+  "koşulan": 31,
+  "basarili": 31,
+  "basarisiz": 0,
+  "sure_sn": 2788.7,
+  "bitis": "2026-10-01T18:59:59",
+  "kademeli": true,
+  "durduruldu_asama": null,
+  "kapi_raporlari": [
+    {
+      "asama": 1,
+      "rc": 0,
+      "rapor": "sonuclar\\beklenti-k4-t1-H01-p01-asama1.md"
+    },
+    {
+      "asama": 2,
+      "rc": 0,
+      "rapor": "sonuclar\\beklenti-k4-t1-H01-p01-asama2.md"
+    }
+  ],
+  "sonuclar": [
+    {
+      "sira": 0,
+      "varyant": "duman_H01_setfit_emrecan_tsat_k2",
+      "seed": "0",
+      "asama": 1,
+      "rc": 0
+    },
+    {
+      "sira": 1,
+      "varyant": "H01_setfit_emrecan_offe_k2",
+      "seed": "0",
+      "asama": 2,
+      "rc": 0
+    },
+    {
+      "sira": 2,
+      "varyant": "H01_setfit_emrecan_tsat_k2",
+      "seed": "0",
+      "asama": 2,
+      "rc": 0
+    },
+    {
+      "sira": 3,
+      "varyant": "H01_setfit_emrecan_offe_k8",
+      "seed": "0",
+      "asama": 2,
+      "rc": 0
+    },
+    {
+      "sira": 4,
+      "varyant": "H01_setfit_emrecan_tsat_k8",
+      "seed": "0",
+      "asama": 2,
+      "rc": 0
+    },
+    {
+      "sira": 5,
+      "varyant": "H01_setfit_emrecan_offe_k2",
+      "seed": "1",
+      "asama": 2,
+      "rc": 0
+    },
+    {
+      "sira": 6,
+      "varyant": "H01_setfit_emrecan_tsat_k2",
+      "seed": "1",
+      "asama": 2,
+      "rc": 0
+    },
+    {
+      "sira": 7,
+      "varyant": "H01_setfit_emrecan_offe_k8",
+      "seed": "1",
+      "asama": 2,
+      "rc": 0
+    },
+    {
+      "sira": 8,
+      "varyant": "H01_setfit_emrecan_tsat_k8",
+      "seed": "1",
+      "asama": 2,
+      "rc": 0
+    },
+    {
+      "sira": 9,
+      "varyant": "H01_setfit_emrecan_offe_k4",
+      "seed": "0",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 10,
+      "varyant": "H01_setfit_emrecan_tsat_k4",
+      "seed": "0",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 11,
+      "varyant": "H01_setfit_emrecan_offe_k16",
+      "seed": "0",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 12,
+      "varyant": "H01_setfit_emrecan_tsat_k16",
+      "seed": "0",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 13,
+      "varyant": "H01_setfit_emrecan_offe_k32",
+      "seed": "0",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 14,
+      "varyant": "H01_setfit_emrecan_tsat_k32",
+      "seed": "0",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 15,
+      "varyant": "H01_setfit_emrecan_offe_k4",
+      "seed": "1",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 16,
+      "varyant": "H01_setfit_emrecan_tsat_k4",
+      "seed": "1",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 17,
+      "varyant": "H01_setfit_emrecan_offe_k16",
+      "seed": "1",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 18,
+      "varyant": "H01_setfit_emrecan_tsat_k16",
+      "seed": "1",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 19,
+      "varyant": "H01_setfit_emrecan_offe_k32",
+      "seed": "1",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 20,
+      "varyant": "H01_setfit_emrecan_tsat_k32",
+      "seed": "1",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 21,
+      "varyant": "H01_setfit_emrecan_offe_k2",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 22,
+      "varyant": "H01_setfit_emrecan_tsat_k2",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 23,
+      "varyant": "H01_setfit_emrecan_offe_k4",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 24,
+      "varyant": "H01_setfit_emrecan_tsat_k4",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 25,
+      "varyant": "H01_setfit_emrecan_offe_k8",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 26,
+      "varyant": "H01_setfit_emrecan_tsat_k8",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 27,
+      "varyant": "H01_setfit_emrecan_offe_k16",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 28,
+      "varyant": "H01_setfit_emrecan_tsat_k16",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 29,
+      "varyant": "H01_setfit_emrecan_offe_k32",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 30,
+      "varyant": "H01_setfit_emrecan_tsat_k32",
+      "seed": "2",
+      "asama": 3,
+      "rc": 0
+    }
+  ]
+}

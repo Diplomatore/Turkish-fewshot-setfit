@@ -1,0 +1,74 @@
+set,k,yontem,yontem_ad,n,test_mf1_ort,test_mf1_std,test_acc_ort,test_acc_std,test_ece_ort,cokme_n,n_yetersiz,kaynak,olcu,delta,ci95,d_arti,d_eksi,p_tek,p_holm,p_iki
+offe,2,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.424139,0.160804,0.485091,0.204161,0.176355,1,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,4,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.514273,0.052992,0.594955,0.105708,0.105923,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,8,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.529705,0.063195,0.569048,0.09287,0.187883,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,16,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.566141,0.050489,0.615533,0.07449,0.244326,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,32,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.569401,0.030049,0.60856,0.041695,0.303305,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,ort5k,setfit_mmpnet,SetFit-mmpnet (kök baseline),25,0.520732,0.058919,0.574637,0.092023,0.203558,1,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,2,ft_berturk,FT-BERTurk (rakip),5,0.429189,0.076124,0.449093,0.099312,0.431513,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,4,ft_berturk,FT-BERTurk (rakip),5,0.428896,0.100554,0.455782,0.132913,0.478298,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,8,ft_berturk,FT-BERTurk (rakip),5,0.502808,0.073156,0.573923,0.129889,0.387277,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,16,ft_berturk,FT-BERTurk (rakip),5,0.491481,0.060401,0.533107,0.086134,0.442363,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,32,ft_berturk,FT-BERTurk (rakip),5,0.58446,0.045349,0.63373,0.062345,0.335576,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,ort5k,ft_berturk,FT-BERTurk (rakip),25,0.487367,0.049354,0.529127,0.068267,0.415006,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,2,H04,H04 (nihai),5,0.369371,0.140497,0.396315,0.154729,0.309707,2,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,4,H04,H04 (nihai),5,0.513471,0.068294,0.571202,0.118836,0.164274,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,8,H04,H04 (nihai),5,0.637658,0.056577,0.711111,0.063517,0.095855,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,16,H04,H04 (nihai),5,0.649028,0.065652,0.713946,0.080913,0.197897,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,32,H04,H04 (nihai),5,0.690076,0.031868,0.75068,0.035559,0.20663,0,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,ort5k,H04,H04 (nihai),25,0.571921,0.034373,0.628651,0.043846,0.194873,2,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,2,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.372545,0.078298,0.430691,0.091945,0.096772,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,4,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.387705,0.060909,0.416526,0.067633,0.149055,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,8,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.469436,0.034419,0.497133,0.056277,0.177924,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,16,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.473025,0.02914,0.476897,0.044607,0.284322,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,32,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.501761,0.025651,0.50118,0.026379,0.364727,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,ort5k,setfit_mmpnet,SetFit-mmpnet (kök baseline),25,0.440894,0.034184,0.464486,0.046307,0.21456,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,2,ft_berturk,FT-BERTurk (rakip),5,0.315966,0.039548,0.390894,0.040864,0.392055,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,4,ft_berturk,FT-BERTurk (rakip),5,0.33409,0.043234,0.341653,0.043562,0.446511,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,8,ft_berturk,FT-BERTurk (rakip),5,0.407686,0.029179,0.435076,0.031026,0.457228,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,16,ft_berturk,FT-BERTurk (rakip),5,0.460082,0.032457,0.465767,0.033693,0.449528,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,32,ft_berturk,FT-BERTurk (rakip),5,0.523457,0.023303,0.541653,0.026217,0.415846,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,ort5k,ft_berturk,FT-BERTurk (rakip),25,0.408256,0.021627,0.435008,0.023524,0.432234,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,2,H04,H04 (nihai),5,0.422166,0.042936,0.45801,0.053839,0.121555,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,4,H04,H04 (nihai),5,0.487101,0.042562,0.503879,0.055051,0.180722,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,8,H04,H04 (nihai),5,0.519146,0.012133,0.559528,0.025502,0.246474,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,16,H04,H04 (nihai),5,0.526665,0.010736,0.532209,0.014139,0.354201,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,32,H04,H04 (nihai),5,0.531288,0.017253,0.522766,0.02306,0.406918,0,0,k5_test_ana_tablo.csv,,,,,,,,
+tsat,ort5k,H04,H04 (nihai),25,0.497273,0.01071,0.515278,0.018708,0.261974,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,2,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.755323,0.098943,0.76,0.099449,0.315768,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,4,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.879284,0.022426,0.880588,0.022166,0.147057,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,8,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.913138,0.006126,0.914118,0.006028,0.04987,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,16,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.923448,0.015554,0.924118,0.015339,0.036827,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,32,setfit_mmpnet,SetFit-mmpnet (kök baseline),5,0.939722,0.017333,0.94,0.017475,0.032955,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,ort5k,setfit_mmpnet,SetFit-mmpnet (kök baseline),25,0.882183,0.023655,0.883765,0.023718,0.116495,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,2,ft_berturk,FT-BERTurk (rakip),5,0.464373,0.152165,0.502941,0.12428,0.122922,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,4,ft_berturk,FT-BERTurk (rakip),5,0.724286,0.173966,0.728235,0.17638,0.107396,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,8,ft_berturk,FT-BERTurk (rakip),5,0.886794,0.03688,0.889412,0.034589,0.052546,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,16,ft_berturk,FT-BERTurk (rakip),5,0.93569,0.008578,0.935294,0.008319,0.052892,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,32,ft_berturk,FT-BERTurk (rakip),5,0.949226,0.006958,0.948824,0.006771,0.046278,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,ort5k,ft_berturk,FT-BERTurk (rakip),25,0.792074,0.063192,0.800941,0.058506,0.076407,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,2,H04,H04 (nihai),5,0.794151,0.021769,0.798824,0.024396,0.228637,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,4,H04,H04 (nihai),5,0.880532,0.018634,0.881765,0.016819,0.109034,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,8,H04,H04 (nihai),5,0.934873,0.009088,0.934706,0.00916,0.027539,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,16,H04,H04 (nihai),5,0.954704,0.005196,0.954118,0.005343,0.035712,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,32,H04,H04 (nihai),5,0.953856,0.005954,0.953529,0.006028,0.038539,0,0,k5_test_ana_tablo.csv,,,,,,,,
+ttc,ort5k,H04,H04 (nihai),25,0.903623,0.003172,0.904588,0.002923,0.087892,0,0,k5_test_ana_tablo.csv,,,,,,,,
+uc_set,ort5k,setfit_mmpnet,SetFit-mmpnet (kök baseline),75,0.614603,0.016318,0.640963,0.028183,0.178205,1,0,k5_test_ana_tablo.csv,,,,,,,,
+uc_set,ort5k,ft_berturk,FT-BERTurk (rakip),75,0.562566,0.018981,0.588359,0.022954,0.307882,0,0,k5_test_ana_tablo.csv,,,,,,,,
+uc_set,ort5k,H04,H04 (nihai),75,0.657606,0.012659,0.682839,0.018366,0.18158,2,0,k5_test_ana_tablo.csv,,,,,,,,
+offe,ort5k,H04 vs setfit_mmpnet,eşleştirilmiş: H04 vs setfit_mmpnet,25,,,,,,,,k5_test_karsilastirma.csv,tam_test_f1,0.051189,"[0.004802, 0.093206]",17,8,0.006777,0.006777,0.013555
+tsat,ort5k,H04 vs setfit_mmpnet,eşleştirilmiş: H04 vs setfit_mmpnet,25,,,,,,,,k5_test_karsilastirma.csv,tam_test_f1,0.056379,"[0.036095, 0.080112]",22,3,1e-06,6e-06,3e-06
+ttc,ort5k,H04 vs setfit_mmpnet,eşleştirilmiş: H04 vs setfit_mmpnet,25,,,,,,,,k5_test_karsilastirma.csv,tam_test_f1,0.02144,"[0.005788, 0.041658]",19,6,0.002302,0.004605,0.004605
+uc_set,ort5k,H04 vs setfit_mmpnet,eşleştirilmiş: H04 vs setfit_mmpnet,75,,,,,,,,k5_test_karsilastirma.csv,tam_test_f1,0.043003,"[0.024767, 0.06002]",58,17,0.0,2e-06,0.0
+offe,ort5k,H04 vs ft_berturk,eşleştirilmiş: H04 vs ft_berturk,25,,,,,,,,k5_test_karsilastirma.csv,tam_test_f1,0.084554,"[0.030458, 0.13584]",21,4,0.001392,0.004177,0.002785
+tsat,ort5k,H04 vs ft_berturk,eşleştirilmiş: H04 vs ft_berturk,25,,,,,,,,k5_test_karsilastirma.csv,tam_test_f1,0.089017,"[0.062519, 0.115567]",24,1,1e-06,4e-06,1e-06
+ttc,ort5k,H04 vs ft_berturk,eşleştirilmiş: H04 vs ft_berturk,25,,,,,,,,k5_test_karsilastirma.csv,tam_test_f1,0.111549,"[0.056212, 0.176514]",23,2,2e-06,7e-06,3e-06
+uc_set,ort5k,H04 vs ft_berturk,eşleştirilmiş: H04 vs ft_berturk,75,,,,,,,,k5_test_karsilastirma.csv,tam_test_f1,0.09504,"[0.067117, 0.124744]",68,7,0.0,0.0,0.0
+offe,ort5k,H04 vs setfit_mmpnet,eşleştirilmiş: H04 vs setfit_mmpnet,25,,,,,,,,k5_test_karsilastirma.csv,ykc_test_f1,0.050928,"[0.004643, 0.092787]",17,8,0.007986,0.015973,0.015973
+tsat,ort5k,H04 vs setfit_mmpnet,eşleştirilmiş: H04 vs setfit_mmpnet,25,,,,,,,,k5_test_karsilastirma.csv,ykc_test_f1,0.056327,"[0.036002, 0.079616]",22,3,2e-06,9e-06,3e-06
+ttc,ort5k,H04 vs setfit_mmpnet,eşleştirilmiş: H04 vs setfit_mmpnet,25,,,,,,,,k5_test_karsilastirma.csv,ykc_test_f1,0.016347,"[0.000163, 0.03581]",18,7,0.033351,0.033351,0.066702
+uc_set,ort5k,H04 vs setfit_mmpnet,eşleştirilmiş: H04 vs setfit_mmpnet,75,,,,,,,,k5_test_karsilastirma.csv,ykc_test_f1,0.041201,"[0.023037, 0.058113]",57,18,1e-06,9e-06,3e-06
+offe,ort5k,H04 vs ft_berturk,eşleştirilmiş: H04 vs ft_berturk,25,,,,,,,,k5_test_karsilastirma.csv,ykc_test_f1,0.083942,"[0.029966, 0.135353]",21,4,0.001392,0.004177,0.002785
+tsat,ort5k,H04 vs ft_berturk,eşleştirilmiş: H04 vs ft_berturk,25,,,,,,,,k5_test_karsilastirma.csv,ykc_test_f1,0.089519,"[0.063337, 0.115595]",24,1,1e-06,5e-06,1e-06
+ttc,ort5k,H04 vs ft_berturk,eşleştirilmiş: H04 vs ft_berturk,25,,,,,,,,k5_test_karsilastirma.csv,ykc_test_f1,0.106964,"[0.05414, 0.169558]",23,2,3e-06,1e-05,5e-06
+uc_set,ort5k,H04 vs ft_berturk,eşleştirilmiş: H04 vs ft_berturk,75,,,,,,,,k5_test_karsilastirma.csv,ykc_test_f1,0.093475,"[0.066265, 0.12233]",68,7,0.0,0.0,0.0

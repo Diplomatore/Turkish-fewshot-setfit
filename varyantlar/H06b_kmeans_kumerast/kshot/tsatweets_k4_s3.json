@@ -1,0 +1,254 @@
+{
+ "set": "tsatweets",
+ "k": 4,
+ "seed": 3,
+ "yontem": "kmeans_kume_ici_rastgele_uye",
+ "secim_kural": "kume_ici_rastgele",
+ "rng": "numpy.random.default_rng([seed, k, int(sinif_etiketi)]); küme 0..k-1; üyeler id sırasıyla; rng.choice",
+ "havuz": "create_samples(df_train, 10*k, seed)",
+ "havuz_boyutu_sinif": 40,
+ "gomme": {
+  "govde": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "sha": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+  "max_seq_length": 256,
+  "pooling": "mean",
+  "l2_normalize": true,
+  "cihaz": "cpu",
+  "onbellek": "varyantlar/H02_kmeans/cache (salt-okunur)"
+ },
+ "kmeans": {
+  "n_clusters": 4,
+  "n_init": 10,
+  "random_state": 3
+ },
+ "sinif_sirasi": [
+  0,
+  1,
+  2
+ ],
+ "ids_sinif": {
+  "0": [
+   "tsat-negative-1349",
+   "tsat-negative-1143",
+   "tsat-negative-2821",
+   "tsat-negative-1614"
+  ],
+  "1": [
+   "tsat-notr-0404",
+   "tsat-notr-0841",
+   "tsat-notr-0127",
+   "tsat-notr-0710"
+  ],
+  "2": [
+   "tsat-positive-0730",
+   "tsat-positive-0838",
+   "tsat-positive-0472",
+   "tsat-positive-1371"
+  ]
+ },
+ "ids": [
+  "tsat-negative-1349",
+  "tsat-negative-1143",
+  "tsat-negative-2821",
+  "tsat-negative-1614",
+  "tsat-notr-0404",
+  "tsat-notr-0841",
+  "tsat-notr-0127",
+  "tsat-notr-0710",
+  "tsat-positive-0730",
+  "tsat-positive-0838",
+  "tsat-positive-0472",
+  "tsat-positive-1371"
+ ],
+ "kume_uyeleri": {
+  "0": [
+   [
+    "tsat-negative-2420",
+    "tsat-negative-2160",
+    "tsat-negative-1143",
+    "tsat-negative-1373",
+    "tsat-negative-1819",
+    "tsat-negative-1471"
+   ],
+   [
+    "tsat-negative-1227",
+    "tsat-negative-1651",
+    "tsat-negative-1624",
+    "tsat-negative-2609",
+    "tsat-negative-2821",
+    "tsat-negative-1535"
+   ],
+   [
+    "tsat-negative-0948",
+    "tsat-negative-1349",
+    "tsat-negative-1341",
+    "tsat-negative-0708",
+    "tsat-negative-2554",
+    "tsat-negative-0771",
+    "tsat-negative-0898",
+    "tsat-negative-0652",
+    "tsat-negative-1552",
+    "tsat-negative-0709",
+    "tsat-negative-2904",
+    "tsat-negative-2261",
+    "tsat-negative-1741"
+   ],
+   [
+    "tsat-negative-2532",
+    "tsat-negative-2405",
+    "tsat-negative-2684",
+    "tsat-negative-2345",
+    "tsat-negative-2803",
+    "tsat-negative-1312",
+    "tsat-negative-1606",
+    "tsat-negative-0609",
+    "tsat-negative-2223",
+    "tsat-negative-2944",
+    "tsat-negative-0658",
+    "tsat-negative-0501",
+    "tsat-negative-1614",
+    "tsat-negative-2930",
+    "tsat-negative-0331"
+   ]
+  ],
+  "1": [
+   [
+    "tsat-notr-0841",
+    "tsat-notr-0418",
+    "tsat-notr-0322",
+    "tsat-notr-0190"
+   ],
+   [
+    "tsat-notr-1347",
+    "tsat-notr-0914",
+    "tsat-notr-1429",
+    "tsat-notr-0127",
+    "tsat-notr-0659",
+    "tsat-notr-0488",
+    "tsat-notr-0805",
+    "tsat-notr-0584",
+    "tsat-notr-0450",
+    "tsat-notr-1276",
+    "tsat-notr-0725",
+    "tsat-notr-0098",
+    "tsat-notr-0630",
+    "tsat-notr-0253"
+   ],
+   [
+    "tsat-notr-0695",
+    "tsat-notr-0638",
+    "tsat-notr-1015",
+    "tsat-notr-0732",
+    "tsat-notr-0460",
+    "tsat-notr-0870",
+    "tsat-notr-0455",
+    "tsat-notr-0451",
+    "tsat-notr-0493",
+    "tsat-notr-1117",
+    "tsat-notr-0311",
+    "tsat-notr-0427",
+    "tsat-notr-0710"
+   ],
+   [
+    "tsat-notr-0404",
+    "tsat-notr-0609",
+    "tsat-notr-0371",
+    "tsat-notr-0685",
+    "tsat-notr-0772",
+    "tsat-notr-1348",
+    "tsat-notr-1114",
+    "tsat-notr-0545",
+    "tsat-notr-0236"
+   ]
+  ],
+  "2": [
+   [
+    "tsat-positive-1145",
+    "tsat-positive-1129",
+    "tsat-positive-0263",
+    "tsat-positive-0181",
+    "tsat-positive-1171",
+    "tsat-positive-1079",
+    "tsat-positive-0821",
+    "tsat-positive-0472",
+    "tsat-positive-0251",
+    "tsat-positive-0850",
+    "tsat-positive-1085",
+    "tsat-positive-0201",
+    "tsat-positive-1379",
+    "tsat-positive-1231",
+    "tsat-positive-1082",
+    "tsat-positive-0180",
+    "tsat-positive-1066"
+   ],
+   [
+    "tsat-positive-0405",
+    "tsat-positive-0838",
+    "tsat-positive-0397",
+    "tsat-positive-0841",
+    "tsat-positive-0217",
+    "tsat-positive-0299",
+    "tsat-positive-0034"
+   ],
+   [
+    "tsat-positive-0728",
+    "tsat-positive-0314",
+    "tsat-positive-1228",
+    "tsat-positive-1489",
+    "tsat-positive-0304",
+    "tsat-positive-1133",
+    "tsat-positive-1488",
+    "tsat-positive-1371",
+    "tsat-positive-0002"
+   ],
+   [
+    "tsat-positive-0730",
+    "tsat-positive-0750",
+    "tsat-positive-0723",
+    "tsat-positive-1413",
+    "tsat-positive-0792",
+    "tsat-positive-0867",
+    "tsat-positive-0593"
+   ]
+  ]
+ },
+ "kume_uyesi": 1,
+ "ebeveyn_ids": [
+  "tsat-negative-2532",
+  "tsat-negative-2405",
+  "tsat-negative-0948",
+  "tsat-negative-2684",
+  "tsat-notr-0404",
+  "tsat-notr-0841",
+  "tsat-notr-0418",
+  "tsat-notr-1347",
+  "tsat-positive-1145",
+  "tsat-positive-1129",
+  "tsat-positive-0730",
+  "tsat-positive-0728"
+ ],
+ "ayni_ebeveyn": false,
+ "ebeveynden_farkli_id": 9,
+ "h02_ids": [
+  "tsat-negative-2405",
+  "tsat-negative-2420",
+  "tsat-negative-1227",
+  "tsat-negative-1552",
+  "tsat-notr-0841",
+  "tsat-notr-1429",
+  "tsat-notr-0732",
+  "tsat-notr-1114",
+  "tsat-positive-0838",
+  "tsat-positive-0821",
+  "tsat-positive-0867",
+  "tsat-positive-1488"
+ ],
+ "ayni_H02": false,
+ "ortak_H02": 2,
+ "bos_kume_doldurma": 0,
+ "inertia_sinif": {
+  "0": 21.76093235,
+  "1": 22.53649854,
+  "2": 21.54479868
+ }
+}

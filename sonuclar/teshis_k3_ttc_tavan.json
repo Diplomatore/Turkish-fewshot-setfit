@@ -1,0 +1,6380 @@
+{
+ "n_train": 2727,
+ "n_val": 340,
+ "val_eq_valfs": true,
+ "etiket_esleme_hata": 0,
+ "val_sinif": [
+  58,
+  50,
+  56,
+  59,
+  59,
+  58
+ ],
+ "agresif_normalize_esit_val": 2,
+ "bas300_esit_val": 10,
+ "bas300_esit_ornek": [
+  {
+   "val": "ttc3600-ekonomi-314",
+   "train": [
+    "ttc3600-ekonomi-521"
+   ],
+   "ayni_etiket": true
+  },
+  {
+   "val": "ttc3600-saglik-049",
+   "train": [
+    "ttc3600-saglik-012"
+   ],
+   "ayni_etiket": true
+  },
+  {
+   "val": "ttc3600-saglik-123",
+   "train": [
+    "ttc3600-saglik-031"
+   ],
+   "ayni_etiket": true
+  },
+  {
+   "val": "ttc3600-saglik-165",
+   "train": [
+    "ttc3600-saglik-063"
+   ],
+   "ayni_etiket": true
+  },
+  {
+   "val": "ttc3600-saglik-393",
+   "train": [
+    "ttc3600-saglik-399"
+   ],
+   "ayni_etiket": true
+  },
+  {
+   "val": "ttc3600-spor-159",
+   "train": [
+    "ttc3600-spor-319"
+   ],
+   "ayni_etiket": true
+  },
+  {
+   "val": "ttc3600-spor-293",
+   "train": [
+    "ttc3600-spor-137"
+   ],
+   "ayni_etiket": true
+  },
+  {
+   "val": "ttc3600-spor-340",
+   "train": [
+    "ttc3600-spor-343"
+   ],
+   "ayni_etiket": true
+  },
+  {
+   "val": "ttc3600-teknoloji-015",
+   "train": [
+    "ttc3600-teknoloji-285"
+   ],
+   "ayni_etiket": true
+  },
+  {
+   "val": "ttc3600-teknoloji-222",
+   "train": [
+    "ttc3600-teknoloji-168"
+   ],
+   "ayni_etiket": true
+  }
+ ],
+ "kosinus_char_tam": {
+  "esik": {
+   "0.95": {
+    "val_n": 9,
+    "nn_ayni_etiket": 9,
+    "sinif_dagilim": [
+     0,
+     1,
+     4,
+     1,
+     2,
+     1
+    ],
+    "val_ici_cift": 1
+   },
+   "0.9": {
+    "val_n": 17,
+    "nn_ayni_etiket": 17,
+    "sinif_dagilim": [
+     0,
+     2,
+     7,
+     1,
+     5,
+     2
+    ],
+    "val_ici_cift": 1
+   },
+   "0.8": {
+    "val_n": 29,
+    "nn_ayni_etiket": 29,
+    "sinif_dagilim": [
+     5,
+     3,
+     7,
+     4,
+     6,
+     4
+    ],
+    "val_ici_cift": 3
+   },
+   "0.7": {
+    "val_n": 42,
+    "nn_ayni_etiket": 42,
+    "sinif_dagilim": [
+     8,
+     3,
+     8,
+     8,
+     11,
+     4
+    ],
+    "val_ici_cift": 5
+   }
+  },
+  "max_kos_yuzdelik": {
+   "0.5": 0.29597816571467067,
+   "0.9": 0.7777181803564682,
+   "0.95": 0.8922757349134849,
+   "0.99": 0.9777825048083799,
+   "1.0": 0.9937075717760757
+  },
+  "train_ici_max_kos_yuzdelik": {
+   "0.5": 0.2927392041567441,
+   "0.9": 0.7260478351105236,
+   "0.95": 0.9010865969899712,
+   "0.99": 0.98587745620381,
+   "1.0": 0.9974990873285662
+  },
+  "train_ici_ge_0.8_oran": 0.0825,
+  "nn1_val_acc_tamtrain": 0.8941176470588236,
+  "en_yuksek_10": [
+   {
+    "val": "ttc3600-saglik-393",
+    "train": "ttc3600-saglik-399",
+    "kos": 0.9937,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-siyaset-363",
+    "train": "ttc3600-siyaset-290",
+    "kos": 0.9876,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-026",
+    "train": "ttc3600-saglik-117",
+    "kos": 0.9815,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-kultursanat-345",
+    "train": "ttc3600-kultursanat-387",
+    "kos": 0.9796,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-teknoloji-015",
+    "train": "ttc3600-teknoloji-285",
+    "kos": 0.9749,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-123",
+    "train": "ttc3600-saglik-031",
+    "kos": 0.9654,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-049",
+    "train": "ttc3600-saglik-012",
+    "kos": 0.956,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-spor-340",
+    "train": "ttc3600-spor-343",
+    "kos": 0.955,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-spor-427",
+    "train": "ttc3600-spor-007",
+    "kos": 0.9524,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-spor-293",
+    "train": "ttc3600-spor-137",
+    "kos": 0.9425,
+    "ayni_etiket": true
+   }
+  ]
+ },
+ "kosinus_kelime_tam": {
+  "esik": {
+   "0.95": {
+    "val_n": 15,
+    "nn_ayni_etiket": 15,
+    "sinif_dagilim": [
+     0,
+     2,
+     4,
+     1,
+     5,
+     3
+    ],
+    "val_ici_cift": 2
+   },
+   "0.9": {
+    "val_n": 20,
+    "nn_ayni_etiket": 20,
+    "sinif_dagilim": [
+     2,
+     2,
+     7,
+     1,
+     5,
+     3
+    ],
+    "val_ici_cift": 2
+   },
+   "0.8": {
+    "val_n": 28,
+    "nn_ayni_etiket": 28,
+    "sinif_dagilim": [
+     4,
+     3,
+     7,
+     4,
+     6,
+     4
+    ],
+    "val_ici_cift": 3
+   },
+   "0.7": {
+    "val_n": 32,
+    "nn_ayni_etiket": 32,
+    "sinif_dagilim": [
+     4,
+     3,
+     7,
+     5,
+     9,
+     4
+    ],
+    "val_ici_cift": 5
+   }
+  },
+  "max_kos_yuzdelik": {
+   "0.5": 0.11446912795771402,
+   "0.9": 0.6818212743831713,
+   "0.95": 0.9272781344336173,
+   "0.99": 0.9937546590333955,
+   "1.0": 1.0000000000000018
+  },
+  "train_ici_max_kos_yuzdelik": {
+   "0.5": 0.08105429685379788,
+   "0.9": 0.670673661228772,
+   "0.95": 0.933891414708486,
+   "0.99": 0.9982700963147642,
+   "1.0": 1.0
+  },
+  "train_ici_ge_0.8_oran": 0.07,
+  "nn1_val_acc_tamtrain": 0.8911764705882353,
+  "en_yuksek_10": [
+   {
+    "val": "ttc3600-spor-340",
+    "train": "ttc3600-spor-343",
+    "kos": 1.0,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-393",
+    "train": "ttc3600-saglik-399",
+    "kos": 1.0,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-123",
+    "train": "ttc3600-saglik-031",
+    "kos": 0.9951,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-spor-293",
+    "train": "ttc3600-spor-137",
+    "kos": 0.9944,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-teknoloji-141",
+    "train": "ttc3600-teknoloji-324",
+    "kos": 0.9927,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-siyaset-363",
+    "train": "ttc3600-siyaset-290",
+    "kos": 0.9921,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-kultursanat-579",
+    "train": "ttc3600-kultursanat-545",
+    "kos": 0.992,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-026",
+    "train": "ttc3600-saglik-117",
+    "kos": 0.9861,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-teknoloji-596",
+    "train": "ttc3600-teknoloji-591",
+    "kos": 0.9847,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-kultursanat-345",
+    "train": "ttc3600-kultursanat-387",
+    "kos": 0.9833,
+    "ayni_etiket": true
+   }
+  ]
+ },
+ "kosinus_char_bas1500": {
+  "esik": {
+   "0.95": {
+    "val_n": 10,
+    "nn_ayni_etiket": 10,
+    "sinif_dagilim": [
+     0,
+     1,
+     5,
+     1,
+     2,
+     1
+    ],
+    "val_ici_cift": 1
+   },
+   "0.9": {
+    "val_n": 15,
+    "nn_ayni_etiket": 15,
+    "sinif_dagilim": [
+     0,
+     2,
+     6,
+     1,
+     4,
+     2
+    ],
+    "val_ici_cift": 1
+   },
+   "0.8": {
+    "val_n": 29,
+    "nn_ayni_etiket": 29,
+    "sinif_dagilim": [
+     6,
+     2,
+     8,
+     2,
+     7,
+     4
+    ],
+    "val_ici_cift": 3
+   },
+   "0.7": {
+    "val_n": 40,
+    "nn_ayni_etiket": 40,
+    "sinif_dagilim": [
+     8,
+     3,
+     8,
+     6,
+     11,
+     4
+    ],
+    "val_ici_cift": 5
+   }
+  },
+  "max_kos_yuzdelik": {
+   "0.5": 0.2744348160903084,
+   "0.9": 0.78414053437645,
+   "0.95": 0.8788914018436549,
+   "0.99": 0.9788263901185482,
+   "1.0": 0.9960985674580056
+  },
+  "train_ici_max_kos_yuzdelik": {
+   "0.5": 0.27735621198181537,
+   "0.9": 0.7883709181428763,
+   "0.95": 0.8939099929243968,
+   "0.99": 0.9959906055497734,
+   "1.0": 1.0000000000000038
+  },
+  "train_ici_ge_0.8_oran": 0.095,
+  "nn1_val_acc_tamtrain": 0.9088235294117647,
+  "en_yuksek_10": [
+   {
+    "val": "ttc3600-saglik-393",
+    "train": "ttc3600-saglik-399",
+    "kos": 0.9961,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-165",
+    "train": "ttc3600-saglik-063",
+    "kos": 0.9887,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-siyaset-363",
+    "train": "ttc3600-siyaset-290",
+    "kos": 0.9881,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-kultursanat-345",
+    "train": "ttc3600-kultursanat-387",
+    "kos": 0.9788,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-123",
+    "train": "ttc3600-saglik-031",
+    "kos": 0.9788,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-teknoloji-015",
+    "train": "ttc3600-teknoloji-285",
+    "kos": 0.9752,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-spor-340",
+    "train": "ttc3600-spor-343",
+    "kos": 0.9619,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-026",
+    "train": "ttc3600-saglik-117",
+    "kos": 0.9612,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-saglik-049",
+    "train": "ttc3600-saglik-012",
+    "kos": 0.9586,
+    "ayni_etiket": true
+   },
+   {
+    "val": "ttc3600-spor-293",
+    "train": "ttc3600-spor-137",
+    "kos": 0.9514,
+    "ayni_etiket": true
+   }
+  ]
+ },
+ "shingle5_nn": {
+  "jaccard_ge_0.5": 23,
+  "jaccard_ge_0.8": 15,
+  "icerme_ge_0.5": 31,
+  "icerme_ge_0.8": 18,
+  "jaccard_yuzdelik": {
+   "0.5": 0.0,
+   "0.9": 0.2647464684014872,
+   "0.99": 0.9879105392156864,
+   "1.0": 1.0
+  }
+ },
+ "yakin_kopya_birlesik": {
+  "0.9": {
+   "n": 31,
+   "ids": [
+    "ttc3600-ekonomi-314",
+    "ttc3600-ekonomi-530",
+    "ttc3600-ekonomi-576",
+    "ttc3600-kultursanat-345",
+    "ttc3600-kultursanat-472",
+    "ttc3600-kultursanat-579",
+    "ttc3600-saglik-005",
+    "ttc3600-saglik-026",
+    "ttc3600-saglik-049",
+    "ttc3600-saglik-123",
+    "ttc3600-saglik-165",
+    "ttc3600-saglik-393",
+    "ttc3600-saglik-541",
+    "ttc3600-saglik-542",
+    "ttc3600-siyaset-027",
+    "ttc3600-siyaset-189",
+    "ttc3600-siyaset-198",
+    "ttc3600-siyaset-363",
+    "ttc3600-spor-018",
+    "ttc3600-spor-159",
+    "ttc3600-spor-293",
+    "ttc3600-spor-322",
+    "ttc3600-spor-331",
+    "ttc3600-spor-340",
+    "ttc3600-spor-427",
+    "ttc3600-spor-442",
+    "ttc3600-spor-482",
+    "ttc3600-teknoloji-015",
+    "ttc3600-teknoloji-141",
+    "ttc3600-teknoloji-222",
+    "ttc3600-teknoloji-596"
+   ]
+  },
+  "0.8": {
+   "n": 37,
+   "ids": [
+    "ttc3600-ekonomi-313",
+    "ttc3600-ekonomi-314",
+    "ttc3600-ekonomi-395",
+    "ttc3600-ekonomi-417",
+    "ttc3600-ekonomi-428",
+    "ttc3600-ekonomi-530",
+    "ttc3600-ekonomi-576",
+    "ttc3600-kultursanat-345",
+    "ttc3600-kultursanat-472",
+    "ttc3600-kultursanat-579",
+    "ttc3600-saglik-005",
+    "ttc3600-saglik-026",
+    "ttc3600-saglik-049",
+    "ttc3600-saglik-123",
+    "ttc3600-saglik-165",
+    "ttc3600-saglik-393",
+    "ttc3600-saglik-541",
+    "ttc3600-saglik-542",
+    "ttc3600-siyaset-027",
+    "ttc3600-siyaset-189",
+    "ttc3600-siyaset-198",
+    "ttc3600-siyaset-363",
+    "ttc3600-siyaset-379",
+    "ttc3600-spor-018",
+    "ttc3600-spor-159",
+    "ttc3600-spor-293",
+    "ttc3600-spor-322",
+    "ttc3600-spor-326",
+    "ttc3600-spor-331",
+    "ttc3600-spor-340",
+    "ttc3600-spor-427",
+    "ttc3600-spor-442",
+    "ttc3600-spor-482",
+    "ttc3600-teknoloji-015",
+    "ttc3600-teknoloji-141",
+    "ttc3600-teknoloji-222",
+    "ttc3600-teknoloji-596"
+   ]
+  }
+ },
+ "hucre": [
+  {
+   "yontem": "ft",
+   "k": 2,
+   "n": 5,
+   "ort": 0.49936093319812735,
+   "std": 0.16749132283743182,
+   "boot_ci_ornek": [
+    0.4729599733085923,
+    0.5204860437370763
+   ],
+   "seed_se": 0.07490439670117209,
+   "sinif_f1_ort": [
+    0.3245,
+    0.509,
+    0.5634,
+    0.424,
+    0.5923,
+    0.583
+   ],
+   "cm_toplam": [
+    [
+     83,
+     21,
+     22,
+     33,
+     45,
+     86
+    ],
+    [
+     17,
+     128,
+     16,
+     20,
+     19,
+     50
+    ],
+    [
+     10,
+     32,
+     157,
+     22,
+     20,
+     39
+    ],
+    [
+     41,
+     19,
+     42,
+     133,
+     37,
+     23
+    ],
+    [
+     9,
+     5,
+     24,
+     10,
+     203,
+     44
+    ],
+    [
+     8,
+     32,
+     11,
+     1,
+     27,
+     211
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 23,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.4959311578260611,
+   "acc_yk0.9_icinde_ort": 0.6,
+   "acc_yk0.9_disinda_ort": 0.5320388349514563,
+   "kshot_yk0.9_n_ort": 0.2,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.5380756550407774,
+   "f1_kshot_yk0.9_cikar_ort": 0.4992247152494095,
+   "f1_yk0.8_cikar_ort": 0.4969670963438177,
+   "acc_yk0.8_icinde_ort": 0.5621621621621621,
+   "acc_yk0.8_disinda_ort": 0.5353135313531354,
+   "kshot_yk0.8_n_ort": 0.2,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.5380756550407774,
+   "f1_kshot_yk0.8_cikar_ort": 0.4992247152494095
+  },
+  {
+   "yontem": "ft",
+   "k": 4,
+   "n": 5,
+   "ort": 0.7694314764031016,
+   "std": 0.15868309436898967,
+   "boot_ci_ornek": [
+    0.7409777714106754,
+    0.7922742011133135
+   ],
+   "seed_se": 0.070965237177815,
+   "sinif_f1_ort": [
+    0.7442,
+    0.7154,
+    0.8404,
+    0.762,
+    0.8278,
+    0.7268
+   ],
+   "cm_toplam": [
+    [
+     195,
+     15,
+     7,
+     16,
+     4,
+     53
+    ],
+    [
+     5,
+     196,
+     2,
+     5,
+     6,
+     36
+    ],
+    [
+     5,
+     19,
+     219,
+     2,
+     3,
+     32
+    ],
+    [
+     10,
+     33,
+     4,
+     210,
+     0,
+     38
+    ],
+    [
+     6,
+     10,
+     1,
+     8,
+     237,
+     33
+    ],
+    [
+     11,
+     22,
+     5,
+     0,
+     2,
+     250
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 117,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.7645996737261681,
+   "acc_yk0.9_icinde_ort": 0.8387096774193548,
+   "acc_yk0.9_disinda_ort": 0.7618122977346278,
+   "kshot_yk0.9_n_ort": 0.2,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.7687402394586152,
+   "f1_kshot_yk0.9_cikar_ort": 0.7693416896466482,
+   "f1_yk0.8_cikar_ort": 0.7607336354677396,
+   "acc_yk0.8_icinde_ort": 0.854054054054054,
+   "acc_yk0.8_disinda_ort": 0.7584158415841584,
+   "kshot_yk0.8_n_ort": 0.2,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.7687402394586152,
+   "f1_kshot_yk0.8_cikar_ort": 0.7693416896466482
+  },
+  {
+   "yontem": "ft",
+   "k": 8,
+   "n": 5,
+   "ort": 0.9001801494176382,
+   "std": 0.02303033885442679,
+   "boot_ci_ornek": [
+    0.8762624513788217,
+    0.9210142917945189
+   ],
+   "seed_se": 0.010299480644670587,
+   "sinif_f1_ort": [
+    0.8294,
+    0.893,
+    0.9134,
+    0.927,
+    0.9793,
+    0.859
+   ],
+   "cm_toplam": [
+    [
+     221,
+     9,
+     11,
+     14,
+     3,
+     32
+    ],
+    [
+     6,
+     225,
+     2,
+     4,
+     2,
+     11
+    ],
+    [
+     0,
+     4,
+     267,
+     2,
+     1,
+     6
+    ],
+    [
+     12,
+     1,
+     6,
+     272,
+     0,
+     4
+    ],
+    [
+     0,
+     5,
+     0,
+     0,
+     289,
+     1
+    ],
+    [
+     2,
+     10,
+     19,
+     0,
+     0,
+     259
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 258,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.8958099858742988,
+   "acc_yk0.9_icinde_ort": 0.9612903225806452,
+   "acc_yk0.9_disinda_ort": 0.8957928802588997,
+   "kshot_yk0.9_n_ort": 0.2,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.901716120076349,
+   "f1_kshot_yk0.9_cikar_ort": 0.9000929363869853,
+   "f1_yk0.8_cikar_ort": 0.8928929914809471,
+   "acc_yk0.8_icinde_ort": 0.9675675675675676,
+   "acc_yk0.8_disinda_ort": 0.8937293729372937,
+   "kshot_yk0.8_n_ort": 0.4,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.9016588582335588,
+   "f1_kshot_yk0.8_cikar_ort": 0.900018614573533
+  },
+  {
+   "yontem": "ft",
+   "k": 16,
+   "n": 5,
+   "ort": 0.924216813042381,
+   "std": 0.011507357982484201,
+   "boot_ci_ornek": [
+    0.9017915256444362,
+    0.9438421003851929
+   ],
+   "seed_se": 0.005146246938051901,
+   "sinif_f1_ort": [
+    0.8579,
+    0.9338,
+    0.9442,
+    0.9413,
+    0.9932,
+    0.8748
+   ],
+   "cm_toplam": [
+    [
+     244,
+     6,
+     6,
+     9,
+     0,
+     25
+    ],
+    [
+     5,
+     233,
+     0,
+     3,
+     1,
+     8
+    ],
+    [
+     4,
+     3,
+     270,
+     0,
+     1,
+     2
+    ],
+    [
+     14,
+     0,
+     2,
+     274,
+     0,
+     5
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     293,
+     1
+    ],
+    [
+     11,
+     7,
+     14,
+     1,
+     0,
+     257
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 284,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.9207367816368117,
+   "acc_yk0.9_icinde_ort": 0.9741935483870968,
+   "acc_yk0.9_disinda_ort": 0.919093851132686,
+   "kshot_yk0.9_n_ort": 0.6,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.9239820647324752,
+   "f1_kshot_yk0.9_cikar_ort": 0.9240906364426651,
+   "f1_yk0.8_cikar_ort": 0.9185306703268574,
+   "acc_yk0.8_icinde_ort": 0.9783783783783784,
+   "acc_yk0.8_disinda_ort": 0.9174917491749175,
+   "kshot_yk0.8_n_ort": 1.0,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.923885825360643,
+   "f1_kshot_yk0.8_cikar_ort": 0.9239147623025967
+  },
+  {
+   "yontem": "ft",
+   "k": 32,
+   "n": 5,
+   "ort": 0.952172473613893,
+   "std": 0.007997344747715478,
+   "boot_ci_ornek": [
+    0.9322224526407407,
+    0.9687620371623636
+   ],
+   "seed_se": 0.003576521299078543,
+   "sinif_f1_ort": [
+    0.9179,
+    0.9603,
+    0.9444,
+    0.9608,
+    0.9983,
+    0.9313
+   ],
+   "cm_toplam": [
+    [
+     257,
+     5,
+     9,
+     8,
+     0,
+     11
+    ],
+    [
+     0,
+     242,
+     0,
+     2,
+     1,
+     5
+    ],
+    [
+     4,
+     4,
+     271,
+     0,
+     0,
+     1
+    ],
+    [
+     4,
+     0,
+     4,
+     282,
+     0,
+     5
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     295,
+     0
+    ],
+    [
+     5,
+     3,
+     10,
+     0,
+     0,
+     272
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 309,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.948754423027343,
+   "acc_yk0.9_icinde_ort": 0.9935483870967742,
+   "acc_yk0.9_disinda_ort": 0.9482200647249192,
+   "kshot_yk0.9_n_ort": 0.8,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.9522243304820488,
+   "f1_kshot_yk0.9_cikar_ort": 0.9520432533765824,
+   "f1_yk0.8_cikar_ort": 0.9474372396093219,
+   "acc_yk0.8_icinde_ort": 0.9945945945945945,
+   "acc_yk0.8_disinda_ort": 0.9471947194719471,
+   "kshot_yk0.8_n_ort": 1.4,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.9521298676617768,
+   "f1_kshot_yk0.8_cikar_ort": 0.9519074973197738
+  },
+  {
+   "yontem": "setfit",
+   "k": 2,
+   "n": 5,
+   "ort": 0.7580852517469218,
+   "std": 0.09968364988898598,
+   "boot_ci_ornek": [
+    0.7280877327693298,
+    0.7826567983210909
+   ],
+   "seed_se": 0.0445798834794124,
+   "sinif_f1_ort": [
+    0.6135,
+    0.7252,
+    0.8322,
+    0.7985,
+    0.8215,
+    0.7576
+   ],
+   "cm_toplam": [
+    [
+     158,
+     37,
+     25,
+     32,
+     5,
+     33
+    ],
+    [
+     15,
+     200,
+     5,
+     10,
+     12,
+     8
+    ],
+    [
+     6,
+     4,
+     250,
+     6,
+     2,
+     12
+    ],
+    [
+     15,
+     19,
+     18,
+     240,
+     3,
+     0
+    ],
+    [
+     7,
+     37,
+     4,
+     5,
+     242,
+     0
+    ],
+    [
+     20,
+     21,
+     21,
+     11,
+     7,
+     210
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 123,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.7523924639342714,
+   "acc_yk0.9_icinde_ort": 0.8516129032258064,
+   "acc_yk0.9_disinda_ort": 0.7559870550161812,
+   "kshot_yk0.9_n_ort": 0.2,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.7645913586673607,
+   "f1_kshot_yk0.9_cikar_ort": 0.7578664251104381,
+   "f1_yk0.8_cikar_ort": 0.7497739018282941,
+   "acc_yk0.8_icinde_ort": 0.8432432432432433,
+   "acc_yk0.8_disinda_ort": 0.7551155115511551,
+   "kshot_yk0.8_n_ort": 0.2,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.7645913586673607,
+   "f1_kshot_yk0.8_cikar_ort": 0.7578664251104381
+  },
+  {
+   "yontem": "setfit",
+   "k": 4,
+   "n": 5,
+   "ort": 0.868660165692955,
+   "std": 0.029676111934517104,
+   "boot_ci_ornek": [
+    0.8386607232552001,
+    0.8938061775412653
+   ],
+   "seed_se": 0.013271560718694606,
+   "sinif_f1_ort": [
+    0.7927,
+    0.854,
+    0.919,
+    0.8921,
+    0.966,
+    0.7882
+   ],
+   "cm_toplam": [
+    [
+     227,
+     12,
+     3,
+     21,
+     5,
+     22
+    ],
+    [
+     6,
+     235,
+     2,
+     3,
+     0,
+     4
+    ],
+    [
+     10,
+     4,
+     257,
+     1,
+     1,
+     7
+    ],
+    [
+     9,
+     16,
+     6,
+     260,
+     0,
+     4
+    ],
+    [
+     3,
+     5,
+     0,
+     1,
+     284,
+     2
+    ],
+    [
+     30,
+     29,
+     11,
+     0,
+     3,
+     217
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 243,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.8625817917861109,
+   "acc_yk0.9_icinde_ort": 0.9548387096774194,
+   "acc_yk0.9_disinda_ort": 0.8621359223300971,
+   "kshot_yk0.9_n_ort": 0.2,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.8704962693041818,
+   "f1_kshot_yk0.9_cikar_ort": 0.8683987277844583,
+   "f1_yk0.8_cikar_ort": 0.8599570322129807,
+   "acc_yk0.8_icinde_ort": 0.9567567567567566,
+   "acc_yk0.8_disinda_ort": 0.86006600660066,
+   "kshot_yk0.8_n_ort": 0.2,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.8704962693041818,
+   "f1_kshot_yk0.8_cikar_ort": 0.8683987277844583
+  },
+  {
+   "yontem": "setfit",
+   "k": 8,
+   "n": 5,
+   "ort": 0.9002746408296373,
+   "std": 0.01597116948611023,
+   "boot_ci_ornek": [
+    0.8720442418335806,
+    0.9244515338138722
+   ],
+   "seed_se": 0.0071425241302225705,
+   "sinif_f1_ort": [
+    0.8361,
+    0.9074,
+    0.9222,
+    0.9245,
+    0.976,
+    0.8356
+   ],
+   "cm_toplam": [
+    [
+     242,
+     4,
+     6,
+     13,
+     5,
+     20
+    ],
+    [
+     8,
+     234,
+     2,
+     3,
+     0,
+     3
+    ],
+    [
+     5,
+     2,
+     270,
+     0,
+     0,
+     3
+    ],
+    [
+     14,
+     2,
+     7,
+     270,
+     0,
+     2
+    ],
+    [
+     2,
+     4,
+     0,
+     2,
+     286,
+     1
+    ],
+    [
+     18,
+     20,
+     21,
+     1,
+     0,
+     230
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 276,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.8951930391318953,
+   "acc_yk0.9_icinde_ort": 0.967741935483871,
+   "acc_yk0.9_disinda_ort": 0.8944983818770226,
+   "kshot_yk0.9_n_ort": 0.2,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.9011035918792295,
+   "f1_kshot_yk0.9_cikar_ort": 0.9001149685050164,
+   "f1_yk0.8_cikar_ort": 0.8926231500373364,
+   "acc_yk0.8_icinde_ort": 0.972972972972973,
+   "acc_yk0.8_disinda_ort": 0.8924092409240924,
+   "kshot_yk0.8_n_ort": 0.4,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.9010480652437967,
+   "f1_kshot_yk0.8_cikar_ort": 0.9000273004746248
+  },
+  {
+   "yontem": "setfit",
+   "k": 16,
+   "n": 5,
+   "ort": 0.9048977998963726,
+   "std": 0.023560107227178027,
+   "boot_ci_ornek": [
+    0.8776159470568621,
+    0.9276988532718694
+   ],
+   "seed_se": 0.010536400263430829,
+   "sinif_f1_ort": [
+    0.8205,
+    0.918,
+    0.9278,
+    0.9295,
+    0.9796,
+    0.8541
+   ],
+   "cm_toplam": [
+    [
+     229,
+     4,
+     8,
+     13,
+     4,
+     32
+    ],
+    [
+     8,
+     229,
+     1,
+     3,
+     0,
+     9
+    ],
+    [
+     4,
+     1,
+     269,
+     0,
+     1,
+     5
+    ],
+    [
+     11,
+     3,
+     6,
+     270,
+     0,
+     5
+    ],
+    [
+     3,
+     4,
+     0,
+     0,
+     288,
+     0
+    ],
+    [
+     12,
+     8,
+     16,
+     0,
+     0,
+     254
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 275,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.9011551494691314,
+   "acc_yk0.9_icinde_ort": 0.9612903225806452,
+   "acc_yk0.9_disinda_ort": 0.8996763754045306,
+   "kshot_yk0.9_n_ort": 0.6,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.9051463991367086,
+   "f1_kshot_yk0.9_cikar_ort": 0.9047398168699342,
+   "f1_yk0.8_cikar_ort": 0.898271053764957,
+   "acc_yk0.8_icinde_ort": 0.9675675675675676,
+   "acc_yk0.8_disinda_ort": 0.8976897689768977,
+   "kshot_yk0.8_n_ort": 1.0,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.9050362063249263,
+   "f1_kshot_yk0.8_cikar_ort": 0.9045567601144666
+  },
+  {
+   "yontem": "setfit",
+   "k": 32,
+   "n": 5,
+   "ort": 0.926823804424172,
+   "std": 0.012078794545099083,
+   "boot_ci_ornek": [
+    0.9015661267306311,
+    0.9483062006181179
+   ],
+   "seed_se": 0.0054018011378190395,
+   "sinif_f1_ort": [
+    0.8821,
+    0.9326,
+    0.9316,
+    0.9199,
+    0.9847,
+    0.91
+   ],
+   "cm_toplam": [
+    [
+     247,
+     3,
+     5,
+     11,
+     4,
+     20
+    ],
+    [
+     2,
+     235,
+     4,
+     4,
+     0,
+     5
+    ],
+    [
+     4,
+     3,
+     271,
+     0,
+     0,
+     2
+    ],
+    [
+     11,
+     4,
+     11,
+     264,
+     0,
+     5
+    ],
+    [
+     0,
+     5,
+     0,
+     0,
+     290,
+     0
+    ],
+    [
+     6,
+     4,
+     11,
+     0,
+     0,
+     269
+    ]
+   ],
+   "tum_seedlerde_dogru_val": 296,
+   "max_rec_fark": 0.0,
+   "val_eq_valfs_hepsi": true,
+   "f1_yk0.9_cikar_ort": 0.9239752796794238,
+   "acc_yk0.9_icinde_ort": 0.967741935483871,
+   "acc_yk0.9_disinda_ort": 0.9229773462783172,
+   "kshot_yk0.9_n_ort": 0.8,
+   "acc_kshot_yk0.9_icinde_ort": 1.0,
+   "acc_kshot_yk0.9_disinda_ort": 0.9268798610191314,
+   "f1_kshot_yk0.9_cikar_ort": 0.9266543263260433,
+   "f1_yk0.8_cikar_ort": 0.9219755618119928,
+   "acc_yk0.8_icinde_ort": 0.972972972972973,
+   "acc_yk0.8_disinda_ort": 0.9214521452145215,
+   "kshot_yk0.8_n_ort": 1.4,
+   "acc_kshot_yk0.8_icinde_ort": 1.0,
+   "acc_kshot_yk0.8_disinda_ort": 0.9267399847758885,
+   "f1_kshot_yk0.8_cikar_ort": 0.9264719452992111
+  }
+ ],
+ "yardimci_referans": {
+  "tfidf_linsvc_tamtrain": {
+   "macro_f1": 0.9617378881543047,
+   "acc": 0.961764705882353,
+   "boot_ci": [
+    0.9400314928489998,
+    0.9803569536511928
+   ],
+   "sinif_f1": [
+    0.9298,
+    0.9703,
+    0.931,
+    0.9744,
+    1.0,
+    0.9649
+   ]
+  },
+  "tfidf_lr_tamtrain": {
+   "macro_f1": 0.9588668952237168,
+   "acc": 0.9588235294117647,
+   "boot_ci": [
+    0.9362592129011504,
+    0.9787472733792522
+   ],
+   "sinif_f1": [
+    0.9217,
+    0.9697,
+    0.9391,
+    0.9744,
+    1.0,
+    0.9483
+   ]
+  },
+  "tfidf_linsvc_tamtrain_ilk256kelime": {
+   "macro_f1": 0.9523405685596171,
+   "acc": 0.9529411764705882
+  },
+  "tfidf_linsvc_k8_ayni_havuz": {
+   "ort": 0.7867996047791823,
+   "degerler": [
+    0.8143,
+    0.8048,
+    0.7558,
+    0.7796,
+    0.7795
+   ]
+  },
+  "tfidf_linsvc_k16_ayni_havuz": {
+   "ort": 0.8495861556902076,
+   "degerler": [
+    0.8551,
+    0.8421,
+    0.8532,
+    0.8322,
+    0.8654
+   ]
+  },
+  "tfidf_linsvc_k32_ayni_havuz": {
+   "ort": 0.8845910749764434,
+   "degerler": [
+    0.8689,
+    0.8889,
+    0.8875,
+    0.8909,
+    0.8868
+   ]
+  },
+  "tfidf_linsvc_tamtrain_valYKcikar": 0.9571079700662342,
+  "tfidf_linsvc_train_yakinkopyasiz": {
+   "cikarilan_train": 31,
+   "tam_val": 0.9621253662912896,
+   "val_YKcikar": 0.9606072068880126
+  }
+ },
+ "kosum": [
+  {
+   "run": "20261002-033750_baseline_setfit_mmpnet_ttc_k2_s0",
+   "yontem": "setfit",
+   "k": 2,
+   "seed": 0,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.5829428538673702,
+   "rec_f1": 0.5829428538673702,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.5970588235294118,
+   "rec_acc": 0.5970588235294118,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.391304347826087,
+    0.5263157894736842,
+    0.8292682926829268,
+    0.6415094339622641,
+    0.35,
+    0.7592592592592593
+   ],
+   "cm": [
+    [
+     18,
+     20,
+     4,
+     8,
+     0,
+     8
+    ],
+    [
+     1,
+     45,
+     0,
+     0,
+     3,
+     1
+    ],
+    [
+     4,
+     1,
+     51,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     14,
+     6,
+     34,
+     3,
+     0
+    ],
+    [
+     4,
+     34,
+     3,
+     4,
+     14,
+     0
+    ],
+    [
+     5,
+     7,
+     3,
+     1,
+     1,
+     41
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.5877672655532464,
+   "acc_yk0.9_icinde": 0.5806451612903226,
+   "acc_yk0.9_disinda": 0.598705501618123,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.5970588235294118,
+   "f1_kshot_yk0.9_cikar": 0.5829428538673702,
+   "f1_yk0.8_cikar": 0.5971806721659432,
+   "acc_yk0.8_icinde": 0.4864864864864865,
+   "acc_yk0.8_disinda": 0.6105610561056105,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.5970588235294118,
+   "f1_kshot_yk0.8_cikar": 0.5829428538673702,
+   "boot_ci": [
+    0.5299805353171614,
+    0.6298025813896602
+   ]
+  },
+  {
+   "run": "20261002-034032_baseline_ft_berturk_ttc_k2_s0",
+   "yontem": "ft",
+   "k": 2,
+   "seed": 0,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.3770025855308745,
+   "rec_f1": 0.3770025855308745,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.4411764705882353,
+   "rec_acc": 0.4411764705882353,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.11764705882352941,
+    0.5333333333333333,
+    0.5696969696969697,
+    0.03278688524590164,
+    0.46060606060606063,
+    0.547945205479452
+   ],
+   "cm": [
+    [
+     4,
+     1,
+     12,
+     1,
+     17,
+     23
+    ],
+    [
+     4,
+     20,
+     6,
+     0,
+     12,
+     8
+    ],
+    [
+     1,
+     0,
+     47,
+     0,
+     2,
+     6
+    ],
+    [
+     1,
+     1,
+     19,
+     1,
+     31,
+     6
+    ],
+    [
+     0,
+     0,
+     16,
+     0,
+     38,
+     5
+    ],
+    [
+     0,
+     3,
+     9,
+     0,
+     6,
+     40
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.36924365565323614,
+   "acc_yk0.9_icinde": 0.5806451612903226,
+   "acc_yk0.9_disinda": 0.42718446601941745,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.4411764705882353,
+   "f1_kshot_yk0.9_cikar": 0.3770025855308745,
+   "f1_yk0.8_cikar": 0.37477741487290156,
+   "acc_yk0.8_icinde": 0.4864864864864865,
+   "acc_yk0.8_disinda": 0.43564356435643564,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.4411764705882353,
+   "f1_kshot_yk0.8_cikar": 0.3770025855308745,
+   "boot_ci": [
+    0.33144441006819725,
+    0.4235599370662939
+   ]
+  },
+  {
+   "run": "20261002-034212_baseline_setfit_mmpnet_ttc_k8_s0",
+   "yontem": "setfit",
+   "k": 8,
+   "seed": 0,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.8974639988061508,
+   "rec_f1": 0.8974639988061508,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8970588235294118,
+   "rec_acc": 0.8970588235294118,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8205128205128205,
+    0.9278350515463918,
+    0.9090909090909091,
+    0.8947368421052632,
+    0.9830508474576272,
+    0.8495575221238938
+   ],
+   "cm": [
+    [
+     48,
+     0,
+     1,
+     3,
+     1,
+     5
+    ],
+    [
+     2,
+     45,
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     55,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     3,
+     51,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     4,
+     1,
+     5,
+     0,
+     0,
+     48
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8890022533418759,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.8867313915857605,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8970588235294118,
+   "f1_kshot_yk0.9_cikar": 0.8974639988061508,
+   "f1_yk0.8_cikar": 0.8861223304357839,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.8844884488448845,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8970588235294118,
+   "f1_kshot_yk0.8_cikar": 0.8974639988061508,
+   "boot_ci": [
+    0.8647931473852816,
+    0.9284802984442382
+   ]
+  },
+  {
+   "run": "20261002-035134_baseline_ft_berturk_ttc_k8_s0",
+   "yontem": "ft",
+   "k": 8,
+   "seed": 0,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.9151078375500606,
+   "rec_f1": 0.9151078375500606,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9147058823529411,
+   "rec_acc": 0.9147058823529411,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8623853211009175,
+    0.9484536082474226,
+    0.896,
+    0.9217391304347826,
+    1.0,
+    0.8620689655172413
+   ],
+   "cm": [
+    [
+     47,
+     0,
+     3,
+     2,
+     0,
+     6
+    ],
+    [
+     2,
+     46,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     56,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     3,
+     53,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     0,
+     1,
+     7,
+     0,
+     0,
+     50
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9111780252745985,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9093851132686084,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9147058823529411,
+   "f1_kshot_yk0.9_cikar": 0.9151078375500606,
+   "f1_yk0.8_cikar": 0.9090413444580112,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.9075907590759076,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9147058823529411,
+   "f1_kshot_yk0.8_cikar": 0.9151078375500606,
+   "boot_ci": [
+    0.8831284907951588,
+    0.9421364037302357
+   ]
+  },
+  {
+   "run": "20261002-035631_baseline_setfit_mmpnet_ttc_k2_s1",
+   "yontem": "setfit",
+   "k": 2,
+   "seed": 1,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.8128792909212678,
+   "rec_f1": 0.8128792909212678,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8176470588235294,
+   "rec_acc": 0.8176470588235294,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.6938775510204082,
+    0.7289719626168224,
+    0.9203539823008849,
+    0.8793103448275862,
+    0.9047619047619048,
+    0.75
+   ],
+   "cm": [
+    [
+     34,
+     6,
+     1,
+     4,
+     1,
+     12
+    ],
+    [
+     1,
+     39,
+     0,
+     1,
+     6,
+     3
+    ],
+    [
+     0,
+     1,
+     52,
+     0,
+     1,
+     2
+    ],
+    [
+     4,
+     2,
+     2,
+     51,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     57,
+     0
+    ],
+    [
+     0,
+     8,
+     2,
+     1,
+     2,
+     45
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8041476189218929,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.8058252427184466,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8176470588235294,
+   "f1_kshot_yk0.9_cikar": 0.8128792909212678,
+   "f1_yk0.8_cikar": 0.7982942388897668,
+   "acc_yk0.8_icinde": 0.9459459459459459,
+   "acc_yk0.8_disinda": 0.801980198019802,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8176470588235294,
+   "f1_kshot_yk0.8_cikar": 0.8128792909212678,
+   "boot_ci": [
+    0.7711916416903236,
+    0.8516976699652582
+   ]
+  },
+  {
+   "run": "20261002-035917_baseline_ft_berturk_ttc_k2_s1",
+   "yontem": "ft",
+   "k": 2,
+   "seed": 1,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.5373354735506121,
+   "rec_f1": 0.5373354735506121,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.5647058823529412,
+   "rec_acc": 0.5647058823529412,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.22535211267605634,
+    0.5033112582781457,
+    0.5128205128205128,
+    0.8392857142857143,
+    0.7432432432432432,
+    0.4
+   ],
+   "cm": [
+    [
+     8,
+     15,
+     0,
+     2,
+     10,
+     23
+    ],
+    [
+     2,
+     38,
+     0,
+     2,
+     4,
+     4
+    ],
+    [
+     1,
+     23,
+     20,
+     0,
+     3,
+     9
+    ],
+    [
+     1,
+     6,
+     2,
+     47,
+     2,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     2,
+     55,
+     1
+    ],
+    [
+     1,
+     18,
+     0,
+     0,
+     15,
+     24
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.5378459676487988,
+   "acc_yk0.9_icinde": 0.5806451612903226,
+   "acc_yk0.9_disinda": 0.5631067961165048,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.5647058823529412,
+   "f1_kshot_yk0.9_cikar": 0.5373354735506121,
+   "f1_yk0.8_cikar": 0.5373734387574005,
+   "acc_yk0.8_icinde": 0.5675675675675675,
+   "acc_yk0.8_disinda": 0.5643564356435643,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.5647058823529412,
+   "f1_kshot_yk0.8_cikar": 0.5373354735506121,
+   "boot_ci": [
+    0.4861160646427589,
+    0.5836699928518019
+   ]
+  },
+  {
+   "run": "20261002-040100_baseline_setfit_mmpnet_ttc_k8_s1",
+   "yontem": "setfit",
+   "k": 8,
+   "seed": 1,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.9142632387407158,
+   "rec_f1": 0.9142632387407158,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9147058823529411,
+   "rec_acc": 0.9147058823529411,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8571428571428571,
+    0.8952380952380953,
+    0.9357798165137615,
+    0.9310344827586207,
+    0.9830508474576272,
+    0.8833333333333333
+   ],
+   "cm": [
+    [
+     48,
+     1,
+     1,
+     2,
+     1,
+     5
+    ],
+    [
+     1,
+     47,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     51,
+     0,
+     0,
+     3
+    ],
+    [
+     3,
+     1,
+     1,
+     54,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     1,
+     4,
+     0,
+     0,
+     0,
+     53
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9104619843449449,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9093851132686084,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9147058823529411,
+   "f1_kshot_yk0.9_cikar": 0.9142632387407158,
+   "f1_yk0.8_cikar": 0.9081420586887502,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.9075907590759076,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9147058823529411,
+   "f1_kshot_yk0.8_cikar": 0.9142632387407158,
+   "boot_ci": [
+    0.8825614739686868,
+    0.9418743008085091
+   ]
+  },
+  {
+   "run": "20261002-041040_baseline_ft_berturk_ttc_k8_s1",
+   "yontem": "ft",
+   "k": 8,
+   "seed": 1,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.9071342591373016,
+   "rec_f1": 0.9071342591373016,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9088235294117647,
+   "rec_acc": 0.9088235294117647,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8235294117647058,
+    0.8761904761904762,
+    0.9454545454545454,
+    0.9310344827586207,
+    0.9915966386554622,
+    0.875
+   ],
+   "cm": [
+    [
+     42,
+     5,
+     1,
+     2,
+     1,
+     7
+    ],
+    [
+     0,
+     46,
+     0,
+     1,
+     0,
+     3
+    ],
+    [
+     0,
+     1,
+     52,
+     0,
+     0,
+     3
+    ],
+    [
+     2,
+     1,
+     1,
+     54,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     56
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9031074547374679,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9029126213592233,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9088235294117647,
+   "f1_kshot_yk0.9_cikar": 0.9071342591373016,
+   "f1_yk0.8_cikar": 0.9000002716397031,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.900990099009901,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9088235294117647,
+   "f1_kshot_yk0.8_cikar": 0.9071342591373016,
+   "boot_ci": [
+    0.8751280729055021,
+    0.9345967759820801
+   ]
+  },
+  {
+   "run": "20261002-041544_baseline_setfit_mmpnet_ttc_k4_s0",
+   "yontem": "setfit",
+   "k": 4,
+   "seed": 0,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.8400430084484717,
+   "rec_f1": 0.8400430084484717,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8411764705882353,
+   "rec_acc": 0.8411764705882353,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.7627118644067796,
+    0.8,
+    0.905982905982906,
+    0.7961165048543689,
+    0.9572649572649573,
+    0.8181818181818182
+   ],
+   "cm": [
+    [
+     45,
+     2,
+     2,
+     3,
+     1,
+     5
+    ],
+    [
+     2,
+     46,
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     3,
+     0,
+     53,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     11,
+     4,
+     41,
+     0,
+     1
+    ],
+    [
+     2,
+     1,
+     0,
+     0,
+     56,
+     0
+    ],
+    [
+     6,
+     5,
+     1,
+     0,
+     1,
+     45
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8334026103270028,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.8317152103559871,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8411764705882353,
+   "f1_kshot_yk0.9_cikar": 0.8400430084484717,
+   "f1_yk0.8_cikar": 0.8327140560823237,
+   "acc_yk0.8_icinde": 0.918918918918919,
+   "acc_yk0.8_disinda": 0.8316831683168316,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8411764705882353,
+   "f1_kshot_yk0.8_cikar": 0.8400430084484717,
+   "boot_ci": [
+    0.7993195171279022,
+    0.876849378926902
+   ]
+  },
+  {
+   "run": "20261002-042050_baseline_ft_berturk_ttc_k4_s0",
+   "yontem": "ft",
+   "k": 4,
+   "seed": 0,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.8071830197212461,
+   "rec_f1": 0.8071830197212461,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8029411764705883,
+   "rec_acc": 0.8029411764705883,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.7272727272727273,
+    0.696969696969697,
+    0.9074074074074074,
+    0.8076923076923077,
+    0.9174311926605505,
+    0.7863247863247863
+   ],
+   "cm": [
+    [
+     40,
+     4,
+     2,
+     3,
+     0,
+     9
+    ],
+    [
+     2,
+     46,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     1,
+     6,
+     49,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     10,
+     1,
+     42,
+     0,
+     2
+    ],
+    [
+     3,
+     6,
+     0,
+     0,
+     50,
+     0
+    ],
+    [
+     2,
+     10,
+     0,
+     0,
+     0,
+     46
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.7981288731970658,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.7896440129449838,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8029411764705883,
+   "f1_kshot_yk0.9_cikar": 0.8071830197212461,
+   "f1_yk0.8_cikar": 0.7932747392105329,
+   "acc_yk0.8_icinde": 0.9459459459459459,
+   "acc_yk0.8_disinda": 0.7854785478547854,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8029411764705883,
+   "f1_kshot_yk0.8_cikar": 0.8071830197212461,
+   "boot_ci": [
+    0.7634050239361734,
+    0.8464163689551604
+   ]
+  },
+  {
+   "run": "20261002-042344_baseline_setfit_mmpnet_ttc_k16_s0",
+   "yontem": "setfit",
+   "k": 16,
+   "seed": 0,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.8939824066144363,
+   "rec_f1": 0.8939824066144363,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8941176470588236,
+   "rec_acc": 0.8941176470588236,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.7863247863247863,
+    0.9032258064516129,
+    0.9166666666666666,
+    0.9166666666666666,
+    0.9914529914529915,
+    0.8495575221238938
+   ],
+   "cm": [
+    [
+     46,
+     1,
+     2,
+     5,
+     0,
+     4
+    ],
+    [
+     4,
+     42,
+     1,
+     1,
+     0,
+     2
+    ],
+    [
+     1,
+     0,
+     55,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     55,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     6,
+     0,
+     4,
+     0,
+     0,
+     48
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8856468610778955,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.883495145631068,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8941176470588236,
+   "f1_kshot_yk0.9_cikar": 0.8939824066144363,
+   "f1_yk0.8_cikar": 0.8824260500362958,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.8811881188118812,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8941176470588236,
+   "f1_kshot_yk0.8_cikar": 0.8939824066144363,
+   "boot_ci": [
+    0.8595706548861208,
+    0.9259460779490706
+   ]
+  },
+  {
+   "run": "20261002-044230_baseline_ft_berturk_ttc_k16_s0",
+   "yontem": "ft",
+   "k": 16,
+   "seed": 0,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.9209318626787811,
+   "rec_f1": 0.9209318626787811,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9205882352941176,
+   "rec_acc": 0.9205882352941176,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.859504132231405,
+    0.9375,
+    0.9322033898305084,
+    0.9322033898305084,
+    0.9914529914529915,
+    0.8727272727272727
+   ],
+   "cm": [
+    [
+     52,
+     0,
+     2,
+     2,
+     0,
+     2
+    ],
+    [
+     3,
+     45,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     55,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     55,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     4,
+     1,
+     4,
+     1,
+     0,
+     48
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9144987815064543,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.912621359223301,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9205882352941176,
+   "f1_kshot_yk0.9_cikar": 0.9209318626787811,
+   "f1_yk0.8_cikar": 0.9123975336210073,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.9108910891089109,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9205882352941176,
+   "f1_kshot_yk0.8_cikar": 0.9209318626787811,
+   "boot_ci": [
+    0.8897969769085204,
+    0.9473709296941172
+   ]
+  },
+  {
+   "run": "20261002-045156_baseline_setfit_mmpnet_ttc_k32_s0",
+   "yontem": "setfit",
+   "k": 32,
+   "seed": 0,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.925834187208622,
+   "rec_f1": 0.925834187208622,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9264705882352942,
+   "rec_acc": 0.9264705882352942,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8679245283018868,
+    0.9387755102040817,
+    0.9333333333333333,
+    0.9152542372881356,
+    0.9830508474576272,
+    0.9166666666666666
+   ],
+   "cm": [
+    [
+     46,
+     0,
+     2,
+     4,
+     1,
+     5
+    ],
+    [
+     1,
+     46,
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     56,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     2,
+     54,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     0,
+     0,
+     55
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9230060121396755,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9223300970873787,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9262536873156342,
+   "f1_kshot_yk0.9_cikar": 0.9256458632914845,
+   "f1_yk0.8_cikar": 0.9206631063515122,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.9207920792079208,
+   "kshot_yk0.8_n": 2,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9260355029585798,
+   "f1_kshot_yk0.8_cikar": 0.9254510454461697,
+   "boot_ci": [
+    0.8950453454253334,
+    0.9523507347218049
+   ]
+  },
+  {
+   "run": "20261002-052807_baseline_ft_berturk_ttc_k32_s0",
+   "yontem": "ft",
+   "k": 32,
+   "seed": 0,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.9500296623775326,
+   "rec_f1": 0.9500296623775326,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.95,
+   "rec_acc": 0.95,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.918918918918919,
+    0.9583333333333334,
+    0.9482758620689655,
+    0.957983193277311,
+    1.0,
+    0.9166666666666666
+   ],
+   "cm": [
+    [
+     51,
+     0,
+     2,
+     2,
+     0,
+     3
+    ],
+    [
+     0,
+     46,
+     0,
+     1,
+     0,
+     3
+    ],
+    [
+     1,
+     0,
+     55,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     57,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     0,
+     0,
+     55
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9459184184184184,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.9449838187702265,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9498525073746312,
+   "f1_kshot_yk0.9_cikar": 0.9498784222081436,
+   "f1_yk0.8_cikar": 0.944602462747029,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.9438943894389439,
+   "kshot_yk0.8_n": 2,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9497041420118343,
+   "f1_kshot_yk0.8_cikar": 0.9497217806041336,
+   "boot_ci": [
+    0.9264443986889853,
+    0.9722963994171379
+   ]
+  },
+  {
+   "run": "20261002-054553_baseline_setfit_mmpnet_ttc_k4_s1",
+   "yontem": "setfit",
+   "k": 4,
+   "seed": 1,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.8700113691262633,
+   "rec_f1": 0.8700113691262633,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8705882352941177,
+   "rec_acc": 0.8705882352941177,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8148148148148148,
+    0.8571428571428571,
+    0.8737864077669902,
+    0.8983050847457628,
+    0.9661016949152542,
+    0.8099173553719008
+   ],
+   "cm": [
+    [
+     44,
+     2,
+     0,
+     4,
+     1,
+     7
+    ],
+    [
+     0,
+     48,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     3,
+     2,
+     45,
+     1,
+     1,
+     4
+    ],
+    [
+     3,
+     1,
+     1,
+     53,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     57,
+     1
+    ],
+    [
+     0,
+     8,
+     1,
+     0,
+     0,
+     49
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8622801289391018,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.86084142394822,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8705882352941177,
+   "f1_kshot_yk0.9_cikar": 0.8700113691262633,
+   "f1_yk0.8_cikar": 0.8590580401319388,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.858085808580858,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8705882352941177,
+   "f1_kshot_yk0.8_cikar": 0.8700113691262633,
+   "boot_ci": [
+    0.8312736458182106,
+    0.9032786100286063
+   ]
+  },
+  {
+   "run": "20261002-055055_baseline_ft_berturk_ttc_k4_s1",
+   "yontem": "ft",
+   "k": 4,
+   "seed": 1,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.8556340010798279,
+   "rec_f1": 0.8556340010798279,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8588235294117647,
+   "rec_acc": 0.8588235294117647,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.7346938775510204,
+    0.8679245283018868,
+    0.8627450980392157,
+    0.9090909090909091,
+    0.959349593495935,
+    0.8
+   ],
+   "cm": [
+    [
+     36,
+     4,
+     0,
+     5,
+     2,
+     11
+    ],
+    [
+     0,
+     46,
+     0,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     3,
+     44,
+     1,
+     1,
+     6
+    ],
+    [
+     3,
+     0,
+     0,
+     55,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     0,
+     3,
+     2,
+     0,
+     1,
+     52
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8534827901187202,
+   "acc_yk0.9_icinde": 0.9032258064516129,
+   "acc_yk0.9_disinda": 0.8543689320388349,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8588235294117647,
+   "f1_kshot_yk0.9_cikar": 0.8556340010798279,
+   "f1_yk0.8_cikar": 0.8491280996283805,
+   "acc_yk0.8_icinde": 0.918918918918919,
+   "acc_yk0.8_disinda": 0.8514851485148515,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8588235294117647,
+   "f1_kshot_yk0.8_cikar": 0.8556340010798279,
+   "boot_ci": [
+    0.8171477696787409,
+    0.8918165987488181
+   ]
+  },
+  {
+   "run": "20261002-055336_baseline_setfit_mmpnet_ttc_k16_s1",
+   "yontem": "setfit",
+   "k": 16,
+   "seed": 1,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.9233158108540511,
+   "rec_f1": 0.9233158108540511,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9235294117647059,
+   "rec_acc": 0.9235294117647059,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8648648648648649,
+    0.9215686274509803,
+    0.9464285714285714,
+    0.9310344827586207,
+    0.9743589743589743,
+    0.9016393442622951
+   ],
+   "cm": [
+    [
+     48,
+     0,
+     1,
+     2,
+     1,
+     6
+    ],
+    [
+     1,
+     47,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     53,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     54,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     57,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     55
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9202702357746216,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.919093851132686,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9235294117647059,
+   "f1_kshot_yk0.9_cikar": 0.9233158108540511,
+   "f1_yk0.8_cikar": 0.9180055991571169,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.9174917491749175,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9235294117647059,
+   "f1_kshot_yk0.8_cikar": 0.9233158108540511,
+   "boot_ci": [
+    0.8923055047056274,
+    0.9499853388846983
+   ]
+  },
+  {
+   "run": "20261002-061147_baseline_ft_berturk_ttc_k16_s1",
+   "yontem": "ft",
+   "k": 16,
+   "seed": 1,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.9348188685205258,
+   "rec_f1": 0.9348188685205258,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9352941176470588,
+   "rec_acc": 0.9352941176470588,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8703703703703703,
+    0.9306930693069307,
+    0.9734513274336283,
+    0.9491525423728814,
+    1.0,
+    0.8852459016393442
+   ],
+   "cm": [
+    [
+     47,
+     1,
+     1,
+     2,
+     0,
+     7
+    ],
+    [
+     0,
+     47,
+     0,
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     55,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     56,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     1,
+     2,
+     1,
+     0,
+     0,
+     54
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9301300967286732,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.9288025889967637,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9352941176470588,
+   "f1_kshot_yk0.9_cikar": 0.9348188685205258,
+   "f1_yk0.8_cikar": 0.9280148685183262,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.9273927392739274,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9352941176470588,
+   "f1_kshot_yk0.8_cikar": 0.9348188685205258,
+   "boot_ci": [
+    0.9059245211826531,
+    0.9588672648565304
+   ]
+  },
+  {
+   "run": "20261002-062056_baseline_setfit_mmpnet_ttc_k32_s1",
+   "yontem": "setfit",
+   "k": 32,
+   "seed": 1,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.9350865184882181,
+   "rec_f1": 0.9350865184882181,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9352941176470588,
+   "rec_acc": 0.9352941176470588,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8928571428571429,
+    0.9423076923076923,
+    0.9557522123893806,
+    0.9043478260869565,
+    0.9830508474576272,
+    0.9322033898305084
+   ],
+   "cm": [
+    [
+     50,
+     0,
+     0,
+     3,
+     1,
+     4
+    ],
+    [
+     0,
+     49,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     54,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     3,
+     52,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     55
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9330446113634991,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9320388349514563,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9352941176470588,
+   "f1_kshot_yk0.9_cikar": 0.9350865184882181,
+   "f1_yk0.8_cikar": 0.9311446748854703,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.9306930693069307,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9352941176470588,
+   "f1_kshot_yk0.8_cikar": 0.9350865184882181,
+   "boot_ci": [
+    0.9058335948159073,
+    0.9585075712503195
+   ]
+  },
+  {
+   "run": "20261002-065643_baseline_ft_berturk_ttc_k32_s1",
+   "yontem": "ft",
+   "k": 32,
+   "seed": 1,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.9583136696125621,
+   "rec_f1": 0.9583136696125621,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9588235294117647,
+   "rec_acc": 0.9588235294117647,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.9090909090909091,
+    0.9615384615384616,
+    0.9557522123893806,
+    0.9655172413793104,
+    1.0,
+    0.957983193277311
+   ],
+   "cm": [
+    [
+     50,
+     2,
+     2,
+     1,
+     0,
+     3
+    ],
+    [
+     0,
+     50,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     54,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     56,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     57
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.954900225580147,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.9546925566343042,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9588235294117647,
+   "f1_kshot_yk0.9_cikar": 0.9583136696125621,
+   "f1_yk0.8_cikar": 0.9534482868247492,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.9537953795379538,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9588235294117647,
+   "f1_kshot_yk0.8_cikar": 0.9583136696125621,
+   "boot_ci": [
+    0.9346459759593804,
+    0.978876604674877
+   ]
+  },
+  {
+   "run": "20261002-071430_baseline_setfit_mmpnet_ttc_k2_s2",
+   "yontem": "setfit",
+   "k": 2,
+   "seed": 2,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.8212029467751566,
+   "rec_f1": 0.8212029467751566,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8205882352941176,
+   "rec_acc": 0.8205882352941176,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.6554621848739496,
+    0.8301886792452831,
+    0.8305084745762712,
+    0.8245614035087719,
+    0.9827586206896551,
+    0.8037383177570093
+   ],
+   "cm": [
+    [
+     39,
+     7,
+     8,
+     3,
+     0,
+     1
+    ],
+    [
+     2,
+     44,
+     1,
+     2,
+     0,
+     1
+    ],
+    [
+     2,
+     1,
+     49,
+     0,
+     0,
+     4
+    ],
+    [
+     8,
+     2,
+     2,
+     47,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     57,
+     0
+    ],
+    [
+     9,
+     1,
+     2,
+     3,
+     0,
+     43
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8130642259856572,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.8090614886731392,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8205882352941176,
+   "f1_kshot_yk0.9_cikar": 0.8212029467751566,
+   "f1_yk0.8_cikar": 0.8080112238426972,
+   "acc_yk0.8_icinde": 0.9459459459459459,
+   "acc_yk0.8_disinda": 0.8052805280528053,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8205882352941176,
+   "f1_kshot_yk0.8_cikar": 0.8212029467751566,
+   "boot_ci": [
+    0.7789613160570517,
+    0.8568920748273927
+   ]
+  },
+  {
+   "run": "20261002-071718_baseline_ft_berturk_ttc_k2_s2",
+   "yontem": "ft",
+   "k": 2,
+   "seed": 2,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.2999245368229824,
+   "rec_f1": 0.2999245368229824,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.37941176470588234,
+   "rec_acc": 0.37941176470588234,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.47368421052631576,
+    0.10810810810810811,
+    0.5714285714285714,
+    0.03278688524590164,
+    0.14925373134328357,
+    0.4642857142857143
+   ],
+   "cm": [
+    [
+     27,
+     2,
+     8,
+     0,
+     0,
+     21
+    ],
+    [
+     3,
+     4,
+     10,
+     0,
+     1,
+     32
+    ],
+    [
+     2,
+     5,
+     40,
+     0,
+     1,
+     8
+    ],
+    [
+     17,
+     9,
+     16,
+     1,
+     0,
+     16
+    ],
+    [
+     6,
+     2,
+     8,
+     1,
+     5,
+     37
+    ],
+    [
+     1,
+     2,
+     2,
+     0,
+     1,
+     52
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.29855935728554966,
+   "acc_yk0.9_icinde": 0.3870967741935484,
+   "acc_yk0.9_disinda": 0.3786407766990291,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.37941176470588234,
+   "f1_kshot_yk0.9_cikar": 0.2999245368229824,
+   "f1_yk0.8_cikar": 0.3020757440422412,
+   "acc_yk0.8_icinde": 0.35135135135135137,
+   "acc_yk0.8_disinda": 0.38283828382838286,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.37941176470588234,
+   "f1_kshot_yk0.8_cikar": 0.2999245368229824,
+   "boot_ci": [
+    0.2551251212839621,
+    0.34252843096676033
+   ]
+  },
+  {
+   "run": "20261002-071854_baseline_setfit_mmpnet_ttc_k4_s2",
+   "yontem": "setfit",
+   "k": 4,
+   "seed": 2,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.8861742118959149,
+   "rec_f1": 0.8861742118959149,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.888235294117647,
+   "rec_acc": 0.888235294117647,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.7964601769911505,
+    0.8440366972477065,
+    0.9642857142857143,
+    0.9411764705882353,
+    0.9747899159663865,
+    0.7962962962962963
+   ],
+   "cm": [
+    [
+     45,
+     5,
+     0,
+     3,
+     1,
+     4
+    ],
+    [
+     2,
+     46,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     54,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     56,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     7,
+     5,
+     2,
+     0,
+     1,
+     43
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8808334751952497,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.8802588996763754,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.888235294117647,
+   "f1_kshot_yk0.9_cikar": 0.8861742118959149,
+   "f1_yk0.8_cikar": 0.8778245624076709,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.8778877887788779,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.888235294117647,
+   "f1_kshot_yk0.8_cikar": 0.8861742118959149,
+   "boot_ci": [
+    0.8515049306788618,
+    0.9179690818377395
+   ]
+  },
+  {
+   "run": "20261002-072347_baseline_ft_berturk_ttc_k4_s2",
+   "yontem": "ft",
+   "k": 4,
+   "seed": 2,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.4879695500175414,
+   "rec_f1": 0.4879695500175414,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.4823529411764706,
+   "rec_acc": 0.4823529411764706,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.6346153846153846,
+    0.4946236559139785,
+    0.6105263157894737,
+    0.41379310344827586,
+    0.35135135135135137,
+    0.42290748898678415
+   ],
+   "cm": [
+    [
+     33,
+     4,
+     3,
+     0,
+     0,
+     18
+    ],
+    [
+     2,
+     23,
+     2,
+     2,
+     1,
+     20
+    ],
+    [
+     1,
+     6,
+     29,
+     1,
+     0,
+     19
+    ],
+    [
+     3,
+     4,
+     1,
+     18,
+     0,
+     33
+    ],
+    [
+     3,
+     4,
+     1,
+     7,
+     13,
+     31
+    ],
+    [
+     4,
+     2,
+     3,
+     0,
+     1,
+     48
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.4878104603202688,
+   "acc_yk0.9_icinde": 0.4838709677419355,
+   "acc_yk0.9_disinda": 0.48220064724919093,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.4823529411764706,
+   "f1_kshot_yk0.9_cikar": 0.4879695500175414,
+   "f1_yk0.8_cikar": 0.48512235280753285,
+   "acc_yk0.8_icinde": 0.5135135135135135,
+   "acc_yk0.8_disinda": 0.47854785478547857,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.4823529411764706,
+   "f1_kshot_yk0.8_cikar": 0.4879695500175414,
+   "boot_ci": [
+    0.43244813938474597,
+    0.538776246298961
+   ]
+  },
+  {
+   "run": "20261002-072625_baseline_setfit_mmpnet_ttc_k8_s2",
+   "yontem": "setfit",
+   "k": 8,
+   "seed": 2,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.9055585199318473,
+   "rec_f1": 0.9055585199318473,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9058823529411765,
+   "rec_acc": 0.9058823529411765,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.847457627118644,
+    0.9090909090909091,
+    0.9333333333333333,
+    0.9298245614035088,
+    0.9743589743589743,
+    0.8392857142857143
+   ],
+   "cm": [
+    [
+     50,
+     1,
+     1,
+     1,
+     1,
+     4
+    ],
+    [
+     3,
+     45,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     56,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     2,
+     53,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     57,
+     1
+    ],
+    [
+     4,
+     2,
+     5,
+     0,
+     0,
+     47
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.901142915738896,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.8996763754045307,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9058823529411765,
+   "f1_kshot_yk0.9_cikar": 0.9055585199318473,
+   "f1_yk0.8_cikar": 0.8987725524992606,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.8976897689768977,
+   "kshot_yk0.8_n": 1,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9056047197640118,
+   "f1_kshot_yk0.8_cikar": 0.9051201797798893,
+   "boot_ci": [
+    0.8729769660659815,
+    0.9342668409490875
+   ]
+  },
+  {
+   "run": "20261002-073541_baseline_ft_berturk_ttc_k8_s2",
+   "yontem": "ft",
+   "k": 8,
+   "seed": 2,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.9014126749699111,
+   "rec_f1": 0.9014126749699111,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9029411764705882,
+   "rec_acc": 0.9029411764705882,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8717948717948718,
+    0.8695652173913043,
+    0.8943089430894309,
+    0.9298245614035088,
+    0.9833333333333333,
+    0.8596491228070176
+   ],
+   "cm": [
+    [
+     51,
+     0,
+     2,
+     1,
+     1,
+     3
+    ],
+    [
+     3,
+     40,
+     2,
+     1,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     55,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     1,
+     53,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     1,
+     1,
+     7,
+     0,
+     0,
+     49
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8929686194273755,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.8932038834951457,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9029411764705882,
+   "f1_kshot_yk0.9_cikar": 0.9014126749699111,
+   "f1_yk0.8_cikar": 0.890912041344268,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.8910891089108911,
+   "kshot_yk0.8_n": 1,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9026548672566371,
+   "f1_kshot_yk0.8_cikar": 0.9010410659026498,
+   "boot_ci": [
+    0.8697531283878405,
+    0.9312060105935849
+   ]
+  },
+  {
+   "run": "20261002-074034_baseline_setfit_mmpnet_ttc_k16_s2",
+   "yontem": "setfit",
+   "k": 16,
+   "seed": 2,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.9356111242882629,
+   "rec_f1": 0.9356111242882629,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9352941176470588,
+   "rec_acc": 0.9352941176470588,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8813559322033898,
+    0.9504950495049505,
+    0.9482758620689655,
+    0.9557522123893806,
+    0.9830508474576272,
+    0.8947368421052632
+   ],
+   "cm": [
+    [
+     52,
+     1,
+     1,
+     0,
+     1,
+     3
+    ],
+    [
+     1,
+     48,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     55,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     1,
+     54,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     3,
+     1,
+     3,
+     0,
+     0,
+     51
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9336198706037949,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9320388349514563,
+   "kshot_yk0.9_n": 2,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9349112426035503,
+   "f1_kshot_yk0.9_cikar": 0.935411179657545,
+   "f1_yk0.8_cikar": 0.9318298628840074,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.9306930693069307,
+   "kshot_yk0.8_n": 3,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9347181008902077,
+   "f1_kshot_yk0.8_cikar": 0.9350702484282444,
+   "boot_ci": [
+    0.9076930803264684,
+    0.9594182533208189
+   ]
+  },
+  {
+   "run": "20261002-075917_baseline_ft_berturk_ttc_k16_s2",
+   "yontem": "ft",
+   "k": 16,
+   "seed": 2,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.9325452696673985,
+   "rec_f1": 0.9325452696673985,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9323529411764706,
+   "rec_acc": 0.9323529411764706,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8739495798319328,
+    0.9514563106796117,
+    0.9322033898305084,
+    0.9285714285714286,
+    1.0,
+    0.9090909090909091
+   ],
+   "cm": [
+    [
+     52,
+     3,
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     49,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     55,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     1,
+     52,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     2,
+     1,
+     5,
+     0,
+     0,
+     50
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9270527633761989,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.9255663430420712,
+   "kshot_yk0.9_n": 2,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9319526627218935,
+   "f1_kshot_yk0.9_cikar": 0.9323504518220838,
+   "f1_yk0.8_cikar": 0.925115750767661,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.9240924092409241,
+   "kshot_yk0.8_n": 3,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9317507418397626,
+   "f1_kshot_yk0.8_cikar": 0.9319913338159069,
+   "boot_ci": [
+    0.9053961032671655,
+    0.9582718651331811
+   ]
+  },
+  {
+   "run": "20261002-080839_baseline_setfit_mmpnet_ttc_k32_s2",
+   "yontem": "setfit",
+   "k": 32,
+   "seed": 2,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.9318922380466672,
+   "rec_f1": 0.9318922380466672,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9323529411764706,
+   "rec_acc": 0.9323529411764706,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8849557522123894,
+    0.9230769230769231,
+    0.9473684210526315,
+    0.9298245614035088,
+    0.9830508474576272,
+    0.9230769230769231
+   ],
+   "cm": [
+    [
+     50,
+     2,
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     0,
+     48,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     54,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     2,
+     53,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     2,
+     1,
+     1,
+     0,
+     0,
+     54
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9295289565160005,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9288025889967637,
+   "kshot_yk0.9_n": 2,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9319526627218935,
+   "f1_kshot_yk0.9_cikar": 0.9316868919813285,
+   "f1_yk0.8_cikar": 0.9276174226789675,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.9273927392739274,
+   "kshot_yk0.8_n": 3,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9317507418397626,
+   "f1_kshot_yk0.8_cikar": 0.931341413759744,
+   "boot_ci": [
+    0.9029443904721847,
+    0.9560946918199941
+   ]
+  },
+  {
+   "run": "20261002-084503_baseline_ft_berturk_ttc_k32_s2",
+   "yontem": "ft",
+   "k": 32,
+   "seed": 2,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.9413678170789,
+   "rec_f1": 0.9413678170789,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9411764705882353,
+   "rec_acc": 0.9411764705882353,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.9122807017543859,
+    0.9591836734693877,
+    0.9230769230769231,
+    0.9482758620689655,
+    0.9915966386554622,
+    0.9137931034482759
+   ],
+   "cm": [
+    [
+     52,
+     0,
+     2,
+     1,
+     0,
+     3
+    ],
+    [
+     0,
+     47,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     54,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     55,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     2,
+     0,
+     3,
+     0,
+     0,
+     53
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9361285162332659,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.9352750809061489,
+   "kshot_yk0.9_n": 2,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9408284023668639,
+   "f1_kshot_yk0.9_cikar": 0.9411209104381314,
+   "f1_yk0.8_cikar": 0.9346859086601396,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.933993399339934,
+   "kshot_yk0.8_n": 3,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9406528189910979,
+   "f1_kshot_yk0.8_cikar": 0.9408598410981148,
+   "boot_ci": [
+    0.9151733568244761,
+    0.9650351104250714
+   ]
+  },
+  {
+   "run": "20261002-090318_baseline_setfit_mmpnet_ttc_k2_s3",
+   "yontem": "setfit",
+   "k": 2,
+   "seed": 3,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.7717246679441138,
+   "rec_f1": 0.7717246679441138,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.7823529411764706,
+   "rec_acc": 0.7823529411764706,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.6336633663366337,
+    0.6835443037974683,
+    0.8148148148148148,
+    0.7972027972027972,
+    0.9206349206349206,
+    0.7804878048780488
+   ],
+   "cm": [
+    [
+     32,
+     0,
+     4,
+     12,
+     2,
+     8
+    ],
+    [
+     11,
+     27,
+     1,
+     6,
+     2,
+     3
+    ],
+    [
+     0,
+     0,
+     44,
+     5,
+     1,
+     6
+    ],
+    [
+     0,
+     0,
+     2,
+     57,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     58,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     4,
+     4,
+     48
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.7696710903258612,
+   "acc_yk0.9_icinde": 0.8387096774193549,
+   "acc_yk0.9_disinda": 0.7766990291262136,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.7823529411764706,
+   "f1_kshot_yk0.9_cikar": 0.7717246679441138,
+   "f1_yk0.8_cikar": 0.7634971984628777,
+   "acc_yk0.8_icinde": 0.8648648648648649,
+   "acc_yk0.8_disinda": 0.7722772277227723,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.7823529411764706,
+   "f1_kshot_yk0.8_cikar": 0.7717246679441138,
+   "boot_ci": [
+    0.7252738387492186,
+    0.8158082713934224
+   ]
+  },
+  {
+   "run": "20261002-090610_baseline_ft_berturk_ttc_k2_s3",
+   "yontem": "ft",
+   "k": 2,
+   "seed": 3,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.5525357215143297,
+   "rec_f1": 0.5525357215143297,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.5764705882352941,
+   "rec_acc": 0.5764705882352941,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.20224719101123595,
+    0.6428571428571429,
+    0.4675324675324675,
+    0.5324675324675324,
+    0.7058823529411765,
+    0.7642276422764228
+   ],
+   "cm": [
+    [
+     9,
+     0,
+     1,
+     24,
+     15,
+     9
+    ],
+    [
+     3,
+     27,
+     0,
+     16,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     18,
+     12,
+     14,
+     7
+    ],
+    [
+     12,
+     0,
+     2,
+     41,
+     4,
+     0
+    ],
+    [
+     3,
+     1,
+     0,
+     1,
+     54,
+     0
+    ],
+    [
+     1,
+     4,
+     0,
+     1,
+     5,
+     47
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.5467802413939197,
+   "acc_yk0.9_icinde": 0.6774193548387096,
+   "acc_yk0.9_disinda": 0.5663430420711975,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.5764705882352941,
+   "f1_kshot_yk0.9_cikar": 0.5525357215143297,
+   "f1_yk0.8_cikar": 0.5357136243866464,
+   "acc_yk0.8_icinde": 0.7027027027027027,
+   "acc_yk0.8_disinda": 0.5610561056105611,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.5764705882352941,
+   "f1_kshot_yk0.8_cikar": 0.5525357215143297,
+   "boot_ci": [
+    0.4987176265392352,
+    0.601679406854163
+   ]
+  },
+  {
+   "run": "20261002-090751_baseline_setfit_mmpnet_ttc_k4_s3",
+   "yontem": "setfit",
+   "k": 4,
+   "seed": 3,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.9077970839706971,
+   "rec_f1": 0.9077970839706971,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9088235294117647,
+   "rec_acc": 0.9088235294117647,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8431372549019608,
+    0.9142857142857143,
+    0.9464285714285714,
+    0.926829268292683,
+    0.9661016949152542,
+    0.85
+   ],
+   "cm": [
+    [
+     43,
+     1,
+     1,
+     6,
+     1,
+     6
+    ],
+    [
+     0,
+     48,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     53,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     57,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     57,
+     1
+    ],
+    [
+     1,
+     3,
+     2,
+     0,
+     1,
+     51
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.903420425782596,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9029126213592233,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9088235294117647,
+   "f1_kshot_yk0.9_cikar": 0.9077970839706971,
+   "f1_yk0.8_cikar": 0.9005643052340271,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.900990099009901,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9088235294117647,
+   "f1_kshot_yk0.8_cikar": 0.9077970839706971,
+   "boot_ci": [
+    0.8739742565119579,
+    0.9363544200312214
+   ]
+  },
+  {
+   "run": "20261002-091301_baseline_ft_berturk_ttc_k4_s3",
+   "yontem": "ft",
+   "k": 4,
+   "seed": 3,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.8372294771018244,
+   "rec_f1": 0.8372294771018244,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8411764705882353,
+   "rec_acc": 0.8411764705882353,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.7526881720430108,
+    0.7674418604651163,
+    0.8867924528301887,
+    0.926829268292683,
+    0.9193548387096774,
+    0.7702702702702703
+   ],
+   "cm": [
+    [
+     35,
+     1,
+     2,
+     5,
+     2,
+     13
+    ],
+    [
+     0,
+     33,
+     0,
+     2,
+     4,
+     11
+    ],
+    [
+     0,
+     1,
+     47,
+     0,
+     2,
+     6
+    ],
+    [
+     0,
+     0,
+     1,
+     57,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     57,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     57
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8352652872490443,
+   "acc_yk0.9_icinde": 0.8709677419354839,
+   "acc_yk0.9_disinda": 0.8381877022653722,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8411764705882353,
+   "f1_kshot_yk0.9_cikar": 0.8372294771018244,
+   "f1_yk0.8_cikar": 0.8306007398631321,
+   "acc_yk0.8_icinde": 0.8918918918918919,
+   "acc_yk0.8_disinda": 0.834983498349835,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8411764705882353,
+   "f1_kshot_yk0.8_cikar": 0.8372294771018244,
+   "boot_ci": [
+    0.7963024479221655,
+    0.8731895684234432
+   ]
+  },
+  {
+   "run": "20261002-091546_baseline_setfit_mmpnet_ttc_k8_s3",
+   "yontem": "setfit",
+   "k": 8,
+   "seed": 3,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.9101174204514261,
+   "rec_f1": 0.9101174204514261,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9117647058823529,
+   "rec_acc": 0.9117647058823529,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8347826086956521,
+    0.9074074074074074,
+    0.9473684210526315,
+    0.95,
+    0.9830508474576272,
+    0.8380952380952381
+   ],
+   "cm": [
+    [
+     48,
+     1,
+     1,
+     4,
+     1,
+     3
+    ],
+    [
+     1,
+     49,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     54,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     57,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     5,
+     6,
+     3,
+     0,
+     0,
+     44
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9093770346422397,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.9093851132686084,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9117647058823529,
+   "f1_kshot_yk0.9_cikar": 0.9101174204514261,
+   "f1_yk0.8_cikar": 0.9069591380906797,
+   "acc_yk0.8_icinde": 0.9459459459459459,
+   "acc_yk0.8_disinda": 0.9075907590759076,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9117647058823529,
+   "f1_kshot_yk0.8_cikar": 0.9101174204514261,
+   "boot_ci": [
+    0.8787408975531804,
+    0.9373354629919761
+   ]
+  },
+  {
+   "run": "20261002-092549_baseline_ft_berturk_ttc_k8_s3",
+   "yontem": "ft",
+   "k": 8,
+   "seed": 3,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.8605006174066703,
+   "rec_f1": 0.8605006174066703,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8647058823529412,
+   "rec_acc": 0.8647058823529412,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.7526881720430108,
+    0.8461538461538461,
+    0.8828828828828829,
+    0.9133858267716536,
+    0.9217391304347826,
+    0.8461538461538461
+   ],
+   "cm": [
+    [
+     35,
+     2,
+     4,
+     7,
+     1,
+     9
+    ],
+    [
+     0,
+     44,
+     0,
+     1,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     49,
+     2,
+     1,
+     3
+    ],
+    [
+     0,
+     0,
+     1,
+     58,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     0,
+     0,
+     53,
+     1
+    ],
+    [
+     0,
+     2,
+     1,
+     0,
+     0,
+     55
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.861358494681633,
+   "acc_yk0.9_icinde": 0.8709677419354839,
+   "acc_yk0.9_disinda": 0.8640776699029126,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8647058823529412,
+   "f1_kshot_yk0.9_cikar": 0.8605006174066703,
+   "f1_yk0.8_cikar": 0.8566854951860137,
+   "acc_yk0.8_icinde": 0.8918918918918919,
+   "acc_yk0.8_disinda": 0.8613861386138614,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8647058823529412,
+   "f1_kshot_yk0.8_cikar": 0.8605006174066703,
+   "boot_ci": [
+    0.8202845736953981,
+    0.8959385297155854
+   ]
+  },
+  {
+   "run": "20261002-093100_baseline_setfit_mmpnet_ttc_k16_s3",
+   "yontem": "setfit",
+   "k": 16,
+   "seed": 3,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.8924384476224274,
+   "rec_f1": 0.8924384476224274,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8941176470588236,
+   "rec_acc": 0.8941176470588236,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.7628865979381443,
+    0.9278350515463918,
+    0.9152542372881356,
+    0.9411764705882353,
+    0.9830508474576272,
+    0.8244274809160306
+   ],
+   "cm": [
+    [
+     37,
+     1,
+     4,
+     3,
+     1,
+     12
+    ],
+    [
+     0,
+     45,
+     0,
+     1,
+     0,
+     4
+    ],
+    [
+     0,
+     0,
+     54,
+     0,
+     0,
+     2
+    ],
+    [
+     2,
+     0,
+     0,
+     56,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0,
+     0,
+     54
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8904786268083198,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.889967637540453,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.8941176470588236,
+   "f1_kshot_yk0.9_cikar": 0.8924384476224274,
+   "f1_yk0.8_cikar": 0.8864567155504316,
+   "acc_yk0.8_icinde": 0.9459459459459459,
+   "acc_yk0.8_disinda": 0.8877887788778878,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.8941176470588236,
+   "f1_kshot_yk0.8_cikar": 0.8924384476224274,
+   "boot_ci": [
+    0.8590572751436599,
+    0.9227786643367791
+   ]
+  },
+  {
+   "run": "20261002-095008_baseline_ft_berturk_ttc_k16_s3",
+   "yontem": "ft",
+   "k": 16,
+   "seed": 3,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.926755684571401,
+   "rec_f1": 0.926755684571401,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9264705882352942,
+   "rec_acc": 0.9264705882352942,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8653846153846154,
+    0.9263157894736842,
+    0.9557522123893806,
+    0.9666666666666667,
+    0.9914529914529915,
+    0.8549618320610687
+   ],
+   "cm": [
+    [
+     45,
+     0,
+     2,
+     2,
+     0,
+     9
+    ],
+    [
+     0,
+     44,
+     0,
+     1,
+     0,
+     5
+    ],
+    [
+     1,
+     0,
+     54,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     58,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     58,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     56
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9272247833936146,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.9255663430420712,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9264705882352942,
+   "f1_kshot_yk0.9_cikar": 0.926755684571401,
+   "f1_yk0.8_cikar": 0.9249654447940697,
+   "acc_yk0.8_icinde": 0.9459459459459459,
+   "acc_yk0.8_disinda": 0.9240924092409241,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9264705882352942,
+   "f1_kshot_yk0.8_cikar": 0.926755684571401,
+   "boot_ci": [
+    0.8968991029495182,
+    0.9530219973674858
+   ]
+  },
+  {
+   "run": "20261002-095950_baseline_setfit_mmpnet_ttc_k32_s3",
+   "yontem": "setfit",
+   "k": 32,
+   "seed": 3,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.9350142998949044,
+   "rec_f1": 0.9350142998949044,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9352941176470588,
+   "rec_acc": 0.9352941176470588,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8928571428571429,
+    0.9387755102040817,
+    0.9310344827586207,
+    0.9310344827586207,
+    0.9830508474576272,
+    0.9333333333333333
+   ],
+   "cm": [
+    [
+     50,
+     1,
+     1,
+     2,
+     1,
+     3
+    ],
+    [
+     0,
+     46,
+     2,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     54,
+     0,
+     0,
+     1
+    ],
+    [
+     3,
+     0,
+     1,
+     54,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     56
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9327406270472465,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9320388349514563,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.9352941176470588,
+   "f1_kshot_yk0.9_cikar": 0.9350142998949044,
+   "f1_yk0.8_cikar": 0.9309341143033866,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.9306930693069307,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.9352941176470588,
+   "f1_kshot_yk0.8_cikar": 0.9350142998949044,
+   "boot_ci": [
+    0.9053295424769016,
+    0.9589185683688782
+   ]
+  },
+  {
+   "run": "20261002-103645_baseline_ft_berturk_ttc_k32_s3",
+   "yontem": "ft",
+   "k": 32,
+   "seed": 3,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.9616427708301125,
+   "rec_f1": 0.9616427708301125,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.961764705882353,
+   "rec_acc": 0.961764705882353,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.9369369369369369,
+    0.9702970297029703,
+    0.9473684210526315,
+    0.9661016949152542,
+    1.0,
+    0.9491525423728814
+   ],
+   "cm": [
+    [
+     52,
+     1,
+     2,
+     2,
+     0,
+     1
+    ],
+    [
+     0,
+     49,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     54,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     57,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     56
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9615023565771997,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.9611650485436893,
+   "kshot_yk0.9_n": 0,
+   "acc_kshot_yk0.9_icinde": null,
+   "acc_kshot_yk0.9_disinda": 0.961764705882353,
+   "f1_kshot_yk0.9_cikar": 0.9616427708301125,
+   "f1_yk0.8_cikar": 0.9604737428338094,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.9603960396039604,
+   "kshot_yk0.8_n": 0,
+   "acc_kshot_yk0.8_icinde": null,
+   "acc_kshot_yk0.8_disinda": 0.961764705882353,
+   "f1_kshot_yk0.8_cikar": 0.9616427708301125,
+   "boot_ci": [
+    0.9393997396422648,
+    0.9802143991231114
+   ]
+  },
+  {
+   "run": "20261002-105506_baseline_setfit_mmpnet_ttc_k2_s4",
+   "yontem": "setfit",
+   "k": 2,
+   "seed": 4,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.8016764992267009,
+   "rec_f1": 0.8016764992267009,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8058823529411765,
+   "rec_acc": 0.8058823529411765,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.693069306930693,
+    0.8571428571428571,
+    0.7659574468085106,
+    0.85,
+    0.9491525423728814,
+    0.6947368421052632
+   ],
+   "cm": [
+    [
+     35,
+     4,
+     8,
+     5,
+     2,
+     4
+    ],
+    [
+     0,
+     45,
+     3,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     54,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     6,
+     51,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     56,
+     0
+    ],
+    [
+     6,
+     3,
+     14,
+     2,
+     0,
+     33
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.7873121188846995,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.7896440129449838,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.8053097345132744,
+   "f1_kshot_yk0.9_cikar": 0.8005823660442825,
+   "f1_yk0.8_cikar": 0.781886175780185,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.7854785478547854,
+   "kshot_yk0.8_n": 1,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.8053097345132744,
+   "f1_kshot_yk0.8_cikar": 0.8005823660442825,
+   "boot_ci": [
+    0.7575631250342529,
+    0.8406277435357922
+   ]
+  },
+  {
+   "run": "20261002-105803_baseline_ft_berturk_ttc_k2_s4",
+   "yontem": "ft",
+   "k": 2,
+   "seed": 4,
+   "n_kshot": 12,
+   "kshot_sinif": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "metrics_f1": 0.7300063485718381,
+   "rec_f1": 0.7300063485718381,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.7294117647058823,
+   "rec_acc": 0.7294117647058823,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.603448275862069,
+    0.7572815533980582,
+    0.6956521739130435,
+    0.6825396825396826,
+    0.9026548672566371,
+    0.7384615384615385
+   ],
+   "cm": [
+    [
+     35,
+     3,
+     1,
+     6,
+     3,
+     10
+    ],
+    [
+     5,
+     39,
+     0,
+     2,
+     0,
+     4
+    ],
+    [
+     3,
+     2,
+     32,
+     10,
+     0,
+     9
+    ],
+    [
+     10,
+     3,
+     3,
+     43,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     6,
+     51,
+     1
+    ],
+    [
+     5,
+     5,
+     0,
+     0,
+     0,
+     48
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.7272265671488015,
+   "acc_yk0.9_icinde": 0.7741935483870968,
+   "acc_yk0.9_disinda": 0.7249190938511327,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.7286135693215339,
+   "f1_kshot_yk0.9_cikar": 0.7293252588282484,
+   "f1_yk0.8_cikar": 0.7348952596598989,
+   "acc_yk0.8_icinde": 0.7027027027027027,
+   "acc_yk0.8_disinda": 0.7326732673267327,
+   "kshot_yk0.8_n": 1,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.7286135693215339,
+   "f1_kshot_yk0.8_cikar": 0.7293252588282484,
+   "boot_ci": [
+    0.6832463223876817,
+    0.7732126199687069
+   ]
+  },
+  {
+   "run": "20261002-105945_baseline_setfit_mmpnet_ttc_k4_s4",
+   "yontem": "setfit",
+   "k": 4,
+   "seed": 4,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.8392751550234282,
+   "rec_f1": 0.8392751550234282,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8441176470588235,
+   "rec_acc": 0.8441176470588235,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.746268656716418,
+    0.8545454545454545,
+    0.9043478260869565,
+    0.8983050847457628,
+    0.9655172413793104,
+    0.6666666666666666
+   ],
+   "cm": [
+    [
+     50,
+     2,
+     0,
+     5,
+     1,
+     0
+    ],
+    [
+     2,
+     47,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     52,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     1,
+     53,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     56,
+     0
+    ],
+    [
+     16,
+     8,
+     5,
+     0,
+     0,
+     29
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8329723186866045,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.8349514563106796,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.8436578171091446,
+   "f1_kshot_yk0.9_cikar": 0.8379679654809445,
+   "f1_yk0.8_cikar": 0.829624197208943,
+   "acc_yk0.8_icinde": 0.9459459459459459,
+   "acc_yk0.8_disinda": 0.8316831683168316,
+   "kshot_yk0.8_n": 1,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.8436578171091446,
+   "f1_kshot_yk0.8_cikar": 0.8379679654809445,
+   "boot_ci": [
+    0.7970443560271147,
+    0.876341310254681
+   ]
+  },
+  {
+   "run": "20261002-110459_baseline_ft_berturk_ttc_k4_s4",
+   "yontem": "ft",
+   "k": 4,
+   "seed": 4,
+   "n_kshot": 24,
+   "kshot_sinif": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "metrics_f1": 0.8591413340950678,
+   "rec_f1": 0.8591413340950678,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8588235294117647,
+   "rec_acc": 0.8588235294117647,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8717948717948718,
+    0.75,
+    0.9345794392523364,
+    0.7524752475247525,
+    0.9914529914529915,
+    0.8545454545454545
+   ],
+   "cm": [
+    [
+     51,
+     2,
+     0,
+     3,
+     0,
+     2
+    ],
+    [
+     1,
+     48,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     3,
+     50,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     19,
+     1,
+     38,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     58,
+     0
+    ],
+    [
+     5,
+     6,
+     0,
+     0,
+     0,
+     47
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8483109577457416,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.8446601941747572,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.8584070796460177,
+   "f1_kshot_yk0.9_cikar": 0.8586924003128007,
+   "f1_yk0.8_cikar": 0.8455422458291193,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.8415841584158416,
+   "kshot_yk0.8_n": 1,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.8584070796460177,
+   "f1_kshot_yk0.8_cikar": 0.8586924003128007,
+   "boot_ci": [
+    0.8215922854517184,
+    0.8931762395034415
+   ]
+  },
+  {
+   "run": "20261002-110746_baseline_setfit_mmpnet_ttc_k8_s4",
+   "yontem": "setfit",
+   "k": 8,
+   "seed": 4,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.873970026218046,
+   "rec_f1": 0.873970026218046,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8764705882352941,
+   "rec_acc": 0.8764705882352941,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8205128205128205,
+    0.897196261682243,
+    0.8852459016393442,
+    0.9166666666666666,
+    0.9565217391304348,
+    0.7676767676767676
+   ],
+   "cm": [
+    [
+     48,
+     1,
+     2,
+     3,
+     1,
+     3
+    ],
+    [
+     1,
+     48,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     54,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     1,
+     55,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     2,
+     55,
+     0
+    ],
+    [
+     4,
+     7,
+     8,
+     1,
+     0,
+     38
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8659810075915199,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.8673139158576052,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.8761061946902655,
+   "f1_kshot_yk0.9_cikar": 0.8731716645949422,
+   "f1_yk0.8_cikar": 0.8631196704722076,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.8646864686468647,
+   "kshot_yk0.8_n": 1,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.8761061946902655,
+   "f1_kshot_yk0.8_cikar": 0.8731716645949422,
+   "boot_ci": [
+    0.837153454792189,
+    0.9078107778691537
+   ]
+  },
+  {
+   "run": "20261002-111731_baseline_ft_berturk_ttc_k8_s4",
+   "yontem": "ft",
+   "k": 8,
+   "seed": 4,
+   "n_kshot": 48,
+   "kshot_sinif": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "metrics_f1": 0.916745358024247,
+   "rec_f1": 0.916745358024247,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9176470588235294,
+   "rec_acc": 0.9176470588235294,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8363636363636363,
+    0.9245283018867925,
+    0.9482758620689655,
+    0.9391304347826087,
+    1.0,
+    0.8521739130434782
+   ],
+   "cm": [
+    [
+     46,
+     2,
+     1,
+     2,
+     0,
+     7
+    ],
+    [
+     1,
+     49,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     55,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     54,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     1,
+     4,
+     4,
+     0,
+     0,
+     49
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9104373352504194,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.9093851132686084,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9174041297935103,
+   "f1_kshot_yk0.9_cikar": 0.916309292870983,
+   "f1_yk0.8_cikar": 0.9078258047767394,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.9075907590759076,
+   "kshot_yk0.8_n": 1,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9174041297935103,
+   "f1_kshot_yk0.8_cikar": 0.916309292870983,
+   "boot_ci": [
+    0.884206105737603,
+    0.9445787701646939
+   ]
+  },
+  {
+   "run": "20261002-112233_baseline_setfit_mmpnet_ttc_k16_s4",
+   "yontem": "setfit",
+   "k": 16,
+   "seed": 4,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.8791412101026858,
+   "rec_f1": 0.8791412101026858,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.8794117647058823,
+   "rec_acc": 0.8794117647058823,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8070175438596491,
+    0.8867924528301887,
+    0.9122807017543859,
+    0.9026548672566371,
+    0.9661016949152542,
+    0.8
+   ],
+   "cm": [
+    [
+     46,
+     1,
+     0,
+     3,
+     1,
+     7
+    ],
+    [
+     2,
+     47,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     52,
+     0,
+     1,
+     2
+    ],
+    [
+     4,
+     2,
+     1,
+     51,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     57,
+     0
+    ],
+    [
+     2,
+     5,
+     5,
+     0,
+     0,
+     46
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.8757601530810253,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.8737864077669902,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.8790560471976401,
+   "f1_kshot_yk0.9_cikar": 0.8785512396012108,
+   "f1_yk0.8_cikar": 0.8726370411969332,
+   "acc_yk0.8_icinde": 0.9459459459459459,
+   "acc_yk0.8_disinda": 0.8712871287128713,
+   "kshot_yk0.8_n": 2,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.878698224852071,
+   "f1_kshot_yk0.8_cikar": 0.8779768870531742,
+   "boot_ci": [
+    0.8427862179079887,
+    0.9103236660366166
+   ]
+  },
+  {
+   "run": "20261002-114123_baseline_ft_berturk_ttc_k16_s4",
+   "yontem": "ft",
+   "k": 16,
+   "seed": 4,
+   "n_kshot": 96,
+   "kshot_sinif": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "metrics_f1": 0.9060323797737985,
+   "rec_f1": 0.9060323797737985,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9058823529411765,
+   "rec_acc": 0.9058823529411765,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8205128205128205,
+    0.9230769230769231,
+    0.9272727272727272,
+    0.9298245614035088,
+    0.9833333333333333,
+    0.8521739130434782
+   ],
+   "cm": [
+    [
+     48,
+     2,
+     0,
+     2,
+     0,
+     6
+    ],
+    [
+     1,
+     48,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     2,
+     51,
+     0,
+     1,
+     1
+    ],
+    [
+     5,
+     0,
+     0,
+     53,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     4,
+     2,
+     3,
+     0,
+     0,
+     49
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9047774831791179,
+   "acc_yk0.9_icinde": 0.9354838709677419,
+   "acc_yk0.9_disinda": 0.9029126213592233,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9056047197640118,
+   "f1_kshot_yk0.9_cikar": 0.9055963146205345,
+   "f1_yk0.8_cikar": 0.9021597539332228,
+   "acc_yk0.8_icinde": 0.9459459459459459,
+   "acc_yk0.8_disinda": 0.900990099009901,
+   "kshot_yk0.8_n": 2,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9053254437869822,
+   "f1_kshot_yk0.8_cikar": 0.9050760619263688,
+   "boot_ci": [
+    0.8723155064799448,
+    0.93543309958211
+   ]
+  },
+  {
+   "run": "20261002-115052_baseline_setfit_mmpnet_ttc_k32_s4",
+   "yontem": "setfit",
+   "k": 32,
+   "seed": 4,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.9062917784824478,
+   "rec_f1": 0.9062917784824478,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.9058823529411765,
+   "rec_acc": 0.9058823529411765,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.8717948717948718,
+    0.92,
+    0.8907563025210085,
+    0.918918918918919,
+    0.9914529914529915,
+    0.8448275862068966
+   ],
+   "cm": [
+    [
+     51,
+     0,
+     1,
+     1,
+     0,
+     5
+    ],
+    [
+     1,
+     46,
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     53,
+     0,
+     0,
+     1
+    ],
+    [
+     3,
+     1,
+     3,
+     51,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     58,
+     0
+    ],
+    [
+     3,
+     1,
+     5,
+     0,
+     0,
+     49
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.9015561913306981,
+   "acc_yk0.9_icinde": 0.967741935483871,
+   "acc_yk0.9_disinda": 0.8996763754045307,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9056047197640118,
+   "f1_kshot_yk0.9_cikar": 0.9058380579742807,
+   "f1_yk0.8_cikar": 0.8995184908406281,
+   "acc_yk0.8_icinde": 0.972972972972973,
+   "acc_yk0.8_disinda": 0.8976897689768977,
+   "kshot_yk0.8_n": 2,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9053254437869822,
+   "f1_kshot_yk0.8_cikar": 0.9054664489070197,
+   "boot_ci": [
+    0.8731957747106397,
+    0.9350524405324497
+   ]
+  },
+  {
+   "run": "20261002-122807_baseline_ft_berturk_ttc_k32_s4",
+   "yontem": "ft",
+   "k": 32,
+   "seed": 4,
+   "n_kshot": 192,
+   "kshot_sinif": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "metrics_f1": 0.9495084481703572,
+   "rec_f1": 0.9495084481703572,
+   "fark_f1": 0.0,
+   "metrics_acc": 0.95,
+   "rec_acc": 0.95,
+   "val_eq_valfs_metrik": true,
+   "sinif_f1": [
+    0.9122807017543859,
+    0.9523809523809523,
+    0.9473684210526315,
+    0.9661016949152542,
+    1.0,
+    0.918918918918919
+   ],
+   "cm": [
+    [
+     52,
+     2,
+     1,
+     2,
+     0,
+     1
+    ],
+    [
+     0,
+     50,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     54,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     57,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     59,
+     0
+    ],
+    [
+     2,
+     2,
+     3,
+     0,
+     0,
+     51
+    ]
+   ],
+   "f1_yk0.9_cikar": 0.945322598327684,
+   "acc_yk0.9_icinde": 1.0,
+   "acc_yk0.9_disinda": 0.9449838187702265,
+   "kshot_yk0.9_n": 1,
+   "acc_kshot_yk0.9_icinde": 1.0,
+   "acc_kshot_yk0.9_disinda": 0.9498525073746312,
+   "f1_kshot_yk0.9_cikar": 0.9492604937939624,
+   "f1_yk0.8_cikar": 0.9439757969808825,
+   "acc_yk0.8_icinde": 1.0,
+   "acc_yk0.8_disinda": 0.9438943894389439,
+   "kshot_yk0.8_n": 2,
+   "acc_kshot_yk0.8_icinde": 1.0,
+   "acc_kshot_yk0.8_disinda": 0.9497041420118343,
+   "f1_kshot_yk0.8_cikar": 0.9489994244539456,
+   "boot_ci": [
+    0.9250635470417643,
+    0.9726101921358146
+   ]
+  }
+ ]
+}

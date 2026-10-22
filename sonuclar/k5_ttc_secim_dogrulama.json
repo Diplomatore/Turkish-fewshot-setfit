@@ -1,0 +1,105 @@
+{
+ "kapsam_split": {
+  "train_split_eq_train_jsonl": true,
+  "val_split_eq_val_jsonl": true,
+  "n_train": 2727,
+  "n_val": 340,
+  "n_test_id": 340,
+  "sinif_sirasi": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "sinif_basina_train": {
+   "0": 468,
+   "1": 404,
+   "2": 452,
+   "3": 472,
+   "4": 470,
+   "5": 461
+  }
+ },
+ "H04": {
+  "n_dosya": 25,
+  "B2_birebir": 25,
+  "B2_uyusmayan": [],
+  "B2_esitlik_modulo_birebir": 25,
+  "B2_esitlik_kumesi": 129,
+  "B2_esitlikte_ilk_olmayan": 6,
+  "B4_alan_hatasi": [],
+  "sha_ozet_uyusmayan": [],
+  "bos_kume": 0,
+  "ayni_create_samples_k": 0,
+  "cache_n": 2720,
+  "cache_meta": {
+   "govde": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+   "sha": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+   "max_seq_length": 256,
+   "pooling": "mean",
+   "l2_normalize": true,
+   "cihaz": "cpu",
+   "thread": null
+  },
+  "kapsam": {
+   "secim_val": 0,
+   "secim_valfs": 0,
+   "secim_test": 0,
+   "cache_val": 0,
+   "cache_test": 0,
+   "cache_disi_train": 0
+  },
+  "B3": {
+   "n": 42,
+   "kos_min": 0.999999903365469,
+   "kos_ort": 0.9999999929617163,
+   "oteki_onbellekle_kos_max": 0.05131051144595952
+  }
+ },
+ "H06a": {
+  "n_dosya": 25,
+  "B2_birebir": 25,
+  "B2_uyusmayan": [],
+  "B2_esitlik_modulo_birebir": 25,
+  "B2_esitlik_kumesi": 77,
+  "B2_esitlikte_ilk_olmayan": 10,
+  "B4_alan_hatasi": [],
+  "sha_ozet_uyusmayan": [],
+  "bos_kume": 0,
+  "ayni_create_samples_k": 0,
+  "cache_n": 2720,
+  "cache_meta": {
+   "govde": "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+   "sha": "7e10e2fbd7627fd0228eb2dbdc9e9da264442bbe",
+   "max_seq_length": 256,
+   "pooling": "mean",
+   "l2_normalize": true,
+   "cihaz": "cpu",
+   "thread": 2
+  },
+  "kapsam": {
+   "secim_val": 0,
+   "secim_valfs": 0,
+   "secim_test": 0,
+   "cache_val": 0,
+   "cache_test": 0,
+   "cache_disi_train": 0
+  },
+  "B3": {
+   "n": 42,
+   "kos_min": 0.9999999030605575,
+   "kos_ort": 0.9999999844097862,
+   "oteki_onbellekle_kos_max": 0.11617050366322064
+  }
+ },
+ "H04_H06a_ortak_id": {
+  "ortak": 347,
+  "toplam": 1860,
+  "oran": 0.1866,
+  "birebir_ayni_dosya": 0
+ },
+ "cuda_baslatilmadi": true,
+ "SONUC": "GEÇTİ"
+}
