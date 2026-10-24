@@ -1,0 +1,177 @@
+{
+ "zaman": "2026-10-22T16:51:23",
+ "kart_sha256": "167f9a5fb77765b56e14cf20605445ad5df9230b8145194706d9b1b8199d2ce7",
+ "M1_gecti": true,
+ "M1": {
+  "permute": {
+   "degisen_etiket_sayisi": {
+    "offenseval_tr": 8876,
+    "tsatweets": 2989,
+    "ttc3600": 2262
+   },
+   "dosya": 150,
+   "bayt_ayni": 150,
+   "farkli": [],
+   "h07_ayni": 75,
+   "sure_sn": 92.3
+  },
+  "sabit": {
+   "degisen_etiket_sayisi": {
+    "offenseval_tr": 5518,
+    "tsatweets": 2381,
+    "ttc3600": 2259
+   },
+   "dosya": 150,
+   "bayt_ayni": 150,
+   "farkli": [],
+   "h07_ayni": 75,
+   "sure_sn": 92.6
+  }
+ },
+ "M2_gecti": false,
+ "M2": {
+  "h07_ayni": 72,
+  "r_ayni": 75,
+  "p1_ayni": 72,
+  "h07t_ayni": 72,
+  "n": 75,
+  "uyumsuz": [
+   [
+    "offenseval_tr",
+    32,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    "tsatweets",
+    16,
+    2,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    "ttc3600",
+    32,
+    2,
+    0,
+    1,
+    0,
+    0
+   ]
+  ]
+ },
+ "M3_gecti": true,
+ "M3": {
+  "n_dosya": 225,
+  "alt_havuz": 225,
+  "alt_train": 225,
+  "yinelenen": 0,
+  "kesisim_val": 0,
+  "kesisim_valfs": 0,
+  "kesisim_test": 0,
+  "sayi_dogru": 225,
+  "sha_ozet": 225,
+  "hata": []
+ },
+ "onbellek_gecti": true,
+ "onbellek": {
+  "offenseval_tr": {
+   "n": 24,
+   "eski_onbellekten": 12,
+   "yeni_hesaplanan": 12,
+   "kos_min": 0.9999998211860657,
+   "kos_ort": 0.999999982615312,
+   "eski_kopya_bitbit": 1,
+   "n_eski_kopya": 323,
+   "onbellek_n": 3085
+  },
+  "tsatweets": {
+   "n": 24,
+   "eski_onbellekten": 12,
+   "yeni_hesaplanan": 12,
+   "kos_min": 0.9999998211860657,
+   "kos_ort": 0.999999982615312,
+   "eski_kopya_bitbit": 1,
+   "n_eski_kopya": 2143,
+   "onbellek_n": 3222
+  },
+  "ttc3600": {
+   "n": 19,
+   "eski_onbellekten": 12,
+   "yeni_hesaplanan": 7,
+   "kos_min": 0.9999998807907104,
+   "kos_ort": 0.9999999843145672,
+   "eski_kopya_bitbit": 1,
+   "n_eski_kopya": 2710,
+   "onbellek_n": 2717
+  }
+ },
+ "on_denetim_gecti": true,
+ "on_denetim": {
+  "setfit_surum": "1.2.0",
+  "a_tek_ornekli_sinif": {
+   "uclu": "offe k2 s1 h07",
+   "sinif_sayim": [
+    3,
+    1
+   ],
+   "n_cift": 160,
+   "beklenen_2RN": 160,
+   "poz_sinif": [
+    69,
+    11
+   ],
+   "neg": 80,
+   "oz_cift_poz": 46,
+   "benzersiz_poz": 7,
+   "benzersiz_neg": 3,
+   "hata": null
+  },
+  "b_tsat_k4_s3": {
+   "sinif_sayim": [
+    1,
+    5,
+    6
+   ],
+   "n_cift": 480,
+   "beklenen_2RN": 480
+  },
+  "c_tek_sinif": {
+   "hata": "IndexError: list index out of range",
+   "lr": "ValueError: This solver needs samples of at least 2 classes in the data, but the data contains only one class: np.int64(0)"
+  },
+  "d_lr_eksik_sinif": {
+   "classes_": [
+    0,
+    2
+   ],
+   "predict_proba_sekil": [
+    6,
+    2
+   ],
+   "argmax_kopru_hatali_olurdu": 1,
+   "genisletilmis_argmax_sinif_kumesi": [
+    0,
+    2
+   ]
+  },
+  "e_uctan_uca_cpu": {
+   "hata": null,
+   "adim": 2,
+   "classes_": [
+    0,
+    1
+   ],
+   "predict_proba_sekil": [
+    2,
+    2
+   ],
+   "sure_sn": 5.3
+  }
+ }
+}

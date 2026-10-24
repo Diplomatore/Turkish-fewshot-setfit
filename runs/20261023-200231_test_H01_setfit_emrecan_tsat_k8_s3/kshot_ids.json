@@ -1,0 +1,32 @@
+{
+ "set": "tsatweets",
+ "k": "8",
+ "seed": 3,
+ "n": 24,
+ "ids": [
+  "tsat-negative-2532",
+  "tsat-negative-2405",
+  "tsat-negative-0948",
+  "tsat-negative-2684",
+  "tsat-negative-2420",
+  "tsat-negative-2160",
+  "tsat-negative-1227",
+  "tsat-negative-2345",
+  "tsat-notr-0404",
+  "tsat-notr-0841",
+  "tsat-notr-0418",
+  "tsat-notr-1347",
+  "tsat-notr-0609",
+  "tsat-notr-0695",
+  "tsat-notr-0914",
+  "tsat-notr-1429",
+  "tsat-positive-1145",
+  "tsat-positive-1129",
+  "tsat-positive-0730",
+  "tsat-positive-0728",
+  "tsat-positive-0263",
+  "tsat-positive-0314",
+  "tsat-positive-0181",
+  "tsat-positive-1228"
+ ]
+}

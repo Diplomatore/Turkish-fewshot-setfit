@@ -1,0 +1,32 @@
+{
+ "test_accuracy": 0.4873524451939292,
+ "test_macro_f1": 0.47750376338333544,
+ "test_f1_negative": 0.5764705882352941,
+ "test_f1_notr": 0.3008356545961003,
+ "test_f1_positive": 0.555205047318612,
+ "test_karisiklik": [
+  [
+   147,
+   113,
+   36
+  ],
+  [
+   50,
+   54,
+   39
+  ],
+  [
+   17,
+   49,
+   88
+  ]
+ ],
+ "n_test": 593,
+ "val_bitbit": 1,
+ "val_referans": "runs\\20261002-030640_H06a_setfit_emrecan_emsec_tsat_k4_s3\\metrics.json",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "val_macro_f1": 0.5020775998195354,
+ "valfs_macro_f1": 0.536682655310004,
+ "val_accuracy": 0.524451939291737,
+ "valfs_accuracy": 0.5366666666666666
+}

@@ -1,0 +1,34 @@
+{
+ "set": "tsatweets",
+ "k": 4,
+ "seed": 3,
+ "C": 3,
+ "butce": 12,
+ "kol": "h07t",
+ "yontem": "H07 + P1 tamamlama (her sınıf >= 2; durdurma yalnız satın alınmış etiketlerle)",
+ "kaynak_h07_sha256": "e40e5b61cc418b2af9d28cdd228ecf987baa55c71615bf39d01f27a7c7f0dcef",
+ "secim_gomme": "emrecan@7e10e2fb",
+ "tetik": 1,
+ "t_ayni": 0,
+ "ids": [
+  "tsat-positive-1536",
+  "tsat-notr-1203",
+  "tsat-positive-0068",
+  "tsat-negative-1231",
+  "tsat-positive-0931",
+  "tsat-positive-0072",
+  "tsat-notr-1072",
+  "tsat-positive-1539",
+  "tsat-notr-1425",
+  "tsat-notr-0259",
+  "tsat-negative-0874",
+  "tsat-positive-1288",
+  "tsat-notr-1045"
+ ],
+ "ek_ids": [
+  "tsat-negative-1231"
+ ],
+ "ek_etiket": 1,
+ "havuz_bitti_P0": 0,
+ "gercek_etiket_sayisi": 13
+}

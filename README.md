@@ -214,5 +214,5 @@ Makale henüz yayımlanmadı; künye kabulde eklenecek. Şimdilik `CITATION.cff`
 İletişim: Kürşat Küçükay (sorumlu yazar) — 250801012@ostimteknik.edu.tr
 
 ---
-<sub>Depo içeriği: 4692 dosya, 12.8 MB. Dışa aktarım `scripts/repo_disa_aktar.py`
+<sub>Depo içeriği: 7313 dosya, 20.0 MB. Dışa aktarım `scripts/repo_disa_aktar.py`
 (yazarların çalışma alanında) ile beyaz liste tabanlı üretildi ve veri metni sızıntısı için tarandı.</sub>

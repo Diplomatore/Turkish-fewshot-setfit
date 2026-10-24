@@ -38,6 +38,10 @@ maddesi 5). Her tur bir satırdır; silinmez, üstü çizilmez.
 | 2026-10-01 | K3 duman: BERTurk FT adımı AMP ile 1.41 s, fp32 0.39 s | GTX 1650 (TU117, tensör çekirdeği yok) fp16 yolu yavaş | 4×256 mikro-kıyas (13 adım, ısınma 3) | donanım | AMP varsayılanı KAPALI (görev notundaki "fp16/AMP" talimatından sapma, ölçümle gerekçeli); ayrıca setfit 1.2.0'da `use_amp` bayrağı etkisiz (Accelerator bayraktan önce kuruluyor: AMP açık/kapalı SetFit koşumları 16 hane aynı metrik) | yok |
 | 2026-10-01 | K3 duman: SetFitModel.from_pretrained(revision=sha) çevrimdışı önbellekte "dosya yok" | setfit revision'ı SentenceTransformer gövdesine iletmiyor → `main` ref aranıyor | traceback (setfit/modeling.py:751) | kütüphane davranışı | köprü pinli sha'nın yerel anlık görüntü yolunu (`snapshot_download(..., local_files_only=True)`) verir | yok |
 | 2026-10-01 | Kapı B full FT batch 32 fp32 VRAM taşması (4162 MB) | aktivasyon belleği | taşma bekçisi | batch 32 × ≤175 token fp32 | gradyan biriktirme 2×16 (etkin batch 32, matematik aynı; `--grad-birikim 2`) | yok |
+| 2026-10-23 | e3-H07-test-v2 ilk koşum rc=0xC000013A, 0/103 | oturum kapanışı | süreç/log incelemesi | Claude Code oturumu yeniden başlatıldı; ayrık süreçler oturum kapanışından kurtulmuyor | aynı 103 satır e3-H07-test-v3 olarak yeniden; kuyruk koşarken oturum kapatılmaz | 20261023-182235_test_H07R_…_tsat_k32_s1 (rc=96) |
+| 2026-10-24 | e3-H07-test-v3 aşama 3: 6 İHLAL (H01 hücre ort ≠ val referans ort) | kısmi-seed artefaktı (bölünmüş kuyruk, kart M8) | koşum bazında `==`: 162/162 eşit | kuyruk bölünmesi | yok (eşik değişmedi); sonuclar/teshis-e3-H07-test-v3-asama3.md | yok |
+| 2026-10-24 | e3-H07-val-v2 aşama-3 kapı raporu yoktu; yeniden değerlendirme 1 İHLAL (H07 offe k32 yön/teşhis 0.568 < 0.588) | seçim/etiket eşleme hatası | OFF kesinliği 0.48–0.78 (ters eşlemede < önsel 0.20); bileşim | doğal önsel × dengeli valfs çöküşü (13/23 koşum) | yok, eşik değişmedi; tahlil-e3-H07.md §9-D1 | yok |
+| 2026-10-24 | İNCELE: TTC H07−R +9.91 > +7 (K2 eşiği) | R kolu tesisatı/sızıntı/YK/test artefaktı | tahlil-e3-H07.md §9-D2 (hepsi reddedildi) | R kontrol kolu köke −15.8 (temel çizgi patolojisi) | karar etkisi yok; makalede tek başına yazılmaz | yok |
 
 ## Bütçe sayacı
 - Toplam GPU/CPU saati: 
@@ -389,3 +393,15 @@ Tur sayacı: tur 1 = H01, H02, H03 (3 kart); tur 2 = H04 sırada. Üst sınır 8
 | 2026-10-22 | E1 çevrimdışı duman GEÇTİ | ağ denemesi 0; valfs bit-bit = 0.5192307692307692 (`sonuclar/e1_cevrimdisi/SONUC.md`) |
 | 2026-10-22 | H06a-K5S kartı damgalandı | sha aa191464…; koşum 0 |
 | 2026-10-22 | H07 kartı damgalandı | sha 167f9a5f…; koşum 0; şef: H01 test kipi onaylı (E3 kapsamı), yerel donanım |
+| 2026-10-22 18:42 | ARIZA: k5s-test-H06a-offe-tsat 46/50'de durdu | offe k16 s4 rc=98 (900 sn, değerlendirme fazı); neden: eşzamanlı yabancı GPU işi (pid 20140, kullanıcı projesi); kod hatası değil; kalan 4 satır v2 kuyruğunda |
+| 2026-10-23 02:20 | E2 H06a-K5S tahlili | Δ +0,97 (GA −0,61..+2,61; p₂ 0,62) ayırt edilemedi; OffE k=2 çöküş onarımı +16,1; kart 17/19 |
+| 2026-10-23 02:15 | ARIZA: e3-H07-val aşama-2 kapısı | dejenere tek-sınıf koşumların valfs=1/3 eşitliği (kart muafiyeti); 2 kural → h07_muafiyet_kontrol.py; v2 kuyruğu |
+| 2026-10-23 04:50 | H07 val kararı | K1 −11,03 ÖLDÜR; K2 (H07−R, eşit etiket bütçesi) +3,51 p=0,063 ÖLDÜR; test/TTC sürer |
+
+## Arıza (2026-10-23 ~18:24) — e3-H07-test-v2 oturum kapanışında öldü
+- Belirti: ilk koşum eğitimin %59'unda rc=0xC000013A; kosum sarmalayıcısı ve zincir süreci de öldü; 0/103 tamamlandı.
+- Teşhis: Claude Code oturumu kuyruk başlatıldıktan ~2 dk sonra yeniden başlatıldı; ayrık (DETACHED) süreçler oturum kapanışından kurtulmuyor. Kod/veri hatası değil.
+- Önlem: yarım koşum rc=96 damgalı (leaderboard dışı); aynı 103 satır `e3-H07-test-v3` olarak 18:26'da yeniden başlatıldı. Kuyruk koşarken oturum kapatılmayacak.
+
+## TARİHLİ NOT — 2026-10-23 18:40: S5 test tablo betikleri filtresi
+- `k5_test_tablo.py` 874b4b5a… → 1677e57b…; `k5_test_yk_kshot.py` c173a052… → 30c6324f…. Keşifsel E2/E3 test koşumları K5 ana tablosundan açıkça adla dışlanır. Önce/sonra: tüm sayısal çıktılar bit-bit aynı (yalnız betik sha alanı değişti). Arşiv: `sonuclar/_arsiv/s5-oncesi/`.

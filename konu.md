@@ -146,3 +146,8 @@ ana yöntemi, ana tabloyu ya da tezi değiştirmek için kullanılmaz.
 - **E3 — Etiketsiz soğuk başlangıç (kart `hipotezler/H07.md`):** seçim etiket kullanmadan yapılır, yalnız seçilen k·C örnek etiketlenir; etiket bütçesi gerçekten k·C. Önce val (OffE+TSAT), sonra test; TTC test kipi.
 - **İsteğe bağlı E4 — 10 seed duyarlılık:** yalnız bütçe kalırsa; ön-kayıtlı n=5 ana analiz kalır, 10 seed duyarlılık olarak eklenir (isteğe bağlı durdurma değildir).
 - Kod depo hazırlığı (GitHub, MIT, önce gizli) bu deneylerle paralel yürür; veri yeniden dağıtılmaz.
+
+## TARİHLİ EK — 2026-10-22 ~17:30 (kullanıcı kararı; ölçülmüş süreler kart tahminlerinin ≈1,7 katı)
+- Keşifsel bütçe **20 → 24 sa** (toplam 71 → **75 sa**). E3 (H07) M7 bütçe tavanı **10/11 → 16 sa**; kartın kırpma sırası UYGULANMAZ (tüm satırlar koşulur).
+  E2 (H06a-K5S) tavanı ölçülmüş ≈7,4 sa'e göre **9 sa**. Tüm koşumlar yerel GTX 1650 (bit-bit şartları korunur). Kart üst kısımları değiştirilmez; bu ek bütçe maddelerinin yerine geçer.
+- Görülme durumu: bu karar anında hiçbir E2/E3 test ya da H07 val metriği okunmadı (E2 OffE/TSAT kuyruğu koşuyor, sonuçları okunmadı).

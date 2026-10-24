@@ -1,0 +1,661 @@
+{
+ "_aciklama": "ÖN-KAYIT (kart hipotezler/H07.md sha256 167f9a5fb77765b5…, 'Beklenti dosyası taslağı'; E3, K5 sonrası keşifsel). Kuyruk başlatılmadan ÖNCE yazıldı; koşum sonrası değiştirilmez. Metrik valfs_macro_f1, yön max. farkli_seedler_farkli: kartta egitilemedi=1 (sabit tahminci) koşumlar muaftır; beklenti_kontrol.py muafiyet desteklemez → A0 bileşiminden (kshot/_ozet.json) DOĞRULANDI: hiçbir aşamada bir hücrenin TÜM seed'leri sabit tahminci değil, kollar_farkli için de aynı (sabit tahminciler yalnız offe k2 s0/k8 s1 [H07], offe k2 s1–2/k4 s1–2 [R]); yine de bu kurallardan biri yalnız sabit tahminci eşitliği yüzünden İHLAL verirse teşhis = meşru (kart). Kartın dizgi eşitlikleri bayraklara çevrildi: secim_gomme = emrecan@7e10e2fb → secim_gomme_dogru (R: gömme yok), metrik_sinif_listesi = C → metrik_sinif_tam, kshot sha = _ozet.json → secim_sha_ozet_ayni. 'kshot_ayni_H01 = 0 en az bir k ≥ 4 hücresinde' koşumdan ÖNCE seçim dosyalarından doğrulandı (40/40; sonuclar/h07_bilesim.md). M7 bütçe: kümülatif E3 > 10 sa → kırpma sırası (1) H07T test+TTC, (2) R TTC k=8, (3) R TTC k=4; > 11 sa → DUR. Öngörü (ölçülmüş yerel sürelerle): {\"A0_A1_sa\": 0.15, \"e3-H07-val_sa\": 2.68, \"e3-H07-test_sa\": 4.2, \"e3-H07-ttc_sa\": 7.95, \"toplam_sa\": 14.98, \"kirpilabilir_sa\": {\"1\": 0.73, \"2\": 0.8, \"3\": 0.43}, \"kirpma_sonrasi_sa\": 13.03, \"tavan_sa\": 10.0, \"dur_sa\": 11.0, \"kaynak\": \"ölçülmüş yerel süreler (.done sure_sn): val = H01 hücre ortalaması; OffE/TSAT test = test_H04 hücre ortalaması; TTC = test_H04 TTC hücre ortalaması; sabit tahminci 25 sn; H07T × n/(k·C)\"} A1 = aşama 1 (GPU E2 ile paylaşımlı olduğundan foreground yerine kuyrukta; ilk foreground deneme e3-H07-a1 kontrol satırı E2 kuyruğuyla eşzamanlı GPU kullanımında 5 dk sınırına takıldı, rc=98, metrik yok): duman H07 TSAT k2 s0 (P0 sütun genişletmesi), duman R OffE k2 s1 (sabit tahminci), M4 kontrol OffE k8 s0 (metrik_ayni_ref/metrik4_ayni_ref/tahmin_ayni_ref/kshot_ayni_ref = 1). A2: aşama 2 = k∈{2,8} × s0–1 (H07, R, tetiklenen H07T; otomatik kapı), aşama 3 = kalan (son aşama → şef elle `beklenti_kontrol.py --kok WS --kuyruk e3-H07-val --asama 3`; karar `scripts/k4_karar.py --kart H07 ...`). Tavan/yön kuralları H01'in ölçülmüş 5-seed hücre ortalamalarından mutlak sınırlara çevrildi, yalnız aşama 3 ve 5 seed'lik hücreler. | ŞEF EKİ 2026-10-23 02:30 (koşumdan önce, bu kuyruk için hiçbir koşum yokken; val kuyruğu için kalan satırlar): farkli_seedler_farkli ve kollar_farkli kuralları ÇIKARILDI — kartın (H07.md) önceden tanımlı sabit-tahminci/dejenere muafiyeti beklenti_kontrol.py'de desteklenmiyor; yerine scripts/h07_muafiyet_kontrol.py koşar (eşitlik yalnız dejenere koşumlar arasında + seed başına farklı kshot). Teşhis: sonuclar/teshis-e3-H07-val-asama2.md. Diğer tüm kurallar aynen.",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "_butce": {
+  "A0_A1_sa": 0.15,
+  "e3-H07-val_sa": 2.68,
+  "e3-H07-test_sa": 4.2,
+  "e3-H07-ttc_sa": 7.95,
+  "toplam_sa": 14.98,
+  "kirpilabilir_sa": {
+   "1": 0.73,
+   "2": 0.8,
+   "3": 0.43
+  },
+  "kirpma_sonrasi_sa": 13.03,
+  "tavan_sa": 10.0,
+  "dur_sa": 11.0,
+  "kaynak": "ölçülmüş yerel süreler (.done sure_sn): val = H01 hücre ortalaması; OffE/TSAT test = test_H04 hücre ortalaması; TTC = test_H04 TTC hücre ortalaması; sabit tahminci 25 sn; H07T × n/(k·C)"
+ },
+ "asama": {
+  "1": {
+   "aciklama": "aşama 1: 3 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    },
+    {
+     "tur": "aralik",
+     "varyant": "duman_H07_setfit_emrecan_etksiz_tsat_k2",
+     "alt": 0.0,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı gereği [0,1] (duman kısaltılmış; kontrol satırının kesin eşitliği bayraklarla)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "duman_H07R_setfit_emrecan_etkrast_offe_k2",
+     "alt": 0.0,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı gereği [0,1] (duman kısaltılmış; kontrol satırının kesin eşitliği bayraklarla)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "kontrol_H07_tabakali_offe_k8",
+     "alt": 0.0,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı gereği [0,1] (duman kısaltılmış; kontrol satırının kesin eşitliği bayraklarla)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli_etiketsiz",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "etiket_kor_test",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_sinif_tam",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_dogru",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "valfs_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0,
+     "ust": 900
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_ayni_ref",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik4_ayni_ref",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tahmin_ayni_ref",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_ayni_ref",
+     "alt": 1,
+     "ust": 1
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "aşama 2: 21 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 21
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k2",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_offe_k2",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07T_setfit_emrecan_etksiz_tamam_offe_k2",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k8",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_offe_k8",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k2",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_tsat_k2",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07T_setfit_emrecan_etksiz_tamam_tsat_k2",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k8",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_tsat_k8",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07T_setfit_emrecan_etksiz_tamam_offe_k8",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli_etiketsiz",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "etiket_kor_test",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_sinif_tam",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_dogru",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "valfs_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0,
+     "ust": 900
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "aşama 3: 91 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 5
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k4",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_offe_k4",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k16",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_offe_k16",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k32",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_offe_k32",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k4",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_tsat_k4",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k16",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_tsat_k16",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k32",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_tsat_k32",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07T_setfit_emrecan_etksiz_tamam_offe_k4",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07T_setfit_emrecan_etksiz_tamam_tsat_k4",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k2",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_offe_k2",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07T_setfit_emrecan_etksiz_tamam_offe_k2",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k8",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_offe_k8",
+     "alt": 0.333,
+     "ust": 0.8,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm k için bu alt sınır (H01'in k≥4 alt sınırı 0.443 kullanılmaz); altı = anti-öğrenme. üst: OffensEval-TR tam-veri SOTA makro-F1 0.8258 (Zampieri 2020 Tab.11), BERTurk 0.823 (Mukayese Tab.8) → k-shot ≥0.80 sızıntı şüphesi (literatur-cipa §5; kart 'SOTA tavanı' KIRMIZI)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k2",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_tsat_k2",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k8",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07R_setfit_emrecan_etkrast_tsat_k8",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07T_setfit_emrecan_etksiz_tamam_tsat_k2",
+     "alt": 0.167,
+     "ust": 0.7,
+     "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik sınıf meşru). üst: kart 'SOTA tavanı' TSAT ≥ 0.70 → KIRMIZI (H01–H06a beklentileriyle aynı çıpa)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli_etiketsiz",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "etiket_kor_test",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_sinif_tam",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_dogru",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "valfs_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0,
+     "ust": 900
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k4",
+     "alt": 0.0,
+     "ust": 0.6755948984346815,
+     "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 offe k=4 5-seed ort 0.575595 + 0.10 (runs 20261001-182101_H01_setfit_emrecan_offe_k4_s0, 20261001-183247_H01_setfit_emrecan_offe_k4_s1, 20261001-184552_H01_setfit_emrecan_offe_k4_s2, 20261001-190123_H01_setfit_emrecan_offe_k4_s3, 20261001-191625_H01_setfit_emrecan_offe_k4_s4). Uyarı/teşhis, karar k4_karar.py'de."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k16",
+     "alt": 0.0,
+     "ust": 0.7408366875967055,
+     "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 offe k=16 5-seed ort 0.640837 + 0.10 (runs 20261001-182244_H01_setfit_emrecan_offe_k16_s0, 20261001-183423_H01_setfit_emrecan_offe_k16_s1, 20261001-184936_H01_setfit_emrecan_offe_k16_s2, 20261001-190508_H01_setfit_emrecan_offe_k16_s3, 20261001-192032_H01_setfit_emrecan_offe_k16_s4). Uyarı/teşhis, karar k4_karar.py'de."
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k16",
+     "referans": "H07R_setfit_emrecan_etkrast_offe_k16",
+     "en_cok": 0.15,
+     "kaynak": "kart K2 hücre tavanı H07 − R > +0.15 yalnız k ≥ 8 → İNCELE (Pecher ACSESS 1-shot metin +7 puan; k ≤ 4'te açıklama denetimi — tahlilcide)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k32",
+     "alt": 0.0,
+     "ust": 0.8083360916842813,
+     "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 offe k=32 5-seed ort 0.708336 + 0.10 (runs 20261001-182618_H01_setfit_emrecan_offe_k32_s0, 20261001-183751_H01_setfit_emrecan_offe_k32_s1, 20261001-185321_H01_setfit_emrecan_offe_k32_s2, 20261001-190838_H01_setfit_emrecan_offe_k32_s3, 20261001-192423_H01_setfit_emrecan_offe_k32_s4). Uyarı/teşhis, karar k4_karar.py'de."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k32",
+     "alt": 0.5883360916842814,
+     "ust": 1.0,
+     "kaynak": "kart yön/teşhis (k=32): H07 − H01 ≥ −0.12; daha büyük düşüş seçim/etiket eşleme hatası olabilir → İHLAL = teşhis, ÖLDÜR değil. H01 offe k=32 5-seed ort 0.708336 − 0.12"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H07_setfit_emrecan_etksiz_offe_k32",
+     "referans": "H07R_setfit_emrecan_etkrast_offe_k32",
+     "en_cok": 0.15,
+     "kaynak": "kart K2 hücre tavanı H07 − R > +0.15 yalnız k ≥ 8 → İNCELE (Pecher ACSESS 1-shot metin +7 puan; k ≤ 4'te açıklama denetimi — tahlilcide)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k4",
+     "alt": 0.0,
+     "ust": 0.5732642174691208,
+     "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 tsat k=4 5-seed ort 0.473264 + 0.10 (runs 20261001-182206_H01_setfit_emrecan_tsat_k4_s0, 20261001-183350_H01_setfit_emrecan_tsat_k4_s1, 20261001-184643_H01_setfit_emrecan_tsat_k4_s2, 20261001-190221_H01_setfit_emrecan_tsat_k4_s3, 20261001-191726_H01_setfit_emrecan_tsat_k4_s4). Uyarı/teşhis, karar k4_karar.py'de."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k16",
+     "alt": 0.0,
+     "ust": 0.6559404276525463,
+     "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 tsat k=16 5-seed ort 0.555940 + 0.10 (runs 20261001-182443_H01_setfit_emrecan_tsat_k16_s0, 20261001-183621_H01_setfit_emrecan_tsat_k16_s1, 20261001-185145_H01_setfit_emrecan_tsat_k16_s2, 20261001-190708_H01_setfit_emrecan_tsat_k16_s3, 20261001-192253_H01_setfit_emrecan_tsat_k16_s4). Uyarı/teşhis, karar k4_karar.py'de."
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k16",
+     "referans": "H07R_setfit_emrecan_etkrast_tsat_k16",
+     "en_cok": 0.15,
+     "kaynak": "kart K2 hücre tavanı H07 − R > +0.15 yalnız k ≥ 8 → İNCELE (Pecher ACSESS 1-shot metin +7 puan; k ≤ 4'te açıklama denetimi — tahlilcide)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k32",
+     "alt": 0.0,
+     "ust": 0.6835472404581884,
+     "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 tsat k=32 5-seed ort 0.583547 + 0.10 (runs 20261001-182943_H01_setfit_emrecan_tsat_k32_s0, 20261001-184143_H01_setfit_emrecan_tsat_k32_s1, 20261001-185659_H01_setfit_emrecan_tsat_k32_s2, 20261001-191233_H01_setfit_emrecan_tsat_k32_s3, 20261001-192820_H01_setfit_emrecan_tsat_k32_s4). Uyarı/teşhis, karar k4_karar.py'de."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k32",
+     "alt": 0.4635472404581884,
+     "ust": 1.0,
+     "kaynak": "kart yön/teşhis (k=32): H07 − H01 ≥ −0.12; daha büyük düşüş seçim/etiket eşleme hatası olabilir → İHLAL = teşhis, ÖLDÜR değil. H01 tsat k=32 5-seed ort 0.583547 − 0.12"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H07_setfit_emrecan_etksiz_tsat_k32",
+     "referans": "H07R_setfit_emrecan_etkrast_tsat_k32",
+     "en_cok": 0.15,
+     "kaynak": "kart K2 hücre tavanı H07 − R > +0.15 yalnız k ≥ 8 → İNCELE (Pecher ACSESS 1-shot metin +7 puan; k ≤ 4'te açıklama denetimi — tahlilcide)"
+    }
+   ]
+  }
+ }
+}

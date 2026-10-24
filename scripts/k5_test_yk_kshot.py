@@ -55,7 +55,7 @@ def main():
         kos = {}
         for d in sorted((WS / "runs").iterdir()):
             m = AD_RE.match(d.name)
-            if not m or m["set"] != kisa:
+            if not m or m["set"] != kisa or m["var"] not in YONT:  # keşifsel E2/E3 varyantları (2026-10-22 eki) dışarıda
                 continue
             y = YONT[m["var"]]
             ks = set(json.load(open(d / "kshot_ids.json", encoding="utf-8"))["ids"])

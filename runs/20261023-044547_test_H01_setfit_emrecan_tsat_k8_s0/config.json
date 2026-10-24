@@ -1,0 +1,39 @@
+{
+  "run_id": "20261023-044547_test_H01_setfit_emrecan_tsat_k8_s0",
+  "varyant": "test_H01_setfit_emrecan_tsat_k8",
+  "seed": "0",
+  "etiket": "H07 A3 TEST — H01 (ebeveyn) test kipi: yeniden eğitim + val bit-bit (ref 20261001-181633_H01_setfit_emrecan_tsat_k8_s0) + test — tsatweets k=8",
+  "ebeveyn": "20261001-181633_H01_setfit_emrecan_tsat_k8_s0",
+  "hipotez": "H07",
+  "kuyruk": "e3-H07-test",
+  "asama": 2,
+  "kural": {
+    "nan_kes": true,
+    "sabit_sn": 900,
+    "ilerleme_zorunlu_sn": 900
+  },
+  "komut": [
+    "python",
+    "varyantlar/H01_setfit_emrecan/varyant_kos.py",
+    "--yontem",
+    "setfit",
+    "--model",
+    "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+    "--set",
+    "tsatweets",
+    "--k",
+    "8",
+    "--max-len",
+    "256",
+    "--seed",
+    "0",
+    "--out",
+    "runs\\20261023-044547_test_H01_setfit_emrecan_tsat_k8_s0/metrics.json",
+    "--k5-test",
+    "--val-referans",
+    "runs\\20261001-181633_H01_setfit_emrecan_tsat_k8_s0\\metrics.json"
+  ],
+  "cwd": "",
+  "baslangic": "2026-10-23T04:45:50",
+  "makine": "<makine>"
+}

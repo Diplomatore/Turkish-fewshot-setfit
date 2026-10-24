@@ -1,0 +1,4040 @@
+{
+ "uretildi": "scripts/e3_h07_test_analiz.py",
+ "betik_sha256": "e90278cacdd6a5ff8a31712ecaaf087834237d39a421a912ced9f7174e3c833c",
+ "kart": "hipotezler/H07.md",
+ "kart_sha256_analiz_aninda": "4ae3c2d7f7b2dec9627e6e3bfac2cee06438739e57c3ea53f48116e3a003592d",
+ "girdi_sha256": {
+  "yakin_kopya_idleri.json": "7e97b82eb22ae1873aa2c29a8914550e0851db965ce1095f88b01150c3405708",
+  "karar-H01.md": "9e9e586177bed74b17c35c7fbe15269b8fb1ce65aa5fa7d45a4cada616a8a47b",
+  "karar-H07.md": "3c68426ad82ce31518e9639591366d16fe81e9af5f113fb791330f451efa216b",
+  "karar-H07-K2.md": "a3c0ccdbe2acfb64f13ca95a38262d757dd3539cf555579fa45ac6851249d2a8",
+  "kshot/_ozet.json": "53aa655820c8958815a4796bff5571a920fdabf3e9ca61a773f74cc5ea520186",
+  "kshot/_kontrol.json": "1592f5b6a8ef266e4e6fbae0f8b25705ac8c04ff30b84bac844e7808780fdaaa"
+ },
+ "not_": "KARAR YOK (A2 kararları karar-H07*.md'de, değişmez). Ana sistem H04 (konu.md TARİHLİ EK 2026-10-22). Tüm test/TTC sayıları keşifsel/tanımlayıcı.",
+ "denetim": {
+  "S0": {
+   "kosum": {
+    "H01": 50,
+    "H07": 75,
+    "R": 65,
+    "H07T": 17,
+    "EB": 75,
+    "H04": 75,
+    "H06a": 75
+   },
+   "e3_offe_tsat": 162,
+   "e3_ttc": 45,
+   "tetik_h07t": 17,
+   "tetik_kapsam_A3_A4": 17,
+   "dislanan_rc_degil_0": [
+    {
+     "kosum": "20261022-182743_test_H06a_setfit_emrecan_emsec_offe_k16_s4",
+     "kol": "H06a",
+     "rc": 98,
+     "metrics_var": false
+    },
+    {
+     "kosum": "20261023-060905_test_H07R_setfit_emrecan_etkrast_tsat_k32_s1",
+     "kol": "R",
+     "rc": 96,
+     "metrics_var": false
+    },
+    {
+     "kosum": "20261023-182235_test_H07R_setfit_emrecan_etkrast_tsat_k32_s1",
+     "kol": "R",
+     "rc": 96,
+     "metrics_var": false
+    }
+   ]
+  },
+  "M5": {
+   "offe_tsat": "162/162 val_bitbit=1; val/valfs makro-F1 + doğruluk test == referans == kendi (==); referans A2/K4 (karar-H01.md / karar-H07.md), tekil; H07/R/H07T seçim sha == ref == _ozet, kshot_ids == ref"
+  },
+  "TTC_gecerlilik": "45/45 secim_sha == _ozet == dosya; val == valfs; kisaltilmis=0",
+  "kart": {
+   "tam_sha": "4ae3c2d7f7b2dec9627e6e3bfac2cee06438739e57c3ea53f48116e3a003592d",
+   "A0_sha": "167f9a5fb77765b56e14cf20605445ad5df9230b8145194706d9b1b8199d2ce7",
+   "onek_sha": "8fde4eabf5a8d6627cc691a64e3adcd029a5690e44057663ab8413f1287a1803",
+   "onek_ayni": true
+  },
+  "M1_M3": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "onbellek": true,
+   "on_denetim": true,
+   "zaman": "2026-10-22T17:03:25",
+   "M1_permute_bayt_ayni": 150,
+   "M1_sabit_bayt_ayni": 150
+  },
+  "M4": {
+   "20261023-015659_kontrol_H07_tabakali_offe_k8_s0": {
+    "ref": "20261001-181515_H01_setfit_emrecan_offe_k8_s0",
+    "ref_test": null,
+    "bayraklar": {
+     "metrik_ayni_ref": 1,
+     "metrik4_ayni_ref": 1,
+     "tahmin_ayni_ref": 1,
+     "kshot_ayni_ref": 1
+    }
+   },
+   "20261023-213011_kontrol_H07_tabakali_mmpnet_ttc_k2_s0": {
+    "ref": "20261002-033750_baseline_setfit_mmpnet_ttc_k2_s0",
+    "ref_test": "20261003-105133_test_baseline_setfit_mmpnet_ttc_k2_s0",
+    "bayraklar": {
+     "metrik_ayni_ref": 1,
+     "metrik4_ayni_ref": 1,
+     "tahmin_ayni_ref": 1,
+     "kshot_ayni_ref": 1,
+     "tahmin_testte_ayni_ref": 1
+    }
+   }
+  },
+  "M6": "207/207 gpu_tasma=0 (E3 test/TTC koşumları)",
+  "M7": {
+   "e3_toplam_sa": 14.869611,
+   "kosum_klasoru": 326,
+   "tavan_gecerli_sa": 16.0,
+   "kart_tavani_sa": 10.0,
+   "not_": "tavan 10/11 → 16 sa, kırpma sırası uygulanmaz: konu.md TARİHLİ EK 2026-10-22 ~17:30"
+  },
+  "sizinti": "432 koşumun k-shot id'leri ⊂ train; val/val_fewshot/test kesişimi 0",
+  "T": {
+   "test_yeniden_hesap": "432/432 ==",
+   "ykc_n": {
+    "offe": 3504,
+    "tsat": 577,
+    "ttc": 302
+   },
+   "ttc_val_ykc_n": 303
+  },
+  "K4_yeniden": {
+   "K1_delta": -0.110255,
+   "K1_p": 1.0,
+   "K2_delta": 0.035068,
+   "K2_p": 0.063158,
+   "not_": "karar-H07.md (−0.1103, p=1) ve karar-H07-K2.md (+0.0351, p=0.06316) ile aynı; kararlar değişmez"
+  }
+ },
+ "madde1_A2_val": {
+  "K1": {
+   "n": 50,
+   "delta": -0.110255,
+   "medyan": -0.083402,
+   "hl": -0.107021,
+   "d_pos": 9,
+   "d_neg": 41,
+   "d_sifir": 0,
+   "W": 88.0,
+   "p_tek": 1.0,
+   "W_iki": 88.0,
+   "p_iki": 0.0,
+   "ga95": [
+    -0.134104,
+    -0.085878
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.170003,
+     "medyan": -0.191889,
+     "hl": -0.171073,
+     "d_pos": 2,
+     "d_neg": 23,
+     "d_sifir": 0,
+     "W": 4.0,
+     "p_tek": 1.0,
+     "W_iki": 4.0,
+     "p_iki": 0.0,
+     "ga95": [
+      -0.211992,
+      -0.127691
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.050506,
+     "medyan": -0.048851,
+     "hl": -0.04693,
+     "d_pos": 7,
+     "d_neg": 18,
+     "d_sifir": 0,
+     "W": 56.0,
+     "p_tek": 0.998608,
+     "W_iki": 56.0,
+     "p_iki": 0.003088,
+     "ga95": [
+      -0.072143,
+      -0.028049
+     ]
+    }
+   },
+   "p_tek_holm": 1.0
+  },
+  "K2": {
+   "n": 50,
+   "delta": 0.035068,
+   "medyan": 0.0,
+   "hl": 0.017273,
+   "d_pos": 24,
+   "d_neg": 20,
+   "d_sifir": 6,
+   "W": 626.0,
+   "p_tek": 0.063158,
+   "W_iki": 364.0,
+   "p_iki": 0.126315,
+   "ga95": [
+    0.007369,
+    0.064518
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": 0.071625,
+     "medyan": 0.030529,
+     "hl": 0.064635,
+     "d_pos": 14,
+     "d_neg": 5,
+     "d_sifir": 6,
+     "W": 152.0,
+     "p_tek": 0.010901,
+     "W_iki": 38.0,
+     "p_iki": 0.021802,
+     "ga95": [
+      0.019824,
+      0.124281
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.001489,
+     "medyan": -0.014159,
+     "hl": -0.006269,
+     "d_pos": 10,
+     "d_neg": 15,
+     "d_sifir": 0,
+     "W": 139.0,
+     "p_tek": 0.737544,
+     "W_iki": 139.0,
+     "p_iki": 0.542404,
+     "ga95": [
+      -0.021835,
+      0.023496
+     ]
+    }
+   },
+   "p_tek_holm": 0.126315
+  },
+  "R_H01": {
+   "n": 50,
+   "delta": -0.145323,
+   "medyan": -0.128775,
+   "hl": -0.143691,
+   "d_pos": 5,
+   "d_neg": 45,
+   "d_sifir": 0,
+   "W": 50.0,
+   "p_tek": 1.0,
+   "W_iki": 50.0,
+   "p_iki": 0.0,
+   "ga95": [
+    -0.166169,
+    -0.122928
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.241627,
+     "medyan": -0.251407,
+     "hl": -0.250955,
+     "d_pos": 1,
+     "d_neg": 24,
+     "d_sifir": 0,
+     "W": 1.0,
+     "p_tek": 1.0,
+     "W_iki": 1.0,
+     "p_iki": 0.0,
+     "ga95": [
+      -0.276736,
+      -0.201481
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.049018,
+     "medyan": -0.035975,
+     "hl": -0.041661,
+     "d_pos": 4,
+     "d_neg": 21,
+     "d_sifir": 0,
+     "W": 35.0,
+     "p_tek": 0.999892,
+     "W_iki": 35.0,
+     "p_iki": 0.00025,
+     "ga95": [
+      -0.069566,
+      -0.028863
+     ]
+    }
+   }
+  },
+  "K1_tamval": {
+   "n": 50,
+   "delta": -0.02184,
+   "medyan": -0.020297,
+   "hl": -0.018121,
+   "d_pos": 19,
+   "d_neg": 31,
+   "d_sifir": 0,
+   "W": 454.0,
+   "p_tek": 0.962219,
+   "W_iki": 454.0,
+   "p_iki": 0.077196,
+   "ga95": [
+    -0.038266,
+    -0.004936
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.024589,
+     "medyan": -0.023334,
+     "hl": -0.022235,
+     "d_pos": 9,
+     "d_neg": 16,
+     "d_sifir": 0,
+     "W": 105.0,
+     "p_tek": 0.940033,
+     "W_iki": 105.0,
+     "p_iki": 0.126648,
+     "ga95": [
+      -0.047768,
+      -0.000189
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.019091,
+     "medyan": -0.015859,
+     "hl": -0.010974,
+     "d_pos": 10,
+     "d_neg": 15,
+     "d_sifir": 0,
+     "W": 127.0,
+     "p_tek": 0.830606,
+     "W_iki": 127.0,
+     "p_iki": 0.35252,
+     "ga95": [
+      -0.042397,
+      0.003722
+     ]
+    }
+   }
+  },
+  "K2_tamval": {
+   "n": 50,
+   "delta": 0.016196,
+   "medyan": 0.003369,
+   "hl": 0.010786,
+   "d_pos": 30,
+   "d_neg": 19,
+   "d_sifir": 1,
+   "W": 756.0,
+   "p_tek": 0.076727,
+   "W_iki": 469.0,
+   "p_iki": 0.153454,
+   "ga95": [
+    -0.003518,
+    0.036048
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": 0.031708,
+     "medyan": 0.010568,
+     "hl": 0.01966,
+     "d_pos": 18,
+     "d_neg": 6,
+     "d_sifir": 1,
+     "W": 225.0,
+     "p_tek": 0.016062,
+     "W_iki": 75.0,
+     "p_iki": 0.032125,
+     "ga95": [
+      0.000801,
+      0.062262
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": 0.000683,
+     "medyan": -0.00328,
+     "hl": -0.000516,
+     "d_pos": 12,
+     "d_neg": 13,
+     "d_sifir": 0,
+     "W": 160.0,
+     "p_tek": 0.531599,
+     "W_iki": 160.0,
+     "p_iki": 0.957845,
+     "ga95": [
+      -0.022249,
+      0.024559
+     ]
+    }
+   }
+  },
+  "R_H01_tamval": {
+   "n": 50,
+   "delta": -0.038036,
+   "medyan": -0.045585,
+   "hl": -0.034571,
+   "d_pos": 18,
+   "d_neg": 32,
+   "d_sifir": 0,
+   "W": 307.0,
+   "p_tek": 0.999468,
+   "W_iki": 307.0,
+   "p_iki": 0.001105,
+   "ga95": [
+    -0.054634,
+    -0.020717
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.056297,
+     "medyan": -0.066168,
+     "hl": -0.060492,
+     "d_pos": 6,
+     "d_neg": 19,
+     "d_sifir": 0,
+     "W": 57.0,
+     "p_tek": 0.998456,
+     "W_iki": 57.0,
+     "p_iki": 0.003419,
+     "ga95": [
+      -0.085106,
+      -0.025644
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.019774,
+     "medyan": -0.004126,
+     "hl": -0.014945,
+     "d_pos": 12,
+     "d_neg": 13,
+     "d_sifir": 0,
+     "W": 121.0,
+     "p_tek": 0.868262,
+     "W_iki": 121.0,
+     "p_iki": 0.275184,
+     "ga95": [
+      -0.03677,
+      -0.002979
+     ]
+    }
+   }
+  },
+  "H07T_H01_plan_disi": {
+   "n": 50,
+   "delta": -0.101793,
+   "medyan": -0.077639,
+   "hl": -0.096979,
+   "d_pos": 9,
+   "d_neg": 41,
+   "d_sifir": 0,
+   "W": 123.0,
+   "p_tek": 1.0,
+   "W_iki": 123.0,
+   "p_iki": 0.0,
+   "ga95": [
+    -0.126177,
+    -0.076791
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.163379,
+     "medyan": -0.190958,
+     "hl": -0.164479,
+     "d_pos": 2,
+     "d_neg": 23,
+     "d_sifir": 0,
+     "W": 4.0,
+     "p_tek": 1.0,
+     "W_iki": 4.0,
+     "p_iki": 0.0,
+     "ga95": [
+      -0.205977,
+      -0.121692
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.040207,
+     "medyan": -0.033711,
+     "hl": -0.042416,
+     "d_pos": 7,
+     "d_neg": 18,
+     "d_sifir": 0,
+     "W": 79.0,
+     "p_tek": 0.989046,
+     "W_iki": 79.0,
+     "p_iki": 0.02365,
+     "ga95": [
+      -0.063481,
+      -0.015834
+     ]
+    }
+   }
+  },
+  "H06a_H07_plan_disi": {
+   "n": 50,
+   "delta": 0.149307,
+   "medyan": 0.12231,
+   "hl": 0.148363,
+   "d_pos": 47,
+   "d_neg": 3,
+   "d_sifir": 0,
+   "W_iki": 31.0,
+   "p_iki": 0.0,
+   "ga95": [
+    0.122663,
+    0.175018
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": 0.205286,
+     "medyan": 0.242218,
+     "hl": 0.205534,
+     "d_pos": 24,
+     "d_neg": 1,
+     "d_sifir": 0,
+     "W_iki": 6.0,
+     "p_iki": 1e-06,
+     "ga95": [
+      0.159137,
+      0.251001
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": 0.093328,
+     "medyan": 0.082271,
+     "hl": 0.088564,
+     "d_pos": 23,
+     "d_neg": 2,
+     "d_sifir": 0,
+     "W_iki": 12.0,
+     "p_iki": 4e-06,
+     "ga95": [
+      0.068488,
+      0.118417
+     ]
+    }
+   }
+  }
+ },
+ "madde2_A3_test": {
+  "K1": {
+   "n": 50,
+   "delta": -0.011199,
+   "medyan": -0.005365,
+   "hl": -0.005536,
+   "d_pos": 22,
+   "d_neg": 28,
+   "d_sifir": 0,
+   "W": 575.0,
+   "p_tek": 0.726867,
+   "W_iki": 575.0,
+   "p_iki": 0.552667,
+   "ga95": [
+    -0.02691,
+    0.004412
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.020204,
+     "medyan": -0.012788,
+     "hl": -0.019135,
+     "d_pos": 8,
+     "d_neg": 17,
+     "d_sifir": 0,
+     "W": 115.0,
+     "p_tek": 0.899892,
+     "W_iki": 115.0,
+     "p_iki": 0.209939,
+     "ga95": [
+      -0.043329,
+      0.004021
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.002194,
+     "medyan": 0.01039,
+     "hl": 0.007147,
+     "d_pos": 14,
+     "d_neg": 11,
+     "d_sifir": 0,
+     "W": 188.0,
+     "p_tek": 0.253852,
+     "W_iki": 137.0,
+     "p_iki": 0.507704,
+     "ga95": [
+      -0.022922,
+      0.018049
+     ]
+    }
+   },
+   "p_tek_holm": 0.726867
+  },
+  "K2": {
+   "n": 50,
+   "delta": 0.017939,
+   "medyan": 0.001328,
+   "hl": 0.011472,
+   "d_pos": 29,
+   "d_neg": 21,
+   "d_sifir": 0,
+   "W": 804.0,
+   "p_tek": 0.054765,
+   "W_iki": 471.0,
+   "p_iki": 0.10953,
+   "ga95": [
+    -0.002693,
+    0.038567
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": 0.029889,
+     "medyan": 0.016773,
+     "hl": 0.017599,
+     "d_pos": 17,
+     "d_neg": 8,
+     "d_sifir": 0,
+     "W": 231.0,
+     "p_tek": 0.033351,
+     "W_iki": 94.0,
+     "p_iki": 0.066702,
+     "ga95": [
+      -0.001787,
+      0.061193
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": 0.005989,
+     "medyan": -0.001677,
+     "hl": 0.004247,
+     "d_pos": 12,
+     "d_neg": 13,
+     "d_sifir": 0,
+     "W": 178.0,
+     "p_tek": 0.345759,
+     "W_iki": 147.0,
+     "p_iki": 0.691519,
+     "ga95": [
+      -0.020068,
+      0.032178
+     ]
+    }
+   },
+   "p_tek_holm": 0.10953
+  },
+  "R_H01": {
+   "n": 50,
+   "delta": -0.029138,
+   "medyan": -0.019491,
+   "hl": -0.025667,
+   "d_pos": 19,
+   "d_neg": 31,
+   "d_sifir": 0,
+   "W": 390.0,
+   "p_tek": 0.992128,
+   "W_iki": 390.0,
+   "p_iki": 0.016185,
+   "ga95": [
+    -0.046795,
+    -0.010638
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.050093,
+     "medyan": -0.059658,
+     "hl": -0.056484,
+     "d_pos": 6,
+     "d_neg": 19,
+     "d_sifir": 0,
+     "W": 67.0,
+     "p_tek": 0.995966,
+     "W_iki": 67.0,
+     "p_iki": 0.008822,
+     "ga95": [
+      -0.080134,
+      -0.018255
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.008182,
+     "medyan": 0.000898,
+     "hl": -0.002209,
+     "d_pos": 13,
+     "d_neg": 12,
+     "d_sifir": 0,
+     "W": 154.0,
+     "p_tek": 0.594035,
+     "W_iki": 154.0,
+     "p_iki": 0.832509,
+     "ga95": [
+      -0.026928,
+      0.010205
+     ]
+    }
+   }
+  },
+  "H07_EB": {
+   "n": 50,
+   "delta": 0.010311,
+   "medyan": 0.013062,
+   "hl": 0.011105,
+   "d_pos": 27,
+   "d_neg": 23,
+   "d_sifir": 0,
+   "W": 722.0,
+   "p_tek": 0.210361,
+   "W_iki": 553.0,
+   "p_iki": 0.420723,
+   "ga95": [
+    -0.012972,
+    0.035077
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": 0.000644,
+     "medyan": -0.004964,
+     "hl": -0.002014,
+     "d_pos": 12,
+     "d_neg": 13,
+     "d_sifir": 0,
+     "W": 157.0,
+     "p_tek": 0.563006,
+     "W_iki": 157.0,
+     "p_iki": 0.89486,
+     "ga95": [
+      -0.039495,
+      0.043148
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": 0.019977,
+     "medyan": 0.038654,
+     "hl": 0.019947,
+     "d_pos": 15,
+     "d_neg": 10,
+     "d_sifir": 0,
+     "W": 222.0,
+     "p_tek": 0.056746,
+     "W_iki": 103.0,
+     "p_iki": 0.113491,
+     "ga95": [
+      -0.005653,
+      0.046055
+     ]
+    }
+   }
+  },
+  "H07T_H01_plan_disi": {
+   "n": 50,
+   "delta": -0.006827,
+   "medyan": -0.004322,
+   "hl": -0.00223,
+   "d_pos": 23,
+   "d_neg": 27,
+   "d_sifir": 0,
+   "W": 611.0,
+   "p_tek": 0.601935,
+   "W_iki": 611.0,
+   "p_iki": 0.803527,
+   "ga95": [
+    -0.022101,
+    0.008946
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.017416,
+     "medyan": -0.007495,
+     "hl": -0.013151,
+     "d_pos": 9,
+     "d_neg": 16,
+     "d_sifir": 0,
+     "W": 120.0,
+     "p_tek": 0.873948,
+     "W_iki": 120.0,
+     "p_iki": 0.263476,
+     "ga95": [
+      -0.040178,
+      0.006024
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": 0.003761,
+     "medyan": 0.01039,
+     "hl": 0.01039,
+     "d_pos": 14,
+     "d_neg": 11,
+     "d_sifir": 0,
+     "W": 194.0,
+     "p_tek": 0.205383,
+     "W_iki": 131.0,
+     "p_iki": 0.410765,
+     "ga95": [
+      -0.017126,
+      0.024637
+     ]
+    }
+   }
+  },
+  "H07_H04_plan_disi": {
+   "n": 50,
+   "delta": -0.043473,
+   "medyan": -0.044968,
+   "hl": -0.044962,
+   "d_pos": 19,
+   "d_neg": 31,
+   "d_sifir": 0,
+   "W_iki": 315.0,
+   "p_iki": 0.001485,
+   "ga95": [
+    -0.062826,
+    -0.024181
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.050545,
+     "medyan": -0.066898,
+     "hl": -0.057125,
+     "d_pos": 8,
+     "d_neg": 17,
+     "d_sifir": 0,
+     "W_iki": 84.0,
+     "p_iki": 0.034174,
+     "ga95": [
+      -0.086928,
+      -0.014811
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.036402,
+     "medyan": -0.027958,
+     "hl": -0.038151,
+     "d_pos": 11,
+     "d_neg": 14,
+     "d_sifir": 0,
+     "W_iki": 85.0,
+     "p_iki": 0.036682,
+     "ga95": [
+      -0.050249,
+      -0.02296
+     ]
+    }
+   }
+  },
+  "H01_EB_plan_disi": {
+   "n": 50,
+   "delta": 0.021509,
+   "medyan": 0.021255,
+   "hl": 0.022638,
+   "d_pos": 31,
+   "d_neg": 19,
+   "d_sifir": 0,
+   "W_iki": 423.0,
+   "p_iki": 0.038082,
+   "ga95": [
+    0.00015,
+    0.043606
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": 0.020848,
+     "medyan": 0.032536,
+     "hl": 0.024764,
+     "d_pos": 16,
+     "d_neg": 9,
+     "d_sifir": 0,
+     "W_iki": 119.0,
+     "p_iki": 0.252104,
+     "ga95": [
+      -0.016747,
+      0.0589
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": 0.022171,
+     "medyan": 0.01703,
+     "hl": 0.019486,
+     "d_pos": 15,
+     "d_neg": 10,
+     "d_sifir": 0,
+     "W_iki": 96.0,
+     "p_iki": 0.07548,
+     "ga95": [
+      0.001028,
+      0.044458
+     ]
+    }
+   }
+  },
+  "H07_EB_govde_karisikligi": "H07 gövdesi emrecan@7e10e2fb, kök SetFit-mmpnet gövdesi paraphrase-multilingual-mpnet; fark = etiketsiz seçim + gövde değişikliği birlikte (ayrıştırılamaz). H01 − EB (aynı seçim mantığı, gövde farkı) plan dışı satırda verilir."
+ },
+ "madde3_A4_ttc": {
+  "H07_R": {
+   "n": 15,
+   "delta": 0.099101,
+   "medyan": 0.086556,
+   "hl": 0.080275,
+   "d_pos": 13,
+   "d_neg": 2,
+   "d_sifir": 0,
+   "W": 114.0,
+   "p_tek": 0.000427,
+   "W_iki": 6.0,
+   "p_iki": 0.000854,
+   "ga95": [
+    0.054866,
+    0.149523
+   ]
+  },
+  "H07_EB": {
+   "n": 25,
+   "delta": -0.029287,
+   "medyan": -0.001522,
+   "hl": -0.01658,
+   "d_pos": 12,
+   "d_neg": 13,
+   "d_sifir": 0,
+   "W": 126.0,
+   "p_tek": 0.837304,
+   "W_iki": 126.0,
+   "p_iki": 0.338788,
+   "ga95": [
+    -0.052741,
+    -0.004876
+   ]
+  },
+  "H07_H04": {
+   "n": 25,
+   "delta": -0.050727,
+   "medyan": -0.024766,
+   "hl": -0.039286,
+   "d_pos": 3,
+   "d_neg": 22,
+   "d_sifir": 0,
+   "W": 21.0,
+   "p_tek": 0.999989,
+   "W_iki": 21.0,
+   "p_iki": 2.7e-05,
+   "ga95": [
+    -0.066515,
+    -0.035992
+   ]
+  },
+  "H07T_H07_k2_plan_disi": {
+   "n": 5,
+   "delta": 0.067257,
+   "medyan": 0.06419,
+   "hl": 0.067967,
+   "d_pos": 5,
+   "d_neg": 0,
+   "d_sifir": 0,
+   "W": 15.0,
+   "p_tek": 0.03125,
+   "W_iki": 0.0,
+   "p_iki": 0.0625,
+   "ga95": [
+    0.033969,
+    0.100546
+   ]
+  },
+  "R_EB_k8_plan_disi": {
+   "n": 15,
+   "delta": -0.157834,
+   "medyan": -0.15566,
+   "hl": -0.149267,
+   "d_pos": 1,
+   "d_neg": 14,
+   "d_sifir": 0,
+   "W_iki": 1.0,
+   "p_iki": 0.000122,
+   "ga95": [
+    -0.203554,
+    -0.110006
+   ]
+  },
+  "madde3_ttc_val": {
+   "H07_5k": 0.857345,
+   "EB_5k": 0.871748,
+   "delta_5k": -0.014403,
+   "d_pos": 14,
+   "d_neg": 11,
+   "W": 171.0,
+   "p_tek": 0.416255,
+   "HL": 0.003906,
+   "ga95": [
+    -0.038303,
+    0.00968
+   ],
+   "etiket": "genelleşmedi (tanımlayıcı)",
+   "H04_ayni_kural_baglam": {
+    "delta_5k": 0.028168,
+    "p_tek": 0.000726
+   },
+   "hucre": [
+    {
+     "k": 2,
+     "EB": 0.758085,
+     "H07": 0.646369,
+     "H04": 0.782309,
+     "d_pos": 1
+    },
+    {
+     "k": 4,
+     "EB": 0.86866,
+     "H07": 0.829564,
+     "H04": 0.873764,
+     "d_pos": 1
+    },
+    {
+     "k": 8,
+     "EB": 0.900275,
+     "H07": 0.912611,
+     "H04": 0.932347,
+     "d_pos": 4
+    },
+    {
+     "k": 16,
+     "EB": 0.904898,
+     "H07": 0.939643,
+     "H04": 0.953755,
+     "d_pos": 4
+    },
+    {
+     "k": 32,
+     "EB": 0.926824,
+     "H07": 0.958539,
+     "H04": 0.957408,
+     "d_pos": 4
+    }
+   ],
+   "ykc": {
+    "delta": -0.015529,
+    "W": 170.0,
+    "p_tek": 0.4266,
+    "n_belge": 303,
+    "etiket": "genelleşmedi (tanımlayıcı)"
+   },
+   "eb_val_kosumlari": [
+    "20261002-033750_baseline_setfit_mmpnet_ttc_k2_s0",
+    "20261002-035631_baseline_setfit_mmpnet_ttc_k2_s1",
+    "20261002-071430_baseline_setfit_mmpnet_ttc_k2_s2",
+    "20261002-090318_baseline_setfit_mmpnet_ttc_k2_s3",
+    "20261002-105506_baseline_setfit_mmpnet_ttc_k2_s4",
+    "20261002-041544_baseline_setfit_mmpnet_ttc_k4_s0",
+    "20261002-054553_baseline_setfit_mmpnet_ttc_k4_s1",
+    "20261002-071854_baseline_setfit_mmpnet_ttc_k4_s2",
+    "20261002-090751_baseline_setfit_mmpnet_ttc_k4_s3",
+    "20261002-105945_baseline_setfit_mmpnet_ttc_k4_s4",
+    "20261002-034212_baseline_setfit_mmpnet_ttc_k8_s0",
+    "20261002-040100_baseline_setfit_mmpnet_ttc_k8_s1",
+    "20261002-072625_baseline_setfit_mmpnet_ttc_k8_s2",
+    "20261002-091546_baseline_setfit_mmpnet_ttc_k8_s3",
+    "20261002-110746_baseline_setfit_mmpnet_ttc_k8_s4",
+    "20261002-042344_baseline_setfit_mmpnet_ttc_k16_s0",
+    "20261002-055336_baseline_setfit_mmpnet_ttc_k16_s1",
+    "20261002-074034_baseline_setfit_mmpnet_ttc_k16_s2",
+    "20261002-093100_baseline_setfit_mmpnet_ttc_k16_s3",
+    "20261002-112233_baseline_setfit_mmpnet_ttc_k16_s4",
+    "20261002-045156_baseline_setfit_mmpnet_ttc_k32_s0",
+    "20261002-062056_baseline_setfit_mmpnet_ttc_k32_s1",
+    "20261002-080839_baseline_setfit_mmpnet_ttc_k32_s2",
+    "20261002-095950_baseline_setfit_mmpnet_ttc_k32_s3",
+    "20261002-115052_baseline_setfit_mmpnet_ttc_k32_s4"
+   ]
+  },
+  "H07_R_ttcval_plan_disi": {
+   "n": 15,
+   "delta": 0.089911,
+   "medyan": 0.062179,
+   "hl": 0.070668,
+   "d_pos": 13,
+   "d_neg": 2,
+   "d_sifir": 0,
+   "W": 107.0,
+   "p_tek": 0.002686,
+   "W_iki": 13.0,
+   "p_iki": 0.005371,
+   "ga95": [
+    0.036211,
+    0.14742
+   ]
+  }
+ },
+ "yakin_kopya": {
+  "K1": {
+   "n": 50,
+   "delta": -0.011337,
+   "medyan": -0.005511,
+   "hl": -0.005805,
+   "d_pos": 22,
+   "d_neg": 28,
+   "d_sifir": 0,
+   "W": 574.0,
+   "p_tek": 0.73005,
+   "W_iki": 574.0,
+   "p_iki": 0.546265,
+   "ga95": [
+    -0.027074,
+    0.004255
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.020627,
+     "medyan": -0.012432,
+     "hl": -0.019593,
+     "d_pos": 8,
+     "d_neg": 17,
+     "d_sifir": 0,
+     "W": 114.0,
+     "p_tek": 0.904593,
+     "W_iki": 114.0,
+     "p_iki": 0.200216,
+     "ga95": [
+      -0.043654,
+      0.003599
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.002046,
+     "medyan": 0.011712,
+     "hl": 0.006688,
+     "d_pos": 14,
+     "d_neg": 11,
+     "d_sifir": 0,
+     "W": 186.0,
+     "p_tek": 0.271202,
+     "W_iki": 139.0,
+     "p_iki": 0.542404,
+     "ga95": [
+      -0.022825,
+      0.01829
+     ]
+    }
+   },
+   "delta_tam": -0.011199,
+   "fark_ykc_eksi_tam": -0.000138,
+   "n_belge": {
+    "offe": 3504,
+    "tsat": 577
+   }
+  },
+  "K2": {
+   "n": 50,
+   "delta": 0.017799,
+   "medyan": 0.003027,
+   "hl": 0.01128,
+   "d_pos": 29,
+   "d_neg": 21,
+   "d_sifir": 0,
+   "W": 809.0,
+   "p_tek": 0.049543,
+   "W_iki": 466.0,
+   "p_iki": 0.099086,
+   "ga95": [
+    -0.0029,
+    0.038492
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": 0.03004,
+     "medyan": 0.016797,
+     "hl": 0.0176,
+     "d_pos": 17,
+     "d_neg": 8,
+     "d_sifir": 0,
+     "W": 233.0,
+     "p_tek": 0.029376,
+     "W_iki": 92.0,
+     "p_iki": 0.058752,
+     "ga95": [
+      -0.001665,
+      0.061357
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": 0.005558,
+     "medyan": -0.003665,
+     "hl": 0.004487,
+     "d_pos": 12,
+     "d_neg": 13,
+     "d_sifir": 0,
+     "W": 180.0,
+     "p_tek": 0.326421,
+     "W_iki": 145.0,
+     "p_iki": 0.652841,
+     "ga95": [
+      -0.02066,
+      0.032059
+     ]
+    }
+   },
+   "delta_tam": 0.017939,
+   "fark_ykc_eksi_tam": -0.00014,
+   "n_belge": {
+    "offe": 3504,
+    "tsat": 577
+   }
+  },
+  "R_H01": {
+   "n": 50,
+   "delta": -0.029135,
+   "medyan": -0.02016,
+   "hl": -0.02582,
+   "d_pos": 18,
+   "d_neg": 32,
+   "d_sifir": 0,
+   "W": 392.0,
+   "p_tek": 0.991681,
+   "W_iki": 392.0,
+   "p_iki": 0.017101,
+   "ga95": [
+    -0.046814,
+    -0.010529
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": -0.050666,
+     "medyan": -0.060451,
+     "hl": -0.05652,
+     "d_pos": 6,
+     "d_neg": 19,
+     "d_sifir": 0,
+     "W": 66.0,
+     "p_tek": 0.996315,
+     "W_iki": 66.0,
+     "p_iki": 0.008069,
+     "ga95": [
+      -0.080639,
+      -0.018922
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": -0.007604,
+     "medyan": -0.000557,
+     "hl": -0.002585,
+     "d_pos": 12,
+     "d_neg": 13,
+     "d_sifir": 0,
+     "W": 155.0,
+     "p_tek": 0.583745,
+     "W_iki": 155.0,
+     "p_iki": 0.8532,
+     "ga95": [
+      -0.026564,
+      0.010992
+     ]
+    }
+   },
+   "delta_tam": -0.029138,
+   "fark_ykc_eksi_tam": 2e-06,
+   "n_belge": {
+    "offe": 3504,
+    "tsat": 577
+   }
+  },
+  "H07_EB_offe_tsat": {
+   "n": 50,
+   "delta": 0.010024,
+   "medyan": 0.014135,
+   "hl": 0.010461,
+   "d_pos": 27,
+   "d_neg": 23,
+   "d_sifir": 0,
+   "W": 711.0,
+   "p_tek": 0.242152,
+   "W_iki": 564.0,
+   "p_iki": 0.484303,
+   "ga95": [
+    -0.013175,
+    0.03469
+   ],
+   "set": {
+    "offe": {
+     "n": 25,
+     "delta": 0.000304,
+     "medyan": -0.005383,
+     "hl": -0.001903,
+     "d_pos": 12,
+     "d_neg": 13,
+     "d_sifir": 0,
+     "W": 156.0,
+     "p_tek": 0.5734,
+     "W_iki": 156.0,
+     "p_iki": 0.873988,
+     "ga95": [
+      -0.039765,
+      0.042838
+     ]
+    },
+    "tsat": {
+     "n": 25,
+     "delta": 0.019744,
+     "medyan": 0.040775,
+     "hl": 0.020816,
+     "d_pos": 15,
+     "d_neg": 10,
+     "d_sifir": 0,
+     "W": 215.0,
+     "p_tek": 0.082248,
+     "W_iki": 110.0,
+     "p_iki": 0.164496,
+     "ga95": [
+      -0.005892,
+      0.045909
+     ]
+    }
+   },
+   "delta_tam": 0.010311,
+   "fark_ykc_eksi_tam": -0.000287,
+   "n_belge": {
+    "offe": 3504,
+    "tsat": 577
+   }
+  },
+  "ttc_H07_R": {
+   "n": 15,
+   "delta": 0.095719,
+   "medyan": 0.071912,
+   "hl": 0.080327,
+   "d_pos": 13,
+   "d_neg": 2,
+   "d_sifir": 0,
+   "W": 111.0,
+   "p_tek": 0.001007,
+   "W_iki": 9.0,
+   "p_iki": 0.002014,
+   "ga95": [
+    0.048968,
+    0.146816
+   ],
+   "delta_tam": 0.099101,
+   "fark_ykc_eksi_tam": -0.003382,
+   "n_belge": {
+    "ttc": 302
+   }
+  },
+  "ttc_H07_EB": {
+   "n": 25,
+   "delta": -0.032856,
+   "medyan": -0.002556,
+   "hl": -0.014035,
+   "d_pos": 11,
+   "d_neg": 14,
+   "d_sifir": 0,
+   "W": 126.0,
+   "p_tek": 0.837304,
+   "W_iki": 126.0,
+   "p_iki": 0.338788,
+   "ga95": [
+    -0.057327,
+    -0.007857
+   ],
+   "delta_tam": -0.029287,
+   "fark_ykc_eksi_tam": -0.003569,
+   "n_belge": {
+    "ttc": 302
+   }
+  },
+  "ttc_H07_H04": {
+   "n": 25,
+   "delta": -0.049202,
+   "medyan": -0.021991,
+   "hl": -0.032746,
+   "d_pos": 5,
+   "d_neg": 20,
+   "d_sifir": 0,
+   "W": 29.0,
+   "p_tek": 0.999956,
+   "W_iki": 29.0,
+   "p_iki": 0.000103,
+   "ga95": [
+    -0.067497,
+    -0.032566
+   ],
+   "delta_tam": -0.050727,
+   "fark_ykc_eksi_tam": 0.001525,
+   "n_belge": {
+    "ttc": 302
+   }
+  },
+  "ttc_val_madde3": {
+   "delta": -0.015529,
+   "W": 170.0,
+   "p_tek": 0.4266,
+   "n_belge": 303,
+   "etiket": "genelleşmedi (tanımlayıcı)",
+   "delta_tam": -0.014403,
+   "fark_ykc_eksi_tam": -0.001126
+  }
+ },
+ "ongoru": {
+  "val_bantlari": {
+   "K1": {
+    "delta": -0.110255,
+    "bant": [
+     -0.09,
+     -0.01
+    ],
+    "tuttu": false
+   },
+   "R_H01": {
+    "delta": -0.145323,
+    "bant": [
+     -0.1,
+     -0.02
+    ],
+    "tuttu": false
+   },
+   "K2": {
+    "delta": 0.035068,
+    "bant": [
+     -0.03,
+     0.03
+    ],
+    "tuttu": false
+   }
+  },
+  "a_tamval": {
+   "delta_tamval": -0.02184,
+   "delta_valfs": -0.110255,
+   "oran_tamval_valfs": 0.198089,
+   "kosul1_tuttu": true,
+   "k8ust_havuz_delta": -0.021288,
+   "k8ust_bant": [
+    -0.02,
+    0.03
+   ],
+   "kosul2_havuz_tuttu": false,
+   "k8ust_hucre_delta": {
+    "offe_k2": 0.009093,
+    "offe_k4": -0.007738,
+    "offe_k8": 6e-05,
+    "offe_k16": -0.100762,
+    "offe_k32": -0.023598,
+    "tsat_k2": -0.002674,
+    "tsat_k4": -0.089356,
+    "tsat_k8": -0.045193,
+    "tsat_k16": 0.000454,
+    "tsat_k32": 0.041312
+   },
+   "kosul2_hucre_bantta": {
+    "offe_k8": true,
+    "offe_k16": false,
+    "offe_k32": false,
+    "tsat_k8": false,
+    "tsat_k16": true,
+    "tsat_k32": false
+   },
+   "kosul2_hucre_bantta_sayi": "2/6",
+   "not_": "Kart 'k ≥ 8'de tam-val Δ ∈ [−2,+3]' ifadesi havuzlu (30 üçlü) ve hücre-bazlı okunabilir; ikisi de verilir. Ana okuma havuzlu (kartın diğer bantları da toplu Δ üzerinden)",
+   "tuttu": false
+  },
+  "b_test": {
+   "K1_test": -0.011199,
+   "K1_bant": [
+    -0.06,
+    0.015
+   ],
+   "K1_tuttu": true,
+   "K2_test": 0.017939,
+   "K2_bant": [
+    -0.03,
+    0.03
+   ],
+   "K2_tuttu": true
+  },
+  "c_ttc": {
+   "H07_R": 0.099101,
+   "H07_R_bant": [
+    -0.01,
+    0.05
+   ],
+   "H07_R_tuttu": false,
+   "H07_EB": -0.029287,
+   "H07_EB_bant": [
+    -0.04,
+    0.03
+   ],
+   "H07_EB_tuttu": true
+  },
+  "d_H07T": {
+   "test": {
+    "n": 12,
+    "kayip_H01_eksi_H07": 0.010083,
+    "kazanc_H07T_eksi_H07": 0.018214,
+    "geri_alinan_oran": 1.806518,
+    "tuttu": true,
+    "kosum_bazinda_yari_geri": 1,
+    "kosum_bazinda_kayip_var": 6,
+    "uclu": {
+     "offe_k2_s0": {
+      "kayip": -0.094304,
+      "kazanc": 0.0
+     },
+     "offe_k2_s1": {
+      "kayip": 0.042379,
+      "kazanc": 0.084355
+     },
+     "offe_k2_s2": {
+      "kayip": -0.062785,
+      "kazanc": -0.02087
+     },
+     "offe_k2_s3": {
+      "kayip": 0.010731,
+      "kazanc": 0.003467
+     },
+     "offe_k4_s1": {
+      "kayip": 0.054103,
+      "kazanc": 0.001275
+     },
+     "offe_k8_s1": {
+      "kayip": 0.087517,
+      "kazanc": 0.001465
+     },
+     "tsat_k2_s0": {
+      "kayip": -0.057109,
+      "kazanc": 0.00456
+     },
+     "tsat_k2_s1": {
+      "kayip": -0.032047,
+      "kazanc": 0.049665
+     },
+     "tsat_k2_s4": {
+      "kayip": -0.016003,
+      "kazanc": 0.058212
+     },
+     "tsat_k4_s1": {
+      "kayip": 0.040873,
+      "kazanc": -0.023317
+     },
+     "tsat_k4_s2": {
+      "kayip": -0.047786,
+      "kazanc": 0.024916
+     },
+     "tsat_k4_s3": {
+      "kayip": 0.195422,
+      "kazanc": 0.034844
+     }
+    }
+   },
+   "valfs": {
+    "n": 12,
+    "kayip_H01_eksi_H07": 0.128461,
+    "kazanc_H07T_eksi_H07": 0.035255,
+    "geri_alinan_oran": 0.274444,
+    "tuttu": false,
+    "kosum_bazinda_yari_geri": 2,
+    "kosum_bazinda_kayip_var": 9,
+    "uclu": {
+     "offe_k2_s0": {
+      "kayip": 0.159709,
+      "kazanc": 0.0
+     },
+     "offe_k2_s1": {
+      "kayip": 0.244304,
+      "kazanc": 0.167339
+     },
+     "offe_k2_s2": {
+      "kayip": 0.19544,
+      "kazanc": 0.00223
+     },
+     "offe_k2_s3": {
+      "kayip": 0.24212,
+      "kazanc": -0.003985
+     },
+     "offe_k4_s1": {
+      "kayip": 0.195913,
+      "kazanc": 0.0
+     },
+     "offe_k8_s1": {
+      "kayip": 0.291432,
+      "kazanc": 0.0
+     },
+     "tsat_k2_s0": {
+      "kayip": -0.018018,
+      "kazanc": 0.071068
+     },
+     "tsat_k2_s1": {
+      "kayip": -0.110416,
+      "kazanc": 0.038298
+     },
+     "tsat_k2_s4": {
+      "kayip": 0.09376,
+      "kazanc": 0.074087
+     },
+     "tsat_k4_s1": {
+      "kayip": 0.065047,
+      "kazanc": -0.011279
+     },
+     "tsat_k4_s2": {
+      "kayip": -0.004801,
+      "kazanc": 0.038984
+     },
+     "tsat_k4_s3": {
+      "kayip": 0.187039,
+      "kazanc": 0.046321
+     }
+    }
+   },
+   "tamval": {
+    "n": 12,
+    "kayip_H01_eksi_H07": 0.012559,
+    "kazanc_H07T_eksi_H07": 0.023539,
+    "geri_alinan_oran": 1.874313,
+    "tuttu": true,
+    "kosum_bazinda_yari_geri": 2,
+    "kosum_bazinda_kayip_var": 7,
+    "uclu": {
+     "offe_k2_s0": {
+      "kayip": -0.088981,
+      "kazanc": 0.0
+     },
+     "offe_k2_s1": {
+      "kayip": 0.036328,
+      "kazanc": 0.067805
+     },
+     "offe_k2_s2": {
+      "kayip": -0.043689,
+      "kazanc": -0.003529
+     },
+     "offe_k2_s3": {
+      "kayip": 0.01726,
+      "kazanc": 0.002063
+     },
+     "offe_k4_s1": {
+      "kayip": 0.047846,
+      "kazanc": -9.7e-05
+     },
+     "offe_k8_s1": {
+      "kayip": 0.073315,
+      "kazanc": 0.0
+     },
+     "tsat_k2_s0": {
+      "kayip": -0.069178,
+      "kazanc": 0.046109
+     },
+     "tsat_k2_s1": {
+      "kayip": -0.097391,
+      "kazanc": 0.046804
+     },
+     "tsat_k2_s4": {
+      "kayip": 0.054811,
+      "kazanc": 0.055404
+     },
+     "tsat_k4_s1": {
+      "kayip": 0.034816,
+      "kazanc": -0.017599
+     },
+     "tsat_k4_s2": {
+      "kayip": -0.041156,
+      "kazanc": 0.042044
+     },
+     "tsat_k4_s3": {
+      "kayip": 0.226725,
+      "kazanc": 0.043461
+     }
+    }
+   },
+   "e_offe_k2": {
+    "tetiklenen": [
+     6,
+     1,
+     13,
+     4
+    ],
+    "ortanca": 5.0,
+    "bant": [
+     5,
+     10
+    ],
+    "tuttu": true,
+    "bes_seed_ortanca_plan_disi": 4.0,
+    "not_": "H07T yalnız tetiklenen üçlülerde koşulur (D3-P1) → e ortancası tetiklenenler üzerinden; s4 tetiklenmedi (e=0) ve dahil edilirse ortanca 4 (bandın altı)"
+   },
+   "tuttu": true,
+   "ttc_H07T_H07_k2": {
+    "n": 5,
+    "delta": 0.067257,
+    "medyan": 0.06419,
+    "hl": 0.067967,
+    "d_pos": 5,
+    "d_neg": 0,
+    "d_sifir": 0,
+    "W": 15.0,
+    "p_tek": 0.03125,
+    "W_iki": 0.0,
+    "p_iki": 0.0625,
+    "ga95": [
+     0.033969,
+     0.100546
+    ]
+   }
+  },
+  "bilesim_1_5": {
+   "1_R_eksik_k4alt": {
+    "deger": 6,
+    "bant": [
+     2,
+     9
+    ],
+    "analitik": 5.3,
+    "tuttu": true
+   },
+   "2_H07_offe_OFF_payi": {
+    "H07": 0.233871,
+    "R": 0.217742,
+    "esik": 0.193,
+    "eksik_H07": 2,
+    "eksik_R": 4,
+    "tuttu": false
+   },
+   "3_H07_tsat_pos_payi": {
+    "H07": 0.313978,
+    "R": 0.293548,
+    "eksik_H07": 4,
+    "eksik_R": 2,
+    "tuttu": false
+   },
+   "4_ttc_k2_eksik": {
+    "H07": 0,
+    "R": 0,
+    "tuttu": false
+   },
+   "5_Z1": {
+    "secilen_pos_URL_payi_H07": 0.534247,
+    "secilen_pos_URL_payi_R": 0.494505,
+    "test_fp_url_var_H07": 0.433433,
+    "test_fp_url_var_R": 0.423284,
+    "test_fp_url_var_H01": 0.437015,
+    "tuttu": true
+   }
+  }
+ },
+ "k1_sapma_mekanizma": {
+  "K1_valfs": -0.110255,
+  "bant": [
+   -0.09,
+   -0.01
+  ],
+  "bant_alt_ucuna_uzaklik": -0.020255,
+  "set_kirilim": {
+   "offe": {
+    "gozlenen": -0.170003,
+    "kart_turetme": -0.07,
+    "fark": -0.100003
+   },
+   "tsat": {
+    "gozlenen": -0.050506,
+    "kart_turetme": -0.044,
+    "fark": -0.006506
+   }
+  },
+  "ayristirma": {
+   "valfs": {
+    "delta": -0.110255,
+    "n_dejenere": 15,
+    "katki_dejenere": -0.073825,
+    "katki_saglam": -0.03643,
+    "delta_yalniz_saglam": -0.052042,
+    "delta_yalniz_dejenere": -0.246084
+   },
+   "test": {
+    "delta": -0.011199,
+    "n_dejenere": 18,
+    "katki_dejenere": -0.013103,
+    "katki_saglam": 0.001904,
+    "delta_yalniz_saglam": 0.002975,
+    "delta_yalniz_dejenere": -0.036397
+   },
+   "valfs_offe": {
+    "delta": -0.170003
+   },
+   "test_offe": {
+    "delta": -0.020204
+   },
+   "valfs_tsat": {
+    "delta": -0.050506
+   },
+   "test_tsat": {
+    "delta": -0.002194
+   }
+  },
+  "offe_ceza_olcum": {
+   "H07_k2_8": {
+    "n": 13,
+    "valfs_delta": -0.151053,
+    "test_delta": 0.005282
+   },
+   "H07_k16_32": {
+    "n": 10,
+    "valfs_delta": -0.183523,
+    "test_delta": -0.058054
+   },
+   "H07_tum": {
+    "n": 23,
+    "valfs_delta": -0.165171,
+    "test_delta": -0.022255
+   },
+   "R_k2_8": {
+    "n": 11,
+    "valfs_delta": -0.233661,
+    "test_delta": -0.026418
+   },
+   "R_k16_32": {
+    "n": 10,
+    "valfs_delta": -0.249163,
+    "test_delta": -0.086744
+   },
+   "R_tum": {
+    "n": 21,
+    "valfs_delta": -0.241043,
+    "test_delta": -0.055145
+   }
+  },
+  "kart_ceza_varsayimi": "4–6 puan (OFF var ama azınlıksa)",
+  "spearman_egitim_OFF_payi_valfs_tahmin_OFF": {
+   "rho": 0.878767,
+   "p": 0.0,
+   "n": 69
+  },
+  "spearman_egitim_OFF_payi_test_tahmin_OFF": {
+   "rho": 0.894855,
+   "p": 0.0,
+   "n": 69
+  },
+  "offe_OFF_onseli": {
+   "valfs": 0.5,
+   "tamval": 0.193132,
+   "test": 0.202948
+  },
+  "kart_eksik_olasilik": {
+   "offe": {
+    "2": 0.42,
+    "4": 0.18,
+    "8": 0.03,
+    "16": 0.001
+   },
+   "tsat": {
+    "2": 0.35,
+    "4": 0.06
+   }
+  }
+ },
+ "ttc_H07_R_incele_teshis": {
+  "tesisat": {
+   "R_eksik_sinif_toplam": 0,
+   "R_p0_sutun_genisletme_toplam": 0,
+   "R_n_train_kC": true,
+   "R_metrik_sinif_tam": true,
+   "R_val_test_spearman": {
+    "rho": 0.996429,
+    "p": 0.0
+   },
+   "R_val_ort": 0.70627,
+   "R_test_ort": 0.691414,
+   "R_offe_tsat_R_H01_test": -0.029138,
+   "M1_ttc_etiket_permute_degisen": 2262
+  },
+  "sinif_f1_sinif_sayisina_gore": {
+   "H07_n1-1": {
+    "n": 8,
+    "f1_ort": 0.46781
+   },
+   "H07_n2-2": {
+    "n": 17,
+    "f1_ort": 0.708767
+   },
+   "H07_n3-4": {
+    "n": 26,
+    "f1_ort": 0.816887
+   },
+   "H07_n5-8": {
+    "n": 28,
+    "f1_ort": 0.867373
+   },
+   "H07_n9-99": {
+    "n": 11,
+    "f1_ort": 0.893573
+   },
+   "R_n1-1": {
+    "n": 11,
+    "f1_ort": 0.262079
+   },
+   "R_n2-2": {
+    "n": 16,
+    "f1_ort": 0.641922
+   },
+   "R_n3-4": {
+    "n": 26,
+    "f1_ort": 0.674881
+   },
+   "R_n5-8": {
+    "n": 26,
+    "f1_ort": 0.848377
+   },
+   "R_n9-99": {
+    "n": 11,
+    "f1_ort": 0.860814
+   },
+   "birlikte_n1-1": {
+    "n": 19,
+    "f1_ort": 0.348703
+   },
+   "birlikte_n2-2": {
+    "n": 33,
+    "f1_ort": 0.676357
+   },
+   "birlikte_n3-4": {
+    "n": 52,
+    "f1_ort": 0.745884
+   },
+   "birlikte_n5-8": {
+    "n": 54,
+    "f1_ort": 0.858227
+   },
+   "birlikte_n9-99": {
+    "n": 22,
+    "f1_ort": 0.877193
+   }
+  },
+  "ols_k4alt_n_tekil": {
+   "n": 20,
+   "n_tekil": -0.103277,
+   "kol_H07": 0.104387
+  },
+  "ols_k4alt_entropi": {
+   "n": 20,
+   "entropi": 3.037805,
+   "kol_H07": 0.064668
+  },
+  "ols_k4alt_n_tekil_isabet": {
+   "n": 20,
+   "n_tekil": -0.125957,
+   "merkez_isabet": 0.459869,
+   "kol_H07": 0.086086
+  },
+  "spearman_k4alt_merkez_isabet_test": {
+   "rho": 0.204907,
+   "p": 0.386153,
+   "n": 20
+  },
+  "spearman_k4alt_n_tekil_test": {
+   "rho": -0.739743,
+   "p": 0.000193,
+   "n": 20
+  },
+  "havuz_birlesimi_merkez_isabet": 0.918292,
+  "tipiklik": {
+   "H07_k2": {
+    "tipiklik": 0.625708,
+    "merkez_isabet": 0.916667,
+    "n_tekil_ort": 1.6,
+    "entropi_ort": 0.961063,
+    "test_ort": 0.646493
+   },
+   "H07_k4": {
+    "tipiklik": 0.621766,
+    "merkez_isabet": 0.925,
+    "n_tekil_ort": 0.0,
+    "entropi_ort": 0.975218,
+    "test_ort": 0.818347
+   },
+   "H07_k8": {
+    "tipiklik": 0.620896,
+    "merkez_isabet": 0.933333,
+    "n_tekil_ort": 0.0,
+    "entropi_ort": 0.975839,
+    "test_ort": 0.906704
+   },
+   "R_k2": {
+    "tipiklik": 0.57901,
+    "merkez_isabet": 0.916667,
+    "n_tekil_ort": 2.2,
+    "entropi_ort": 0.9433,
+    "test_ort": 0.516929
+   },
+   "R_k4": {
+    "tipiklik": 0.567431,
+    "merkez_isabet": 0.875,
+    "n_tekil_ort": 0.0,
+    "entropi_ort": 0.946432,
+    "test_ort": 0.677171
+   },
+   "R_k8": {
+    "tipiklik": 0.570536,
+    "merkez_isabet": 0.875,
+    "n_tekil_ort": 0.0,
+    "entropi_ort": 0.972643,
+    "test_ort": 0.880143
+   }
+  },
+  "kosum": [
+   {
+    "kol": "H07",
+    "k": 2,
+    "seed": 0,
+    "sinif_sayim": [
+     1,
+     3,
+     3,
+     2,
+     2,
+     1
+    ],
+    "n_tekil": 2,
+    "n_min": 1,
+    "entropi": 0.951328,
+    "test": 0.657327,
+    "val": 0.634888,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.342857,
+     0.786885,
+     0.572973,
+     0.764706,
+     0.933333,
+     0.54321
+    ],
+    "tipiklik": 0.650488,
+    "merkez_isabet": 1.0
+   },
+   {
+    "kol": "H07",
+    "k": 2,
+    "seed": 1,
+    "sinif_sayim": [
+     1,
+     2,
+     3,
+     3,
+     2,
+     1
+    ],
+    "n_tekil": 2,
+    "n_min": 1,
+    "entropi": 0.951328,
+    "test": 0.566502,
+    "val": 0.555989,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.033898,
+     0.658824,
+     0.484305,
+     0.885246,
+     0.849558,
+     0.487179
+    ],
+    "tipiklik": 0.621757,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "H07",
+    "k": 2,
+    "seed": 2,
+    "sinif_sayim": [
+     3,
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "n_tekil": 1,
+    "n_min": 1,
+    "entropi": 0.975664,
+    "test": 0.665049,
+    "val": 0.722655,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.549618,
+     0.71028,
+     0.789474,
+     0.640777,
+     0.808081,
+     0.492063
+    ],
+    "tipiklik": 0.626693,
+    "merkez_isabet": 0.833333
+   },
+   {
+    "kol": "H07",
+    "k": 2,
+    "seed": 3,
+    "sinif_sayim": [
+     1,
+     2,
+     2,
+     2,
+     3,
+     2
+    ],
+    "n_tekil": 1,
+    "n_min": 1,
+    "entropi": 0.975664,
+    "test": 0.725813,
+    "val": 0.728115,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.309859,
+     0.711864,
+     0.864865,
+     0.723077,
+     0.910569,
+     0.834646
+    ],
+    "tipiklik": 0.634301,
+    "merkez_isabet": 1.0
+   },
+   {
+    "kol": "H07",
+    "k": 2,
+    "seed": 4,
+    "sinif_sayim": [
+     3,
+     1,
+     2,
+     2,
+     1,
+     3
+    ],
+    "n_tekil": 2,
+    "n_min": 1,
+    "entropi": 0.951328,
+    "test": 0.617771,
+    "val": 0.590196,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.42953,
+     0.5,
+     0.733945,
+     0.621359,
+     0.717391,
+     0.704403
+    ],
+    "tipiklik": 0.5953,
+    "merkez_isabet": 0.833333
+   },
+   {
+    "kol": "H07",
+    "k": 4,
+    "seed": 0,
+    "sinif_sayim": [
+     5,
+     3,
+     5,
+     3,
+     4,
+     4
+    ],
+    "n_tekil": 0,
+    "n_min": 3,
+    "entropi": 0.988248,
+    "test": 0.888824,
+    "val": 0.895612,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.8,
+     0.942308,
+     0.862069,
+     0.872727,
+     0.948276,
+     0.907563
+    ],
+    "tipiklik": 0.645826,
+    "merkez_isabet": 1.0
+   },
+   {
+    "kol": "H07",
+    "k": 4,
+    "seed": 1,
+    "sinif_sayim": [
+     2,
+     4,
+     4,
+     7,
+     3,
+     4
+    ],
+    "n_tekil": 0,
+    "n_min": 2,
+    "entropi": 0.961212,
+    "test": 0.719138,
+    "val": 0.723488,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.338028,
+     0.821053,
+     0.75,
+     0.63388,
+     0.900901,
+     0.870968
+    ],
+    "tipiklik": 0.607352,
+    "merkez_isabet": 0.875
+   },
+   {
+    "kol": "H07",
+    "k": 4,
+    "seed": 2,
+    "sinif_sayim": [
+     5,
+     2,
+     5,
+     3,
+     3,
+     6
+    ],
+    "n_tekil": 0,
+    "n_min": 2,
+    "entropi": 0.963913,
+    "test": 0.801665,
+    "val": 0.818236,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.781818,
+     0.591549,
+     0.759124,
+     0.896552,
+     0.956522,
+     0.824427
+    ],
+    "tipiklik": 0.619824,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "H07",
+    "k": 4,
+    "seed": 3,
+    "sinif_sayim": [
+     5,
+     2,
+     4,
+     5,
+     4,
+     4
+    ],
+    "n_tekil": 0,
+    "n_min": 2,
+    "entropi": 0.980347,
+    "test": 0.8589,
+    "val": 0.874834,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.826446,
+     0.790698,
+     0.886792,
+     0.829268,
+     0.942149,
+     0.878049
+    ],
+    "tipiklik": 0.616788,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "H07",
+    "k": 4,
+    "seed": 4,
+    "sinif_sayim": [
+     5,
+     3,
+     5,
+     3,
+     3,
+     5
+    ],
+    "n_tekil": 0,
+    "n_min": 3,
+    "entropi": 0.982373,
+    "test": 0.823208,
+    "val": 0.835649,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.655172,
+     0.914894,
+     0.824427,
+     0.729167,
+     0.947368,
+     0.868217
+    ],
+    "tipiklik": 0.619042,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "H07",
+    "k": 8,
+    "seed": 0,
+    "sinif_sayim": [
+     9,
+     4,
+     8,
+     11,
+     7,
+     9
+    ],
+    "n_tekil": 0,
+    "n_min": 4,
+    "entropi": 0.977725,
+    "test": 0.920733,
+    "val": 0.921931,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.886957,
+     0.913043,
+     0.944444,
+     0.904762,
+     0.966102,
+     0.909091
+    ],
+    "tipiklik": 0.618022,
+    "merkez_isabet": 0.9375
+   },
+   {
+    "kol": "H07",
+    "k": 8,
+    "seed": 1,
+    "sinif_sayim": [
+     6,
+     7,
+     6,
+     8,
+     7,
+     14
+    ],
+    "n_tekil": 0,
+    "n_min": 6,
+    "entropi": 0.970781,
+    "test": 0.915426,
+    "val": 0.926045,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.859813,
+     0.926316,
+     0.924528,
+     0.935484,
+     0.991453,
+     0.854962
+    ],
+    "tipiklik": 0.614356,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "H07",
+    "k": 8,
+    "seed": 2,
+    "sinif_sayim": [
+     7,
+     8,
+     8,
+     7,
+     5,
+     13
+    ],
+    "n_tekil": 0,
+    "n_min": 5,
+    "entropi": 0.975674,
+    "test": 0.912202,
+    "val": 0.916996,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.828283,
+     0.960784,
+     0.907563,
+     0.965517,
+     0.964912,
+     0.846154
+    ],
+    "tipiklik": 0.623881,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "H07",
+    "k": 8,
+    "seed": 3,
+    "sinif_sayim": [
+     7,
+     4,
+     6,
+     11,
+     9,
+     11
+    ],
+    "n_tekil": 0,
+    "n_min": 4,
+    "entropi": 0.96939,
+    "test": 0.86135,
+    "val": 0.885522,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.791667,
+     0.837209,
+     0.903846,
+     0.822695,
+     0.983051,
+     0.82963
+    ],
+    "tipiklik": 0.630958,
+    "merkez_isabet": 0.958333
+   },
+   {
+    "kol": "H07",
+    "k": 8,
+    "seed": 4,
+    "sinif_sayim": [
+     11,
+     6,
+     7,
+     9,
+     9,
+     6
+    ],
+    "n_tekil": 0,
+    "n_min": 6,
+    "entropi": 0.985627,
+    "test": 0.923811,
+    "val": 0.91256,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.876033,
+     0.9375,
+     0.910714,
+     0.941176,
+     0.97479,
+     0.902655
+    ],
+    "tipiklik": 0.617261,
+    "merkez_isabet": 0.9375
+   },
+   {
+    "kol": "R",
+    "k": 2,
+    "seed": 0,
+    "sinif_sayim": [
+     3,
+     1,
+     1,
+     2,
+     2,
+     3
+    ],
+    "n_tekil": 2,
+    "n_min": 1,
+    "entropi": 0.951328,
+    "test": 0.570772,
+    "val": 0.605156,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.515152,
+     0.38806,
+     0.294118,
+     0.83871,
+     0.843137,
+     0.545455
+    ],
+    "tipiklik": 0.59279,
+    "merkez_isabet": 0.833333
+   },
+   {
+    "kol": "R",
+    "k": 2,
+    "seed": 1,
+    "sinif_sayim": [
+     1,
+     1,
+     3,
+     3,
+     2,
+     2
+    ],
+    "n_tekil": 2,
+    "n_min": 1,
+    "entropi": 0.951328,
+    "test": 0.583361,
+    "val": 0.62451,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.0,
+     0.533333,
+     0.691824,
+     0.666667,
+     0.836066,
+     0.772277
+    ],
+    "tipiklik": 0.587893,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "R",
+    "k": 2,
+    "seed": 2,
+    "sinif_sayim": [
+     1,
+     1,
+     3,
+     2,
+     3,
+     2
+    ],
+    "n_tekil": 2,
+    "n_min": 1,
+    "entropi": 0.951328,
+    "test": 0.550171,
+    "val": 0.547465,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.033898,
+     0.441176,
+     0.606452,
+     0.792079,
+     0.859375,
+     0.568047
+    ],
+    "tipiklik": 0.599107,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "R",
+    "k": 2,
+    "seed": 3,
+    "sinif_sayim": [
+     4,
+     1,
+     2,
+     1,
+     1,
+     3
+    ],
+    "n_tekil": 3,
+    "n_min": 1,
+    "entropi": 0.911189,
+    "test": 0.353069,
+    "val": 0.381395,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.388693,
+     0.148148,
+     0.494382,
+     0.314286,
+     0.421053,
+     0.351852
+    ],
+    "tipiklik": 0.51075,
+    "merkez_isabet": 1.0
+   },
+   {
+    "kol": "R",
+    "k": 2,
+    "seed": 4,
+    "sinif_sayim": [
+     3,
+     1,
+     3,
+     1,
+     2,
+     2
+    ],
+    "n_tekil": 2,
+    "n_min": 1,
+    "entropi": 0.951328,
+    "test": 0.527271,
+    "val": 0.516699,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 12,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.438017,
+     0.181818,
+     0.831858,
+     0.126984,
+     0.834951,
+     0.75
+    ],
+    "tipiklik": 0.604509,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "R",
+    "k": 4,
+    "seed": 0,
+    "sinif_sayim": [
+     6,
+     2,
+     7,
+     2,
+     4,
+     3
+    ],
+    "n_tekil": 0,
+    "n_min": 2,
+    "entropi": 0.936876,
+    "test": 0.766528,
+    "val": 0.79211,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.722689,
+     0.621622,
+     0.75188,
+     0.862069,
+     0.890909,
+     0.75
+    ],
+    "tipiklik": 0.588818,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "R",
+    "k": 4,
+    "seed": 1,
+    "sinif_sayim": [
+     2,
+     4,
+     4,
+     6,
+     4,
+     4
+    ],
+    "n_tekil": 0,
+    "n_min": 2,
+    "entropi": 0.975664,
+    "test": 0.724866,
+    "val": 0.771158,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.257143,
+     0.755102,
+     0.854545,
+     0.778523,
+     0.887218,
+     0.816667
+    ],
+    "tipiklik": 0.570879,
+    "merkez_isabet": 0.875
+   },
+   {
+    "kol": "R",
+    "k": 4,
+    "seed": 2,
+    "sinif_sayim": [
+     2,
+     2,
+     5,
+     7,
+     4,
+     4
+    ],
+    "n_tekil": 0,
+    "n_min": 2,
+    "entropi": 0.947434,
+    "test": 0.674797,
+    "val": 0.727517,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.361111,
+     0.430769,
+     0.867257,
+     0.808511,
+     0.934426,
+     0.646707
+    ],
+    "tipiklik": 0.590918,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "R",
+    "k": 4,
+    "seed": 3,
+    "sinif_sayim": [
+     9,
+     2,
+     5,
+     3,
+     2,
+     3
+    ],
+    "n_tekil": 0,
+    "n_min": 2,
+    "entropi": 0.908949,
+    "test": 0.564059,
+    "val": 0.545012,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.480687,
+     0.305085,
+     0.87931,
+     0.807018,
+     0.703297,
+     0.208955
+    ],
+    "tipiklik": 0.521061,
+    "merkez_isabet": 0.791667
+   },
+   {
+    "kol": "R",
+    "k": 4,
+    "seed": 4,
+    "sinif_sayim": [
+     5,
+     3,
+     3,
+     3,
+     3,
+     7
+    ],
+    "n_tekil": 0,
+    "n_min": 3,
+    "entropi": 0.963238,
+    "test": 0.655603,
+    "val": 0.673828,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 24,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.524138,
+     0.629213,
+     0.765957,
+     0.467532,
+     0.87619,
+     0.670588
+    ],
+    "tipiklik": 0.56548,
+    "merkez_isabet": 0.875
+   },
+   {
+    "kol": "R",
+    "k": 8,
+    "seed": 0,
+    "sinif_sayim": [
+     10,
+     4,
+     10,
+     6,
+     10,
+     8
+    ],
+    "n_tekil": 0,
+    "n_min": 4,
+    "entropi": 0.974471,
+    "test": 0.876828,
+    "val": 0.865371,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.882883,
+     0.75,
+     0.938053,
+     0.935484,
+     0.966667,
+     0.787879
+    ],
+    "tipiklik": 0.577012,
+    "merkez_isabet": 0.916667
+   },
+   {
+    "kol": "R",
+    "k": 8,
+    "seed": 1,
+    "sinif_sayim": [
+     5,
+     9,
+     6,
+     12,
+     9,
+     7
+    ],
+    "n_tekil": 0,
+    "n_min": 5,
+    "entropi": 0.977038,
+    "test": 0.913488,
+    "val": 0.924939,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.807692,
+     0.949495,
+     0.910714,
+     0.904762,
+     0.991597,
+     0.916667
+    ],
+    "tipiklik": 0.575467,
+    "merkez_isabet": 0.895833
+   },
+   {
+    "kol": "R",
+    "k": 8,
+    "seed": 2,
+    "sinif_sayim": [
+     6,
+     8,
+     10,
+     9,
+     8,
+     7
+    ],
+    "n_tekil": 0,
+    "n_min": 6,
+    "entropi": 0.992667,
+    "test": 0.900924,
+    "val": 0.90767,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.783505,
+     0.96,
+     0.901639,
+     0.878049,
+     0.991597,
+     0.890756
+    ],
+    "tipiklik": 0.588039,
+    "merkez_isabet": 0.895833
+   },
+   {
+    "kol": "R",
+    "k": 8,
+    "seed": 3,
+    "sinif_sayim": [
+     14,
+     4,
+     8,
+     6,
+     8,
+     8
+    ],
+    "n_tekil": 0,
+    "n_min": 4,
+    "entropi": 0.961212,
+    "test": 0.830009,
+    "val": 0.823343,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.765957,
+     0.611111,
+     0.920354,
+     0.896552,
+     0.947368,
+     0.83871
+    ],
+    "tipiklik": 0.552395,
+    "merkez_isabet": 0.8125
+   },
+   {
+    "kol": "R",
+    "k": 8,
+    "seed": 4,
+    "sinif_sayim": [
+     15,
+     8,
+     5,
+     6,
+     6,
+     8
+    ],
+    "n_tekil": 0,
+    "n_min": 5,
+    "entropi": 0.957829,
+    "test": 0.879465,
+    "val": 0.887882,
+    "p0_sutun_genisletme": 0,
+    "eksik": 0,
+    "n_train": 48,
+    "metrik_sinif_tam": 1,
+    "sinif_f1": [
+     0.80916,
+     0.915888,
+     0.87619,
+     0.8,
+     0.973913,
+     0.901639
+    ],
+    "tipiklik": 0.559766,
+    "merkez_isabet": 0.854167
+   }
+  ],
+  "yakin_kopya_H07_R": 0.095719,
+  "val_ayni_kosum_H07_R": 0.089911,
+  "not_": "Sınıf merkezleri train havuz birleşiminden (etiket yalnız analizde); seçimde etiket kullanılmadığı M1 (TTC 2262 permüte etiket, 150/150 bayt aynı) ile kanıtlı. OLS n=20 (k≤4), tanımlayıcı; nedensellik iddiası değil."
+ },
+ "a2_val_asama3_beklenti_yeniden": {
+  "kural": [
+   {
+    "tur": "sonlu",
+    "seviye": "OK"
+   },
+   {
+    "tur": "min_kosum",
+    "n": 5,
+    "seviye": "OK"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k4",
+    "n": 5,
+    "ort": 0.438248,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_offe_k4",
+    "n": 5,
+    "ort": 0.35947,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k16",
+    "n": 5,
+    "ort": 0.414466,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_offe_k16",
+    "n": 5,
+    "ort": 0.405271,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k32",
+    "n": 5,
+    "ort": 0.567659,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_offe_k32",
+    "n": 5,
+    "ort": 0.445576,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k4",
+    "n": 5,
+    "ort": 0.356559,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_tsat_k4",
+    "n": 5,
+    "ort": 0.368283,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k16",
+    "n": 5,
+    "ort": 0.521237,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_tsat_k16",
+    "n": 5,
+    "ort": 0.521828,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k32",
+    "n": 5,
+    "ort": 0.581073,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_tsat_k32",
+    "n": 5,
+    "ort": 0.568275,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07T_setfit_emrecan_etksiz_tamam_offe_k4",
+    "n": 1,
+    "ort": 0.333333,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07T_setfit_emrecan_etksiz_tamam_tsat_k4",
+    "n": 3,
+    "ort": 0.419914,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k2",
+    "n": 5,
+    "ort": 0.38282,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_offe_k2",
+    "n": 5,
+    "ort": 0.341654,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07T_setfit_emrecan_etksiz_tamam_offe_k2",
+    "n": 4,
+    "ort": 0.376944,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k8",
+    "n": 5,
+    "ort": 0.468608,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_offe_k8",
+    "n": 5,
+    "ort": 0.361707,
+    "alt": 0.333,
+    "ust": 0.8,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100) makro-F1'i 0.333 — kart H07 beklenti taslağı: eksik sınıf/tek sınıf bu kartta MEŞRU sonuç olduğundan tüm "
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k2",
+    "n": 5,
+    "ort": 0.392814,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_tsat_k2",
+    "n": 5,
+    "ort": 0.368677,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k8",
+    "n": 5,
+    "ort": 0.444156,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07R_setfit_emrecan_etkrast_tsat_k8",
+    "n": 5,
+    "ort": 0.476219,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07T_setfit_emrecan_etksiz_tamam_tsat_k2",
+    "n": 3,
+    "ort": 0.43868,
+    "alt": 0.167,
+    "ust": 0.7,
+    "seviye": "OK",
+    "kaynak": "alt: en kötü sabit tahmincinin dengeli valfs (100/100/100) makro-F1'i 0.167 — kart H07 beklenti taslağı (tüm k; H01'in k≥4 alt sınırı 0.276 kullanılmaz, eksik s"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "kshot_gecerli_etiketsiz",
+    "alt": 1,
+    "ust": 1,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "etiket_kor_test",
+    "alt": 1,
+    "ust": 1,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "metrik_sinif_tam",
+    "alt": 1,
+    "ust": 1,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "secim_sha_ozet_ayni",
+    "alt": 1,
+    "ust": 1,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "secim_gomme_dogru",
+    "alt": 1,
+    "ust": 1,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "n_train_tutarli",
+    "alt": 1,
+    "ust": 1,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "param_sayisi",
+    "alt": 110000000.0,
+    "ust": 112000000.0,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "max_len",
+    "alt": 256,
+    "ust": 256,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "gpu_tasma",
+    "alt": 0,
+    "ust": 0,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "kisaltilmis",
+    "alt": 0,
+    "ust": 0,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "val_macro_f1",
+    "alt": 0,
+    "ust": 1,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "valfs_macro_f1",
+    "alt": 0,
+    "ust": 1,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "ikincil_aralik",
+    "metrik": "egitim_sure_sn",
+    "alt": 0,
+    "ust": 900,
+    "ihlal_kosum": [],
+    "seviye": "OK"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k4",
+    "n": 5,
+    "ort": 0.438248,
+    "alt": 0.0,
+    "ust": 0.675595,
+    "seviye": "OK",
+    "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 offe k=4 5-seed ort 0.575595 + 0.10 (runs 20261001-182101_H01_setfit_emrecan_offe_k4_s0"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k16",
+    "n": 5,
+    "ort": 0.414466,
+    "alt": 0.0,
+    "ust": 0.740837,
+    "seviye": "OK",
+    "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 offe k=16 5-seed ort 0.640837 + 0.10 (runs 20261001-182244_H01_setfit_emrecan_offe_k16_"
+   },
+   {
+    "tur": "tavan",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k16",
+    "referans": "H07R_setfit_emrecan_etkrast_offe_k16",
+    "fark": 0.009196,
+    "en_cok": 0.15,
+    "seviye": "OK"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k32",
+    "n": 5,
+    "ort": 0.567659,
+    "alt": 0.0,
+    "ust": 0.808336,
+    "seviye": "OK",
+    "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 offe k=32 5-seed ort 0.708336 + 0.10 (runs 20261001-182618_H01_setfit_emrecan_offe_k32_"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k32",
+    "n": 5,
+    "ort": 0.567659,
+    "alt": 0.588336,
+    "ust": 1.0,
+    "seviye": "İHLAL",
+    "kaynak": "kart yön/teşhis (k=32): H07 − H01 ≥ −0.12; daha büyük düşüş seçim/etiket eşleme hatası olabilir → İHLAL = teşhis, ÖLDÜR değil. H01 offe k=32 5-seed ort 0.708336"
+   },
+   {
+    "tur": "tavan",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k32",
+    "referans": "H07R_setfit_emrecan_etkrast_offe_k32",
+    "fark": 0.122083,
+    "en_cok": 0.15,
+    "seviye": "OK"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k4",
+    "n": 5,
+    "ort": 0.356559,
+    "alt": 0.0,
+    "ust": 0.573264,
+    "seviye": "OK",
+    "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 tsat k=4 5-seed ort 0.473264 + 0.10 (runs 20261001-182206_H01_setfit_emrecan_tsat_k4_s0"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k16",
+    "n": 5,
+    "ort": 0.521237,
+    "alt": 0.0,
+    "ust": 0.65594,
+    "seviye": "OK",
+    "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 tsat k=16 5-seed ort 0.555940 + 0.10 (runs 20261001-182443_H01_setfit_emrecan_tsat_k16_"
+   },
+   {
+    "tur": "tavan",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k16",
+    "referans": "H07R_setfit_emrecan_etkrast_tsat_k16",
+    "fark": -0.000591,
+    "en_cok": 0.15,
+    "seviye": "OK"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k32",
+    "n": 5,
+    "ort": 0.581073,
+    "alt": 0.0,
+    "ust": 0.683547,
+    "seviye": "OK",
+    "kaynak": "kart 'görülmemiş kadar iyi' hücre tavanı H07 − H01 > +0.10 → İNCELE; H01 tsat k=32 5-seed ort 0.583547 + 0.10 (runs 20261001-182943_H01_setfit_emrecan_tsat_k32_"
+   },
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k32",
+    "n": 5,
+    "ort": 0.581073,
+    "alt": 0.463547,
+    "ust": 1.0,
+    "seviye": "OK",
+    "kaynak": "kart yön/teşhis (k=32): H07 − H01 ≥ −0.12; daha büyük düşüş seçim/etiket eşleme hatası olabilir → İHLAL = teşhis, ÖLDÜR değil. H01 tsat k=32 5-seed ort 0.583547"
+   },
+   {
+    "tur": "tavan",
+    "varyant": "H07_setfit_emrecan_etksiz_tsat_k32",
+    "referans": "H07R_setfit_emrecan_etkrast_tsat_k32",
+    "fark": 0.012798,
+    "en_cok": 0.15,
+    "seviye": "OK"
+   }
+  ],
+  "ihlal": [
+   {
+    "tur": "aralik",
+    "varyant": "H07_setfit_emrecan_etksiz_offe_k32",
+    "n": 5,
+    "ort": 0.567659,
+    "alt": 0.588336,
+    "ust": 1.0,
+    "seviye": "İHLAL",
+    "kaynak": "kart yön/teşhis (k=32): H07 − H01 ≥ −0.12; daha büyük düşüş seçim/etiket eşleme hatası olabilir → İHLAL = teşhis, ÖLDÜR değil. H01 offe k=32 5-seed ort 0.708336"
+   }
+  ],
+  "kaynak": "kuyruk/e3-H07-val-v2.beklenti.json aşama 3 (kapı raporu yoktu)"
+ },
+ "madde4_D6": {
+  "onsel_train": {
+   "offe": [
+    0.806847,
+    0.193153
+   ],
+   "tsat": [
+    0.498103,
+    0.241358,
+    0.26054
+   ],
+   "ttc": [
+    0.171617,
+    0.148148,
+    0.16575,
+    0.173084,
+    0.172351,
+    0.16905
+   ]
+  },
+  "mc_ortuk": {
+   "offe_k2": {
+    "ort": 10.55225,
+    "medyan": 9.0,
+    "p95": 23.0,
+    "L": 112
+   },
+   "offe_k4": {
+    "ort": 20.75516,
+    "medyan": 19.0,
+    "p95": 38.0,
+    "L": 143
+   },
+   "offe_k8": {
+    "ort": 41.41391,
+    "medyan": 40.0,
+    "p95": 65.0,
+    "L": 205
+   },
+   "offe_k16": {
+    "ort": 82.86756,
+    "medyan": 81.0,
+    "p95": 116.0,
+    "L": 329
+   },
+   "offe_k32": {
+    "ort": 165.72555,
+    "medyan": 164.0,
+    "p95": 212.0,
+    "L": 578
+   },
+   "tsat_k2": {
+    "ort": 11.27462,
+    "medyan": 10.0,
+    "p95": 20.0,
+    "L": 105
+   },
+   "tsat_k4": {
+    "ort": 20.51859,
+    "medyan": 19.0,
+    "p95": 32.0,
+    "L": 130
+   },
+   "tsat_k8": {
+    "ort": 38.34376,
+    "medyan": 37.0,
+    "p95": 54.0,
+    "L": 180
+   },
+   "tsat_k16": {
+    "ort": 72.96613,
+    "medyan": 72.0,
+    "p95": 95.0,
+    "L": 279
+   },
+   "tsat_k32": {
+    "ort": 141.06587,
+    "medyan": 139.0,
+    "p95": 171.0,
+    "L": 478
+   },
+   "ttc_k2": {
+    "ort": 24.24988,
+    "medyan": 23.0,
+    "p95": 39.0,
+    "L": 121
+   },
+   "ttc_k4": {
+    "ort": 41.08634,
+    "medyan": 39.0,
+    "p95": 59.0,
+    "L": 161
+   },
+   "ttc_k8": {
+    "ort": 71.90497,
+    "medyan": 70.0,
+    "p95": 95.0,
+    "L": 242
+   },
+   "ttc_k16": {
+    "ort": 129.84674,
+    "medyan": 127.0,
+    "p95": 161.0,
+    "L": 404
+   },
+   "ttc_k32": {
+    "ort": 241.0711,
+    "medyan": 237.0,
+    "p95": 284.0,
+    "L": 728
+   }
+  },
+  "set_5k_ozet": {
+   "offe/H01": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.541579,
+    "x_ort": [
+     4.0,
+     8.0,
+     16.0,
+     32.0,
+     64.0
+    ]
+   },
+   "offe/EB": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.520732,
+    "x_ort": [
+     4.0,
+     8.0,
+     16.0,
+     32.0,
+     64.0
+    ]
+   },
+   "offe/H07": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.521376,
+    "x_ort": [
+     4.0,
+     8.0,
+     16.0,
+     32.0,
+     64.0
+    ]
+   },
+   "offe/R": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.491487,
+    "x_ort": [
+     4.0,
+     8.0,
+     16.0,
+     32.0,
+     64.0
+    ]
+   },
+   "offe/H07T": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.524164,
+    "x_ort": [
+     8.8,
+     8.2,
+     17.8,
+     32.0,
+     64.0
+    ]
+   },
+   "offe/H04": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.571921,
+    "x_ort": [
+     40.0,
+     80.0,
+     160.0,
+     320.0,
+     640.0
+    ]
+   },
+   "offe/H06a": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.596523,
+    "x_ort": [
+     40.0,
+     80.0,
+     160.0,
+     320.0,
+     640.0
+    ]
+   },
+   "tsat/H01": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.463065,
+    "x_ort": [
+     6.0,
+     12.0,
+     24.0,
+     48.0,
+     96.0
+    ]
+   },
+   "tsat/EB": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.440894,
+    "x_ort": [
+     6.0,
+     12.0,
+     24.0,
+     48.0,
+     96.0
+    ]
+   },
+   "tsat/H07": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.460871,
+    "x_ort": [
+     6.0,
+     12.0,
+     24.0,
+     48.0,
+     96.0
+    ]
+   },
+   "tsat/R": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.454883,
+    "x_ort": [
+     6.0,
+     12.0,
+     24.0,
+     48.0,
+     96.0
+    ]
+   },
+   "tsat/H07T": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.466827,
+    "x_ort": [
+     13.2,
+     15.4,
+     24.0,
+     48.0,
+     96.0
+    ]
+   },
+   "tsat/H04": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.497273,
+    "x_ort": [
+     60.0,
+     120.0,
+     240.0,
+     480.0,
+     960.0
+    ]
+   },
+   "tsat/H06a": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.492085,
+    "x_ort": [
+     60.0,
+     120.0,
+     240.0,
+     480.0,
+     960.0
+    ]
+   },
+   "ttc/EB": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.882183,
+    "x_ort": [
+     12.0,
+     24.0,
+     48.0,
+     96.0,
+     192.0
+    ]
+   },
+   "ttc/H07": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.852896,
+    "x_ort": [
+     12.0,
+     24.0,
+     48.0,
+     96.0,
+     192.0
+    ]
+   },
+   "ttc/R": {
+    "k_sayisi": 3,
+    "test_f1_5k": 0.691414,
+    "x_ort": [
+     12.0,
+     24.0,
+     48.0
+    ]
+   },
+   "ttc/H07T": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.866347,
+    "x_ort": [
+     19.6,
+     24.0,
+     48.0,
+     96.0,
+     192.0
+    ]
+   },
+   "ttc/H04": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.903623,
+    "x_ort": [
+     120.0,
+     240.0,
+     480.0,
+     960.0,
+     1920.0
+    ]
+   },
+   "ttc/H06a": {
+    "k_sayisi": 5,
+    "test_f1_5k": 0.913759,
+    "x_ort": [
+     120.0,
+     240.0,
+     480.0,
+     960.0,
+     1920.0
+    ]
+   }
+  },
+  "csv": "sonuclar/e3_h07_esit_butce.csv"
+ },
+ "madde5_cumle": {
+  "K1": "Etiketsiz seçim (H07), tabakalı rastgeleyi (H01) nominal eşit bütçede geçemedi: val (dengeli valfs) Δ = -11.03 puan, GA %95 [-13.41, -8.59], tek yönlü Wilcoxon p = 1 (K1 ÖLDÜR, keşifsel).",
+  "K2": "Eşit gerçek etiket bütçesinde (k·C) etiketsiz kümeleme rastgele etiketsiz seçimi (R) anlamlı biçimde geçmedi (val Δ = +3.51 puan, GA %95 [+0.74, +6.45], p = 0.0632); seçimin değeri etiketli havuza bağlı (P-002 doğrulandı).",
+  "valfs_test": "Dengeli valfs ile doğal önselli test ayrışıyor: H07 − H01 valfs'te -11.03, tam val'de -2.18, testte -1.12 puan (GA %95 [-2.69, +0.44], iki yönlü p = 0.553); H07 − R testte +1.79 puan (GA %95 [-0.27, +3.86], tek yönlü p = 0.0548). Test tanımlayıcıdır; kararlar değişmez."
+ },
+ "ikincil_kart_yan_etkiler": {
+  "H07_vs_H01": {
+   "ece_offe_tsat": {
+    "A": 0.229051,
+    "B": 0.266754,
+    "delta": -0.037703,
+    "d_pos": 16,
+    "d_neg": 34,
+    "p_iki": 0.008086,
+    "n": 50
+   },
+   "offe_tahmin_OFF": {
+    "A": 0.102415,
+    "B": 0.510068,
+    "delta": -0.407653,
+    "d_pos": 1,
+    "d_neg": 24,
+    "p_iki": 0.0,
+    "n": 25
+   },
+   "tsat_f1_notr": {
+    "A": 0.203536,
+    "B": 0.297284,
+    "delta": -0.093747,
+    "d_pos": 7,
+    "d_neg": 18,
+    "p_iki": 0.007371,
+    "n": 25
+   },
+   "tsat_Z1_fp_url_var": {
+    "A": 0.433433,
+    "B": 0.437015,
+    "delta": -0.003582,
+    "d_pos": 14,
+    "d_neg": 11,
+    "p_iki": 0.967803,
+    "n": 25
+   },
+   "offe_f1_OFF": {
+    "A": 0.185203,
+    "B": 0.419313,
+    "delta": -0.23411,
+    "d_pos": 1,
+    "d_neg": 24,
+    "p_iki": 0.0,
+    "n": 25
+   }
+  },
+  "H07_vs_R": {
+   "ece_offe_tsat": {
+    "A": 0.229051,
+    "B": 0.228136,
+    "delta": 0.000916,
+    "d_pos": 23,
+    "d_neg": 27,
+    "p_iki": 0.759433,
+    "n": 50
+   },
+   "offe_tahmin_OFF": {
+    "A": 0.102415,
+    "B": 0.049853,
+    "delta": 0.052562,
+    "d_pos": 17,
+    "d_neg": 8,
+    "p_iki": 0.045123,
+    "n": 25
+   },
+   "tsat_f1_notr": {
+    "A": 0.203536,
+    "B": 0.220413,
+    "delta": -0.016876,
+    "d_pos": 12,
+    "d_neg": 13,
+    "p_iki": 0.652841,
+    "n": 25
+   },
+   "tsat_Z1_fp_url_var": {
+    "A": 0.433433,
+    "B": 0.423284,
+    "delta": 0.010149,
+    "d_pos": 12,
+    "d_neg": 13,
+    "p_iki": 0.967796,
+    "n": 25
+   },
+   "offe_f1_OFF": {
+    "A": 0.185203,
+    "B": 0.110508,
+    "delta": 0.074696,
+    "d_pos": 16,
+    "d_neg": 8,
+    "p_iki": 0.076489,
+    "n": 25
+   }
+  },
+  "test_onsel": {
+   "offe": 0.202948,
+   "tsat": 0.241147
+  },
+  "cokus_test": {
+   "H01/offe": 0,
+   "H01/tsat": 0,
+   "H01/ttc": 0,
+   "R/offe": 22,
+   "R/tsat": 1,
+   "R/ttc": 0,
+   "H07/offe": 18,
+   "H07/tsat": 0,
+   "H07/ttc": 0,
+   "H07T/offe": 17,
+   "H07T/tsat": 0,
+   "H07T/ttc": 0,
+   "EB/offe": 1,
+   "EB/tsat": 0,
+   "EB/ttc": 0,
+   "H04/offe": 2,
+   "H04/tsat": 0,
+   "H04/ttc": 0
+  },
+  "sabit_tahminci": {
+   "R/offe": 4,
+   "R/tsat": 0,
+   "R/ttc": 0,
+   "H07/offe": 2,
+   "H07/tsat": 0,
+   "H07/ttc": 0,
+   "H07T/offe": 0,
+   "H07T/tsat": 0,
+   "H07T/ttc": 0
+  },
+  "egitim_sure_sn": {
+   "H01/offe": 70.7864,
+   "H01/tsat": 59.228,
+   "R/offe": 62.6564,
+   "R/tsat": 58.7656,
+   "R/ttc": 310.212667,
+   "H07/offe": 67.0464,
+   "H07/tsat": 59.9828,
+   "H07/ttc": 837.464
+  }
+ },
+ "bayrak": {
+  "esik_ve_sota": [
+   "İNCELE (TTC test): H07−R (k≤8, 15 üçlü) Δ +0.0991 > +0.07 (kart K2 eşiği)",
+   "İNCELE (TTC val): H07−R (k≤8, 15 üçlü) Δ +0.0899 > +0.07 (kart K2 eşiği)",
+   "İHLAL (A2 val aşama-3 beklenti, yeniden değerlendirme): H07_setfit_emrecan_etksiz_offe_k32 0.5676594702552483 ∉ [0.5883360916842814, 1.0] — kart yön/teşhis (k=32): H07 − H01 ≥ −0.12; daha büyük düşüş seçim/etiket eşleme hatası ola"
+  ],
+  "bitbit_ayni_tahmin": [
+   {
+    "kollar": "H07T=H07",
+    "uclu": "offe_k2_s0",
+    "a": "20261023-211453_test_H07T_setfit_emrecan_etksiz_tamam_offe_k2_s0",
+    "b": "20261023-043833_test_H07_setfit_emrecan_etksiz_offe_k2_s0",
+    "a_sabit": 0,
+    "b_sabit": 1,
+    "a_cokus": 1,
+    "b_cokus": 1,
+    "olasilik_ayni": false
+   }
+  ],
+  "bitbit_ayni_dejenere_degil": [],
+  "seed_ayni_test": [
+   {
+    "kol": "H07",
+    "hucre": "offe_k8",
+    "seedler": [
+     1,
+     3
+    ],
+    "dejenere": true
+   },
+   {
+    "kol": "R",
+    "hucre": "offe_k2",
+    "seedler": [
+     1,
+     2
+    ],
+    "dejenere": true
+   },
+   {
+    "kol": "R",
+    "hucre": "offe_k4",
+    "seedler": [
+     1,
+     2
+    ],
+    "dejenere": true
+   }
+  ],
+  "sabit_tahminci_test_f1": {
+   "offe": [
+    0.443533,
+    0.168709
+   ],
+   "tsat": [
+    0.221972,
+    0.129529,
+    0.137439
+   ],
+   "ttc": [
+    0.048576,
+    0.042735,
+    0.047138,
+    0.04929,
+    0.04929,
+    0.048576
+   ]
+  },
+  "en_kotu_sabit_alti": [],
+  "cogunluk_sabitinin_alti_kosum": {
+   "H01": 3,
+   "H07": 1,
+   "R": 2,
+   "H07T": 1,
+   "EB": 2,
+   "H04": 4,
+   "H06a": 2
+  },
+  "sizinti": "432 koşumun k-shot id'leri ⊂ train; val/val_fewshot/test kesişimi 0",
+  "yakin_kopya": "bkz. yakin_kopya (fark_ykc_eksi_tam)"
+ },
+ "tetik_h07t": [
+  "offe_k2_s0",
+  "offe_k2_s1",
+  "offe_k2_s2",
+  "offe_k2_s3",
+  "offe_k4_s1",
+  "offe_k8_s1",
+  "tsat_k2_s0",
+  "tsat_k2_s1",
+  "tsat_k2_s4",
+  "tsat_k4_s1",
+  "tsat_k4_s2",
+  "tsat_k4_s3",
+  "ttc_k2_s0",
+  "ttc_k2_s1",
+  "ttc_k2_s2",
+  "ttc_k2_s3",
+  "ttc_k2_s4"
+ ]
+}

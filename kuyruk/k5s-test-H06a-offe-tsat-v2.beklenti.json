@@ -1,0 +1,797 @@
+{
+ "_aciklama": "ÖN-KAYIT (E2, kart hipotezler/H06a-K5S.md, keşifsel; konu.md TARİHLİ EK 2026-10-22). Koşumdan ÖNCE yazıldı; değiştirilmez. YALNIZ MEKANİK/VAL KURALLARI. Ana kapı metriği valfs_macro_f1 (val) — her varyant için K4 H06a referans koşum(lar)ının değerine EŞİTLİK (alt = ust = statistics.mean; beklenti_kontrol aynı tam-kesir ortalamayı hesaplar). Koşum-düzeyi D1 bit-bit (val/valfs makro-F1 + doğruluk, Python ==) rakip_kos.py --k5-test içinde: fark → k5_test_RED.json + rc=98, test değerlendirilmez; sarmalayıcı ayrıca bağımsız yeniden denetler (val_bitbit) ve fark varsa rc≠0. D2: secim_sha_K4_ayni (eğitimden önce de denetlenir). D4: gpu_tasma=0. Kuyruk --ilk-hatada-dur ile koşulur (ilk rc≠0'da DUR). TEST METRİĞİ HAKKINDA HİÇBİR KURAL YOK; tavan kuralları (H06a−H04 test, OffE k=2 +0.20, diğer +0.10) YALNIZ 5 seed'lik hücrede analiz betiğinde değerlendirilir, kapıda hesaplanmaz (kart). Aşama 3 son aşama → şef elle `beklenti_kontrol.py --kok WS --kuyruk k5s-test-H06a-offe-tsat --asama 3`.",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN-YERİNE (tam protokol; OffE k=2 s0 — test kipi zincirinin uçtan uca kanıtı) — 1 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart D4"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "test kipi yalnız kısaltılmamış koşum"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256,
+     "kaynak": "kart beklenti taslağı max_len [256,256]"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrics_test_var",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "test kipi devrede"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_bitbit",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D1: val/valfs makro-F1 + doğruluk == K4 H06a koşumu (50/50)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_K4_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D2: secim_sha256 == K4 koşumu (50/50)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_test_beklenen_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart test_n: OffE 3528 / TSAT 593 (data/data_manifest.md)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_emrecan",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "H06a seçim uzayı emrecan@7e10e2fb"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "H06a K4 mekanik alanı"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0,
+     "kaynak": "kart param_sayisi [1.10e8, 1.12e8] (emrecan BERT 110,617,344)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_offe_k2",
+     "alt": 0.6121981315000882,
+     "ust": 0.6121981315000882,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-021727_H06a_setfit_emrecan_emsec_offe_k2_s0 valfs_macro_f1 (seed 0; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ (ızgaranın parçası) — 3 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart D4"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "test kipi yalnız kısaltılmamış koşum"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256,
+     "kaynak": "kart beklenti taslağı max_len [256,256]"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrics_test_var",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "test kipi devrede"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_bitbit",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D1: val/valfs makro-F1 + doğruluk == K4 H06a koşumu (50/50)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_K4_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D2: secim_sha256 == K4 koşumu (50/50)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_test_beklenen_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart test_n: OffE 3528 / TSAT 593 (data/data_manifest.md)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_emrecan",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "H06a seçim uzayı emrecan@7e10e2fb"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "H06a K4 mekanik alanı"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0,
+     "kaynak": "kart param_sayisi [1.10e8, 1.12e8] (emrecan BERT 110,617,344)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k2",
+     "alt": 0.5025483081822896,
+     "ust": 0.5025483081822896,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-021815_H06a_setfit_emrecan_emsec_tsat_k2_s0 valfs_macro_f1 (seed 0; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_offe_k8",
+     "alt": 0.6645891216740507,
+     "ust": 0.6645891216740507,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-022242_H06a_setfit_emrecan_emsec_offe_k8_s1 valfs_macro_f1 (seed 1; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k8",
+     "alt": 0.5021661231169886,
+     "ust": 0.5021661231169886,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-022359_H06a_setfit_emrecan_emsec_tsat_k8_s1 valfs_macro_f1 (seed 1; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM (kalan; ızgaranın parçası) — 46 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 46
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart D4"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "test kipi yalnız kısaltılmamış koşum"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256,
+     "kaynak": "kart beklenti taslağı max_len [256,256]"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrics_test_var",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "test kipi devrede"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_bitbit",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D1: val/valfs makro-F1 + doğruluk == K4 H06a koşumu (50/50)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_K4_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D2: secim_sha256 == K4 koşumu (50/50)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_test_beklenen_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart test_n: OffE 3528 / TSAT 593 (data/data_manifest.md)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_emrecan",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "H06a seçim uzayı emrecan@7e10e2fb"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "H06a K4 mekanik alanı"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0,
+     "kaynak": "kart param_sayisi [1.10e8, 1.12e8] (emrecan BERT 110,617,344)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_offe_k4",
+     "alt": 0.5656205015862157,
+     "ust": 0.5656205015862157,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-022604_H06a_setfit_emrecan_emsec_offe_k4_s0, 20261002-023727_H06a_setfit_emrecan_emsec_offe_k4_s1, 20261002-025053_H06a_setfit_emrecan_emsec_offe_k4_s2, 20261002-030546_H06a_setfit_emrecan_emsec_offe_k4_s3, 20261002-032120_H06a_setfit_emrecan_emsec_offe_k4_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k4",
+     "alt": 0.5334816978971088,
+     "ust": 0.5334816978971088,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-022652_H06a_setfit_emrecan_emsec_tsat_k4_s0, 20261002-023824_H06a_setfit_emrecan_emsec_tsat_k4_s1, 20261002-025150_H06a_setfit_emrecan_emsec_tsat_k4_s2, 20261002-030640_H06a_setfit_emrecan_emsec_tsat_k4_s3, 20261002-032219_H06a_setfit_emrecan_emsec_tsat_k4_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_offe_k8",
+     "alt": 0.6824872534862161,
+     "ust": 0.6824872534862161,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-021843_H06a_setfit_emrecan_emsec_offe_k8_s0, 20261002-025231_H06a_setfit_emrecan_emsec_offe_k8_s2, 20261002-030720_H06a_setfit_emrecan_emsec_offe_k8_s3, 20261002-032257_H06a_setfit_emrecan_emsec_offe_k8_s4 valfs_macro_f1 (seed 0,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k8",
+     "alt": 0.5359389111458742,
+     "ust": 0.5359389111458742,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-022010_H06a_setfit_emrecan_emsec_tsat_k8_s0, 20261002-025340_H06a_setfit_emrecan_emsec_tsat_k8_s2, 20261002-030841_H06a_setfit_emrecan_emsec_tsat_k8_s3, 20261002-032423_H06a_setfit_emrecan_emsec_tsat_k8_s4 valfs_macro_f1 (seed 0,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_offe_k16",
+     "alt": 0.7054462917486913,
+     "ust": 0.7054462917486913,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-022730_H06a_setfit_emrecan_emsec_offe_k16_s0, 20261002-023905_H06a_setfit_emrecan_emsec_offe_k16_s1, 20261002-025440_H06a_setfit_emrecan_emsec_offe_k16_s2, 20261002-030941_H06a_setfit_emrecan_emsec_offe_k16_s3, 20261002-032518_H06a_setfit_emrecan_emsec_offe_k16_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k16",
+     "alt": 0.5802045879825111,
+     "ust": 0.5802045879825111,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-022931_H06a_setfit_emrecan_emsec_tsat_k16_s0, 20261002-024127_H06a_setfit_emrecan_emsec_tsat_k16_s1, 20261002-025639_H06a_setfit_emrecan_emsec_tsat_k16_s2, 20261002-031159_H06a_setfit_emrecan_emsec_tsat_k16_s3, 20261002-032725_H06a_setfit_emrecan_emsec_tsat_k16_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_offe_k32",
+     "alt": 0.7579214545105096,
+     "ust": 0.7579214545105096,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-023104_H06a_setfit_emrecan_emsec_offe_k32_s0, 20261002-024309_H06a_setfit_emrecan_emsec_offe_k32_s1, 20261002-025805_H06a_setfit_emrecan_emsec_offe_k32_s2, 20261002-031333_H06a_setfit_emrecan_emsec_offe_k32_s3, 20261002-032857_H06a_setfit_emrecan_emsec_offe_k32_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k32",
+     "alt": 0.623933902612103,
+     "ust": 0.623933902612103,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-023428_H06a_setfit_emrecan_emsec_tsat_k32_s0, 20261002-024644_H06a_setfit_emrecan_emsec_tsat_k32_s1, 20261002-030139_H06a_setfit_emrecan_emsec_tsat_k32_s2, 20261002-031713_H06a_setfit_emrecan_emsec_tsat_k32_s3, 20261002-033247_H06a_setfit_emrecan_emsec_tsat_k32_s4 valfs_macro_f1 (seed 0,1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_offe_k2",
+     "alt": 0.5848731964262184,
+     "ust": 0.5848731964262184,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-022114_H06a_setfit_emrecan_emsec_offe_k2_s1, 20261002-024928_H06a_setfit_emrecan_emsec_offe_k2_s2, 20261002-030428_H06a_setfit_emrecan_emsec_offe_k2_s3, 20261002-032004_H06a_setfit_emrecan_emsec_offe_k2_s4 valfs_macro_f1 (seed 1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k2",
+     "alt": 0.49395712467855457,
+     "ust": 0.49395712467855457,
+     "kaynak": "kart D1 val bit-bit: K4 referans 20261002-022207_H06a_setfit_emrecan_emsec_tsat_k2_s1, 20261002-025020_H06a_setfit_emrecan_emsec_tsat_k2_s2, 20261002-030516_H06a_setfit_emrecan_emsec_tsat_k2_s3, 20261002-032051_H06a_setfit_emrecan_emsec_tsat_k2_s4 valfs_macro_f1 (seed 1,2,3,4; statistics.mean). Test kipi eğitim yolunu değiştirmez."
+    }
+   ]
+  }
+ },
+ "_referans_esleme": [
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k2",
+   "seed": 0,
+   "asama": 1,
+   "referans_run": "20261002-021727_H06a_setfit_emrecan_emsec_offe_k2_s0",
+   "referans_kuyruk": "k4-t3-H06a",
+   "h04_test_run": "20261003-062029_test_H04_setfit_emrecan_h02sec_offe_k2_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k2",
+   "seed": 0,
+   "asama": 2,
+   "referans_run": "20261002-021815_H06a_setfit_emrecan_emsec_tsat_k2_s0",
+   "referans_kuyruk": "k4-t3-H06a",
+   "h04_test_run": "20261003-062132_test_H04_setfit_emrecan_h02sec_tsat_k2_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k8",
+   "seed": 1,
+   "asama": 2,
+   "referans_run": "20261002-022242_H06a_setfit_emrecan_emsec_offe_k8_s1",
+   "referans_kuyruk": "k4-t3-H06a",
+   "h04_test_run": "20261003-062158_test_H04_setfit_emrecan_h02sec_offe_k8_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k8",
+   "seed": 1,
+   "asama": 2,
+   "referans_run": "20261002-022359_H06a_setfit_emrecan_emsec_tsat_k8_s1",
+   "referans_kuyruk": "k4-t3-H06a",
+   "h04_test_run": "20261003-062330_test_H04_setfit_emrecan_h02sec_tsat_k8_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k4",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-022604_H06a_setfit_emrecan_emsec_offe_k4_s0",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-062426_test_H04_setfit_emrecan_h02sec_offe_k4_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k4",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-022652_H06a_setfit_emrecan_emsec_tsat_k4_s0",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-062536_test_H04_setfit_emrecan_h02sec_tsat_k4_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k8",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-021843_H06a_setfit_emrecan_emsec_offe_k8_s0",
+   "referans_kuyruk": "k4-t3-H06a",
+   "h04_test_run": "20261003-062618_test_H04_setfit_emrecan_h02sec_offe_k8_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k8",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-022010_H06a_setfit_emrecan_emsec_tsat_k8_s0",
+   "referans_kuyruk": "k4-t3-H06a",
+   "h04_test_run": "20261003-062755_test_H04_setfit_emrecan_h02sec_tsat_k8_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k16",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-022730_H06a_setfit_emrecan_emsec_offe_k16_s0",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-062853_test_H04_setfit_emrecan_h02sec_offe_k16_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k16",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-022931_H06a_setfit_emrecan_emsec_tsat_k16_s0",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-063104_test_H04_setfit_emrecan_h02sec_tsat_k16_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k32",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-023104_H06a_setfit_emrecan_emsec_offe_k32_s0",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-063226_test_H04_setfit_emrecan_h02sec_offe_k32_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k32",
+   "seed": 0,
+   "asama": 3,
+   "referans_run": "20261002-023428_H06a_setfit_emrecan_emsec_tsat_k32_s0",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-063605_test_H04_setfit_emrecan_h02sec_tsat_k32_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k2",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-022114_H06a_setfit_emrecan_emsec_offe_k2_s1",
+   "referans_kuyruk": "k4-t3-H06a",
+   "h04_test_run": "20261003-063841_test_H04_setfit_emrecan_h02sec_offe_k2_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k2",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-022207_H06a_setfit_emrecan_emsec_tsat_k2_s1",
+   "referans_kuyruk": "k4-t3-H06a",
+   "h04_test_run": "20261003-063946_test_H04_setfit_emrecan_h02sec_tsat_k2_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k4",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-023727_H06a_setfit_emrecan_emsec_offe_k4_s1",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-064015_test_H04_setfit_emrecan_h02sec_offe_k4_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k4",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-023824_H06a_setfit_emrecan_emsec_tsat_k4_s1",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-064126_test_H04_setfit_emrecan_h02sec_tsat_k4_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k16",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-023905_H06a_setfit_emrecan_emsec_offe_k16_s1",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-064206_test_H04_setfit_emrecan_h02sec_offe_k16_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k16",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-024127_H06a_setfit_emrecan_emsec_tsat_k16_s1",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-064422_test_H04_setfit_emrecan_h02sec_tsat_k16_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k32",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-024309_H06a_setfit_emrecan_emsec_offe_k32_s1",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-064600_test_H04_setfit_emrecan_h02sec_offe_k32_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k32",
+   "seed": 1,
+   "asama": 3,
+   "referans_run": "20261002-024644_H06a_setfit_emrecan_emsec_tsat_k32_s1",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-064958_test_H04_setfit_emrecan_h02sec_tsat_k32_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k2",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-024928_H06a_setfit_emrecan_emsec_offe_k2_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-065249_test_H04_setfit_emrecan_h02sec_offe_k2_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k2",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-025020_H06a_setfit_emrecan_emsec_tsat_k2_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-065354_test_H04_setfit_emrecan_h02sec_tsat_k2_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k4",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-025053_H06a_setfit_emrecan_emsec_offe_k4_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-065421_test_H04_setfit_emrecan_h02sec_offe_k4_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k4",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-025150_H06a_setfit_emrecan_emsec_tsat_k4_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-065536_test_H04_setfit_emrecan_h02sec_tsat_k4_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k8",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-025231_H06a_setfit_emrecan_emsec_offe_k8_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-065612_test_H04_setfit_emrecan_h02sec_offe_k8_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k8",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-025340_H06a_setfit_emrecan_emsec_tsat_k8_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-065742_test_H04_setfit_emrecan_h02sec_tsat_k8_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k16",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-025440_H06a_setfit_emrecan_emsec_offe_k16_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-065840_test_H04_setfit_emrecan_h02sec_offe_k16_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k16",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-025639_H06a_setfit_emrecan_emsec_tsat_k16_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-070045_test_H04_setfit_emrecan_h02sec_tsat_k16_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k32",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-025805_H06a_setfit_emrecan_emsec_offe_k32_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-070220_test_H04_setfit_emrecan_h02sec_offe_k32_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k32",
+   "seed": 2,
+   "asama": 3,
+   "referans_run": "20261002-030139_H06a_setfit_emrecan_emsec_tsat_k32_s2",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-070637_test_H04_setfit_emrecan_h02sec_tsat_k32_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k2",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-030428_H06a_setfit_emrecan_emsec_offe_k2_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-070918_test_H04_setfit_emrecan_h02sec_offe_k2_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k2",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-030516_H06a_setfit_emrecan_emsec_tsat_k2_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-071025_test_H04_setfit_emrecan_h02sec_tsat_k2_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k4",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-030546_H06a_setfit_emrecan_emsec_offe_k4_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-071053_test_H04_setfit_emrecan_h02sec_offe_k4_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k4",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-030640_H06a_setfit_emrecan_emsec_tsat_k4_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-071209_test_H04_setfit_emrecan_h02sec_tsat_k4_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k8",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-030720_H06a_setfit_emrecan_emsec_offe_k8_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-071245_test_H04_setfit_emrecan_h02sec_offe_k8_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k8",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-030841_H06a_setfit_emrecan_emsec_tsat_k8_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-071418_test_H04_setfit_emrecan_h02sec_tsat_k8_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k16",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-030941_H06a_setfit_emrecan_emsec_offe_k16_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-071515_test_H04_setfit_emrecan_h02sec_offe_k16_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k16",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-031159_H06a_setfit_emrecan_emsec_tsat_k16_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-071748_test_H04_setfit_emrecan_h02sec_tsat_k16_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k32",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-031333_H06a_setfit_emrecan_emsec_offe_k32_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-071926_test_H04_setfit_emrecan_h02sec_offe_k32_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k32",
+   "seed": 3,
+   "asama": 3,
+   "referans_run": "20261002-031713_H06a_setfit_emrecan_emsec_tsat_k32_s3",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-072347_test_H04_setfit_emrecan_h02sec_tsat_k32_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k2",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-032004_H06a_setfit_emrecan_emsec_offe_k2_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-072618_test_H04_setfit_emrecan_h02sec_offe_k2_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k2",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-032051_H06a_setfit_emrecan_emsec_tsat_k2_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-072735_test_H04_setfit_emrecan_h02sec_tsat_k2_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k4",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-032120_H06a_setfit_emrecan_emsec_offe_k4_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-072808_test_H04_setfit_emrecan_h02sec_offe_k4_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k4",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-032219_H06a_setfit_emrecan_emsec_tsat_k4_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-072932_test_H04_setfit_emrecan_h02sec_tsat_k4_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k8",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-032257_H06a_setfit_emrecan_emsec_offe_k8_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-073012_test_H04_setfit_emrecan_h02sec_offe_k8_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k8",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-032423_H06a_setfit_emrecan_emsec_tsat_k8_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-073159_test_H04_setfit_emrecan_h02sec_tsat_k8_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k16",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-032518_H06a_setfit_emrecan_emsec_offe_k16_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-073257_test_H04_setfit_emrecan_h02sec_offe_k16_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k16",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-032725_H06a_setfit_emrecan_emsec_tsat_k16_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-073513_test_H04_setfit_emrecan_h02sec_tsat_k16_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_offe_k32",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-032857_H06a_setfit_emrecan_emsec_offe_k32_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-073641_test_H04_setfit_emrecan_h02sec_offe_k32_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k32",
+   "seed": 4,
+   "asama": 3,
+   "referans_run": "20261002-033247_H06a_setfit_emrecan_emsec_tsat_k32_s4",
+   "referans_kuyruk": "k4-t3-H06a-a3",
+   "h04_test_run": "20261003-073959_test_H04_setfit_emrecan_h02sec_tsat_k32_s4"
+  }
+ ],
+ "_komut_farki": "K4 referans komuttan tek fark betik yolu: varyantlar/H06a_emrecan_emsec/varyant_kos.py → varyantlar/K5S_H06a_test/varyant_kos_offe_tsat.py (dondurulmuş H06a sarmalayıcısını değiştirmeden yükleyen ince sarmalayıcı; eğitimden önce D2/test kilidi/D5 denetimi, sonra bilgi alanları) + sonda --k5-test --val-referans <ref>.",
+ "_kod_sha256": {
+  "scripts/rakip_kos.py": "0f7b5bee037b877f52902bad030c3310be543612e3b6e0134d6dd4ecec052339",
+  "varyantlar/H06a_emrecan_emsec/varyant_kos.py": "2b57dc36308ab725e5a2076041a00020691882129376a6d8a66c45ee21143578",
+  "varyantlar/K5S_H06a_test/k5s_ortak.py": "2ada563814019e2e935a58a26085a3fbf04205bc69323acfdf35289495649315",
+  "varyantlar/K5S_H06a_test/varyant_kos_offe_tsat.py": "3b3d507a23abdf3ee6a93aa6c0295f5ced83107136b0f2c3059980008c4a4d95",
+  "varyantlar/K5_H06a_ttc/varyant_kos.py": "6bea01508d679a54c3762030a6a39b70a0ef9402d56b57bce23df06e4d912e2e",
+  "varyantlar/_ortak/ortak.py": "99a90e78306742470f6c17188cf2771c1233477ba21cfb8585af9ca8fc8532cf",
+  "varyantlar/_ortak/t3_ortak.py": "1e8f20b478336b9fea39193d956d4c148e3c7d2b6c0ba39b2db988592b40beb7"
+ },
+ "_kart": {
+  "dosya": "hipotezler/H06a-K5S.md",
+  "sha256": "aa191464f56838e29fe4448c4a49e04321e3b18eb48c7bfcaf28d7f8042953d7",
+  "mtime": "2026-10-22T16:28:54.535956"
+ },
+ "_onkayit": {
+  "dosya": "konu.md",
+  "sha256": "75eba9228a6a9e31b094c5992df720d63edab4438c7d847e5ab14670c16a5150",
+  "madde": "TARİHLİ EK 2026-10-22 (E2)"
+ },
+ "_durdurma": {
+  "D1": "rc=98 (rakip_kos) / sarmalayıcı rc≠0 → --ilk-hatada-dur",
+  "D2": "eğitimden önce SystemExit",
+  "D3": "aşama-1 kapısı (TTC)",
+  "D4": "gpu_tasma kuralı",
+  "D5": "sarmalayıcı: E2 kümülatif > 7.5 sa → başlatmaz (rc≠0)",
+  "kuyruk_kos": "--kademeli --ilk-hatada-dur"
+ },
+ "_test_kilidi": "sonuclar/test-kilidi.json bu üretici tarafından YAZILMADI; sarmalayıcı/rakip_kos eğitimden önce acik=true denetler.",
+ "_tahmin": {
+  "satir": 50,
+  "asama": {
+   "1": 1,
+   "2": 3,
+   "3": 46
+  },
+  "tahmini_sa": 1.31,
+  "zaman_siniri_toplam_sa": 12.5,
+  "kaynak": "aynı (set,k,seed) H04 test koşumunun .done sure_sn'si (aynı konfigürasyon, yalnız seçim farklı); TTC kontrol = kontrol_K5_H04_ilkk_mmpnet_ttc_k2_s0 süresi + 20 sn test çıkarımı"
+ },
+ "_yazildi": "2026-10-22T16:53:06"
+}

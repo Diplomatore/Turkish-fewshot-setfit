@@ -1,0 +1,409 @@
+{
+ "_aciklama": "ÖN-KAYIT (kart hipotezler/H07.md sha256 167f9a5fb77765b5…, 'Beklenti dosyası taslağı'; E3, K5 sonrası keşifsel). Kuyruk başlatılmadan ÖNCE yazıldı; koşum sonrası değiştirilmez. Metrik valfs_macro_f1, yön max. farkli_seedler_farkli: kartta egitilemedi=1 (sabit tahminci) koşumlar muaftır; beklenti_kontrol.py muafiyet desteklemez → A0 bileşiminden (kshot/_ozet.json) DOĞRULANDI: hiçbir aşamada bir hücrenin TÜM seed'leri sabit tahminci değil, kollar_farkli için de aynı (sabit tahminciler yalnız offe k2 s0/k8 s1 [H07], offe k2 s1–2/k4 s1–2 [R]); yine de bu kurallardan biri yalnız sabit tahminci eşitliği yüzünden İHLAL verirse teşhis = meşru (kart). Kartın dizgi eşitlikleri bayraklara çevrildi: secim_gomme = emrecan@7e10e2fb → secim_gomme_dogru (R: gömme yok), metrik_sinif_listesi = C → metrik_sinif_tam, kshot sha = _ozet.json → secim_sha_ozet_ayni. 'kshot_ayni_H01 = 0 en az bir k ≥ 4 hücresinde' koşumdan ÖNCE seçim dosyalarından doğrulandı (40/40; sonuclar/h07_bilesim.md). M7 bütçe: kümülatif E3 > 10 sa → kırpma sırası (1) H07T test+TTC, (2) R TTC k=8, (3) R TTC k=4; > 11 sa → DUR. Öngörü (ölçülmüş yerel sürelerle): {\"A0_A1_sa\": 0.15, \"e3-H07-val_sa\": 2.68, \"e3-H07-test_sa\": 4.2, \"e3-H07-ttc_sa\": 7.95, \"toplam_sa\": 14.98, \"kirpilabilir_sa\": {\"1\": 0.73, \"2\": 0.8, \"3\": 0.43}, \"kirpma_sonrasi_sa\": 13.03, \"tavan_sa\": 10.0, \"dur_sa\": 11.0, \"kaynak\": \"ölçülmüş yerel süreler (.done sure_sn): val = H01 hücre ortalaması; OffE/TSAT test = test_H04 hücre ortalaması; TTC = test_H04 TTC hücre ortalaması; sabit tahminci 25 sn; H07T × n/(k·C)\"} A4 (TTC test kipi): val aynı koşumdan üretilir, referans yok (kart D5). Aşama 1 = M4 TTC kontrol satırı (tabakali + mmpnet + test kipi; ...ayni_ref ve tahmin_testte_ayni_ref = 1; param_sayisi kuralı aşama 1'de yok: mmpnet ≈ 278M) + test_H07/test_R k2 s0. Kuyruk sonu kırpma sırasının tersidir: R k=4, R k=8, H07T. | ŞEF EKİ 2026-10-23 02:30 (koşumdan önce, bu kuyruk için hiçbir koşum yokken; val kuyruğu için kalan satırlar): farkli_seedler_farkli ve kollar_farkli kuralları ÇIKARILDI — kartın (H07.md) önceden tanımlı sabit-tahminci/dejenere muafiyeti beklenti_kontrol.py'de desteklenmiyor; yerine scripts/h07_muafiyet_kontrol.py koşar (eşitlik yalnız dejenere koşumlar arasında + seed başına farklı kshot). Teşhis: sonuclar/teshis-e3-H07-val-asama2.md. Diğer tüm kurallar aynen.",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "_butce": {
+  "A0_A1_sa": 0.15,
+  "e3-H07-val_sa": 2.68,
+  "e3-H07-test_sa": 4.2,
+  "e3-H07-ttc_sa": 7.95,
+  "toplam_sa": 14.98,
+  "kirpilabilir_sa": {
+   "1": 0.73,
+   "2": 0.8,
+   "3": 0.43
+  },
+  "kirpma_sonrasi_sa": 13.03,
+  "tavan_sa": 10.0,
+  "dur_sa": 11.0,
+  "kaynak": "ölçülmüş yerel süreler (.done sure_sn): val = H01 hücre ortalaması; OffE/TSAT test = test_H04 hücre ortalaması; TTC = test_H04 TTC hücre ortalaması; sabit tahminci 25 sn; H07T × n/(k·C)"
+ },
+ "asama": {
+  "1": {
+   "aciklama": "aşama 1: 3 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    },
+    {
+     "tur": "aralik",
+     "varyant": "kontrol_H07_tabakali_mmpnet_ttc_k2",
+     "alt": 0.0,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı gereği [0,1] (duman kısaltılmış; kontrol satırının kesin eşitliği bayraklarla)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07_setfit_emrecan_etksiz_ttc_k2",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07R_setfit_emrecan_etkrast_ttc_k2",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli_etiketsiz",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "etiket_kor_test",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_sinif_tam",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_dogru",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "valfs_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0,
+     "ust": 6600.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_ayni_ref",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik4_ayni_ref",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tahmin_ayni_ref",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_ayni_ref",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tahmin_testte_ayni_ref",
+     "alt": 1,
+     "ust": 1
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "aşama 2: 2 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 2
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07_setfit_emrecan_etksiz_ttc_k2",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07R_setfit_emrecan_etkrast_ttc_k2",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli_etiketsiz",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "etiket_kor_test",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_sinif_tam",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_dogru",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "valfs_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0,
+     "ust": 6600.0
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "aşama 3: 41 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 5
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07_setfit_emrecan_etksiz_ttc_k4",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07_setfit_emrecan_etksiz_ttc_k8",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07_setfit_emrecan_etksiz_ttc_k16",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07_setfit_emrecan_etksiz_ttc_k32",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07_setfit_emrecan_etksiz_ttc_k2",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07R_setfit_emrecan_etkrast_ttc_k2",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07R_setfit_emrecan_etkrast_ttc_k4",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07R_setfit_emrecan_etkrast_ttc_k8",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "test_H07T_setfit_emrecan_etksiz_tamam_ttc_k2",
+     "alt": 0.0427,
+     "ust": 0.98,
+     "kaynak": "alt: en kötü sabit tahmincinin TTC val makro-F1'i 0.0427 (val dağılımı 58/50/56/59/59/58; tüm k — kart taslağı: eksik sınıf meşru). üst: k5-ttc-H04 / k3-baseline-ttc ile aynı (EK 2026-10-02: 0.92 → 0.98; sonuclar/teshis-k3-ttc-tavan.md)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli_etiketsiz",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "etiket_kor_test",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_sinif_tam",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_dogru",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_train_tutarli",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "valfs_macro_f1",
+     "alt": 0,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 0,
+     "ust": 6600.0
+    }
+   ]
+  }
+ }
+}

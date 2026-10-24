@@ -1,0 +1,30 @@
+{
+ "set": "offenseval_tr",
+ "k": 4,
+ "seed": 1,
+ "C": 2,
+ "butce": 8,
+ "kol": "h07t",
+ "yontem": "H07 + P1 tamamlama (her sınıf >= 2; durdurma yalnız satın alınmış etiketlerle)",
+ "kaynak_h07_sha256": "b46cc807987b9d7c0bd4188cd77c1d1b4e03a7fcd4d576e2e0b29843c0eba937",
+ "secim_gomme": "emrecan@7e10e2fb",
+ "tetik": 1,
+ "t_ayni": 0,
+ "ids": [
+  "offtr-33495",
+  "offtr-40361",
+  "offtr-45466",
+  "offtr-20965",
+  "offtr-22811",
+  "offtr-22893",
+  "offtr-31338",
+  "offtr-11815",
+  "offtr-23898"
+ ],
+ "ek_ids": [
+  "offtr-11815"
+ ],
+ "ek_etiket": 1,
+ "havuz_bitti_P0": 0,
+ "gercek_etiket_sayisi": 9
+}

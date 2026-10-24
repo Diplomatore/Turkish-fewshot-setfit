@@ -1,0 +1,16 @@
+{
+ "set": "offenseval_tr",
+ "k": "4",
+ "seed": 4,
+ "n": 8,
+ "ids": [
+  "offtr-41288",
+  "offtr-42347",
+  "offtr-44577",
+  "offtr-42079",
+  "offtr-36457",
+  "offtr-41384",
+  "offtr-42815",
+  "offtr-27348"
+ ]
+}

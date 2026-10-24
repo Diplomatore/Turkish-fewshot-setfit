@@ -1,0 +1,14 @@
+{
+ "set": "tsatweets",
+ "k": "2",
+ "seed": 0,
+ "n": 6,
+ "ids": [
+  "tsat-notr-1212",
+  "tsat-negative-2308",
+  "tsat-negative-1585",
+  "tsat-negative-1701",
+  "tsat-notr-0766",
+  "tsat-negative-2661"
+ ]
+}

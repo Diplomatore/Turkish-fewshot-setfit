@@ -1,0 +1,488 @@
+{
+ "_aciklama": "ÖN-KAYIT (E2, kart hipotezler/H06a-K5S.md, keşifsel). Koşumdan ÖNCE yazıldı; değiştirilmez. YALNIZ MEKANİK KURALLAR. Aşama 1 = kart D3 kontrol satırı: K5S TTC sarmalayıcısının test yolu (kanca; rakip_kos --k5-test bloğunun aynısı) --secim ilk_k + mmpnet ile K3 baseline_setfit_mmpnet_ttc_k2_s0 val'ini (4 anahtar ==; aralik eşitliği) ve K5 test_baseline_setfit_mmpnet_ttc_k2_s0 test tahmin + olasılık vektörünü ve test metriklerini (betikle ==; değer okunmaz) bit-bit üretmeli → değilse aşama 2'ye GEÇİLMEZ. Aşama 2/3 = H06a TTC (25): val referansı YOK (k5-ttc-H06a hiç koşulmadı) → D1 yok; D2 secim_sha_ozet_ayni + koşumdan önce d2_ttc_secim.json 25/25; n_test = n_val = 340; D4 gpu_tasma 0. TTC val değerleri hakkında gate kuralı YOK (kart: öngörülerin tutmaması hiçbir şeyi durdurmaz). TEST METRİĞİ HAKKINDA KURAL YOK. Kuyruk --ilk-hatada-dur ile koşulur. Aşama 3 → şef elle `beklenti_kontrol.py --kok WS --kuyruk k5s-test-H06a-ttc --asama 3`.",
+ "metrik": "valfs_macro_f1",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "D3 KONTROL (TTC test yolu doğrulaması) — 1 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart D4"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "test kipi yalnız kısaltılmamış koşum"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256,
+     "kaynak": "kart beklenti taslağı max_len [256,256]"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrics_test_var",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "test kipi devrede"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "kontrol_K5S_H06a_ilkk_mmpnet_ttc_k2",
+     "alt": 0.5829428538673702,
+     "ust": 0.5829428538673702,
+     "kaynak": "kart D3: K3 20261002-033750_baseline_setfit_mmpnet_ttc_k2_s0 valfs_macro_f1 (bit-bit)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_bitbit",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D3: val 4 anahtar == K3 baseline"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrik_ayni_EB",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "K5_H06a_ttc kontrol alanı (val/valfs makro-F1 == kök)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_ayni_EB",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "ilk_k = create_samples(df,k,seed) = kök baseline k-shot"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kontrol_test_tahmin_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D3: preds_test tahmin vektörü == 20261003-105133_test_baseline_setfit_mmpnet_ttc_k2_s0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kontrol_test_olasilik_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D3: preds_test olasılıkları == 20261003-105133_test_baseline_setfit_mmpnet_ttc_k2_s0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kontrol_test_metrik_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D3: test_* metrikleri == 20261003-105133_test_baseline_setfit_mmpnet_ttc_k2_s0 (betik ==)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_test",
+     "alt": 340,
+     "ust": 340,
+     "kaynak": "kart test_n 340"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_val",
+     "alt": 340,
+     "ust": 340,
+     "kaynak": "kart val_n 340"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 278043648,
+     "ust": 278043648,
+     "kaynak": "K3 baseline mmpnet param_sayisi"
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ (ızgaranın parçası: k2 s0, k2 s1, k8 s1) — 3 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart D4"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "test kipi yalnız kısaltılmamış koşum"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256,
+     "kaynak": "kart beklenti taslağı max_len [256,256]"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrics_test_var",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "test kipi devrede"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D2 (TTC): sha = K5_H06a_ttc/kshot/_ozet.json"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_emrecan",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "seçim uzayı emrecan@7e10e2fb"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "K5_H06a_ttc mekanik alanı"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_test",
+     "alt": 340,
+     "ust": 340,
+     "kaynak": "kart test_n 340"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_val",
+     "alt": 340,
+     "ust": 340,
+     "kaynak": "kart val_n 340"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0,
+     "kaynak": "kart param_sayisi [1.10e8, 1.12e8]"
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM (kalan 22; seed-major) — 22 koşum",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 22
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "gpu_tasma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart D4"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kisaltilmis",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "test kipi yalnız kısaltılmamış koşum"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "max_len",
+     "alt": 256,
+     "ust": 256,
+     "kaynak": "kart beklenti taslağı max_len [256,256]"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "metrics_test_var",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "test kipi devrede"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_sha_ozet_ayni",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "kart D2 (TTC): sha = K5_H06a_ttc/kshot/_ozet.json"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "secim_gomme_emrecan",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "seçim uzayı emrecan@7e10e2fb"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kshot_gecerli",
+     "alt": 1,
+     "ust": 1,
+     "kaynak": "K5_H06a_ttc mekanik alanı"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_test",
+     "alt": 340,
+     "ust": 340,
+     "kaynak": "kart test_n 340"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_val",
+     "alt": 340,
+     "ust": 340,
+     "kaynak": "kart val_n 340"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "param_sayisi",
+     "alt": 110000000.0,
+     "ust": 112000000.0,
+     "kaynak": "kart param_sayisi [1.10e8, 1.12e8]"
+    }
+   ]
+  }
+ },
+ "_satirlar": [
+  {
+   "varyant": "kontrol_K5S_H06a_ilkk_mmpnet_ttc_k2",
+   "seed": 0,
+   "asama": 1,
+   "ebeveyn": "20261003-105133_test_baseline_setfit_mmpnet_ttc_k2_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k2",
+   "seed": 0,
+   "asama": 2,
+   "ebeveyn": "20261003-164919_test_H04_setfit_emrecan_h02sec_ttc_k2_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k2",
+   "seed": 1,
+   "asama": 2,
+   "ebeveyn": "20261003-165215_test_H04_setfit_emrecan_h02sec_ttc_k2_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k8",
+   "seed": 1,
+   "asama": 2,
+   "ebeveyn": "20261003-165518_test_H04_setfit_emrecan_h02sec_ttc_k8_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k4",
+   "seed": 0,
+   "asama": 3,
+   "ebeveyn": "20261003-170504_test_H04_setfit_emrecan_h02sec_ttc_k4_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k8",
+   "seed": 0,
+   "asama": 3,
+   "ebeveyn": "20261003-171019_test_H04_setfit_emrecan_h02sec_ttc_k8_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k16",
+   "seed": 0,
+   "asama": 3,
+   "ebeveyn": "20261003-172002_test_H04_setfit_emrecan_h02sec_ttc_k16_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k32",
+   "seed": 0,
+   "asama": 3,
+   "ebeveyn": "20261003-173837_test_H04_setfit_emrecan_h02sec_ttc_k32_s0"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k4",
+   "seed": 1,
+   "asama": 3,
+   "ebeveyn": "20261003-181500_test_H04_setfit_emrecan_h02sec_ttc_k4_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k16",
+   "seed": 1,
+   "asama": 3,
+   "ebeveyn": "20261003-182015_test_H04_setfit_emrecan_h02sec_ttc_k16_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k32",
+   "seed": 1,
+   "asama": 3,
+   "ebeveyn": "20261003-183842_test_H04_setfit_emrecan_h02sec_ttc_k32_s1"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k2",
+   "seed": 2,
+   "asama": 3,
+   "ebeveyn": "20261003-191506_test_H04_setfit_emrecan_h02sec_ttc_k2_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k4",
+   "seed": 2,
+   "asama": 3,
+   "ebeveyn": "20261003-191808_test_H04_setfit_emrecan_h02sec_ttc_k4_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k8",
+   "seed": 2,
+   "asama": 3,
+   "ebeveyn": "20261003-192330_test_H04_setfit_emrecan_h02sec_ttc_k8_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k16",
+   "seed": 2,
+   "asama": 3,
+   "ebeveyn": "20261003-193306_test_H04_setfit_emrecan_h02sec_ttc_k16_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k32",
+   "seed": 2,
+   "asama": 3,
+   "ebeveyn": "20261003-195136_test_H04_setfit_emrecan_h02sec_ttc_k32_s2"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k2",
+   "seed": 3,
+   "asama": 3,
+   "ebeveyn": "20261003-202805_test_H04_setfit_emrecan_h02sec_ttc_k2_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k4",
+   "seed": 3,
+   "asama": 3,
+   "ebeveyn": "20261003-203106_test_H04_setfit_emrecan_h02sec_ttc_k4_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k8",
+   "seed": 3,
+   "asama": 3,
+   "ebeveyn": "20261003-203628_test_H04_setfit_emrecan_h02sec_ttc_k8_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k16",
+   "seed": 3,
+   "asama": 3,
+   "ebeveyn": "20261003-204600_test_H04_setfit_emrecan_h02sec_ttc_k16_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k32",
+   "seed": 3,
+   "asama": 3,
+   "ebeveyn": "20261003-210441_test_H04_setfit_emrecan_h02sec_ttc_k32_s3"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k2",
+   "seed": 4,
+   "asama": 3,
+   "ebeveyn": "20261003-214109_test_H04_setfit_emrecan_h02sec_ttc_k2_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k4",
+   "seed": 4,
+   "asama": 3,
+   "ebeveyn": "20261003-214402_test_H04_setfit_emrecan_h02sec_ttc_k4_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k8",
+   "seed": 4,
+   "asama": 3,
+   "ebeveyn": "20261003-214920_test_H04_setfit_emrecan_h02sec_ttc_k8_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k16",
+   "seed": 4,
+   "asama": 3,
+   "ebeveyn": "20261003-215908_test_H04_setfit_emrecan_h02sec_ttc_k16_s4"
+  },
+  {
+   "varyant": "test_H06a_setfit_emrecan_emsec_ttc_k32",
+   "seed": 4,
+   "asama": 3,
+   "ebeveyn": "20261003-221757_test_H04_setfit_emrecan_h02sec_ttc_k32_s4"
+  }
+ ],
+ "_komut_farki": "kuyruk/k5-ttc-H06a.jsonl (dondurulmuş, hiç koşulmamış K5 TTC H06a satırları) komutundan tek fark betik yolu: varyantlar/K5_H06a_ttc/varyant_kos.py → varyantlar/K5S_H06a_test/varyant_kos_ttc.py + sonda --k5s-test (sarmalayıcı tüketir, köprüye geçmez). Varyant test_<ad>; kontrol kontrol_K5S_H06a_ilkk_mmpnet_ttc_k2.",
+ "_d2_dogrulama": {
+  "dosya": "varyantlar/K5S_H06a_test/d2_ttc_secim.json",
+  "sha256": "ee7681b07fe8aec1f96e6e95ac48b162e41cc40975d9bf97783973b54ad7ea78",
+  "sonuc": "GEÇTİ"
+ },
+ "_kod_sha256": {
+  "scripts/rakip_kos.py": "0f7b5bee037b877f52902bad030c3310be543612e3b6e0134d6dd4ecec052339",
+  "varyantlar/H06a_emrecan_emsec/varyant_kos.py": "2b57dc36308ab725e5a2076041a00020691882129376a6d8a66c45ee21143578",
+  "varyantlar/K5S_H06a_test/k5s_ortak.py": "2ada563814019e2e935a58a26085a3fbf04205bc69323acfdf35289495649315",
+  "varyantlar/K5S_H06a_test/varyant_kos_ttc.py": "59979fb3916d907381d59a29b5ecf9143d15261dc01f56a27e1f9054501d83d3",
+  "varyantlar/K5_H06a_ttc/varyant_kos.py": "6bea01508d679a54c3762030a6a39b70a0ef9402d56b57bce23df06e4d912e2e",
+  "varyantlar/_ortak/ortak.py": "99a90e78306742470f6c17188cf2771c1233477ba21cfb8585af9ca8fc8532cf",
+  "varyantlar/_ortak/t3_ortak.py": "1e8f20b478336b9fea39193d956d4c148e3c7d2b6c0ba39b2db988592b40beb7"
+ },
+ "_kart": {
+  "dosya": "hipotezler/H06a-K5S.md",
+  "sha256": "aa191464f56838e29fe4448c4a49e04321e3b18eb48c7bfcaf28d7f8042953d7",
+  "mtime": "2026-10-22T16:28:54.535956"
+ },
+ "_onkayit": {
+  "dosya": "konu.md",
+  "sha256": "75eba9228a6a9e31b094c5992df720d63edab4438c7d847e5ab14670c16a5150",
+  "madde": "TARİHLİ EK 2026-10-22 (E2)"
+ },
+ "_durdurma": {
+  "D1": "rc=98 (rakip_kos) / sarmalayıcı rc≠0 → --ilk-hatada-dur",
+  "D2": "eğitimden önce SystemExit",
+  "D3": "aşama-1 kapısı (TTC)",
+  "D4": "gpu_tasma kuralı",
+  "D5": "sarmalayıcı: E2 kümülatif > 7.5 sa → başlatmaz (rc≠0)",
+  "kuyruk_kos": "--kademeli --ilk-hatada-dur"
+ },
+ "_test_kilidi": "sonuclar/test-kilidi.json bu üretici tarafından YAZILMADI; sarmalayıcı/rakip_kos eğitimden önce acik=true denetler.",
+ "_tahmin": {
+  "satir": 26,
+  "asama": {
+   "1": 1,
+   "2": 3,
+   "3": 22
+  },
+  "tahmini_sa": 6.1,
+  "zaman_siniri_toplam_sa": 19.4,
+  "kaynak": "aynı (set,k,seed) H04 test koşumunun .done sure_sn'si (aynı konfigürasyon, yalnız seçim farklı); TTC kontrol = kontrol_K5_H04_ilkk_mmpnet_ttc_k2_s0 süresi + 20 sn test çıkarımı"
+ },
+ "_yazildi": "2026-10-22T16:53:21"
+}

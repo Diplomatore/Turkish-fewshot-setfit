@@ -63,6 +63,9 @@ YONTEMLER = {  # kısa ad → varyant adı (runs/ klasör adındaki)
     "ft_berturk": "baseline_ft_berturk",
     "H04": "H04_setfit_emrecan_h02sec",
 }
+# Keşifsel ek deneyler (konu.md tarihli ek 2026-10-22: E2 H06a-K5S, E3 H07) K5 ana tablosunun parçası DEĞİLDİR;
+# yalnız bu adlandırılmış öneklerle atlanır, başka tanınmayan varyant yine DUR verir.
+KESIFSEL_VARYANTLAR = ("H01_setfit_emrecan", "H06a_setfit_emrecan_emsec", "H07_setfit_emrecan_etksiz", "H07R_setfit_emrecan_etkrast")
 YONTEM_ETIKET = {"setfit_mmpnet": "SetFit-mmpnet", "ft_berturk": "FT-BERTurk", "H04": "H04 (SetFit-emrecan + k-means)"}
 SETLER = ["offe", "tsat", "ttc"]
 SET_ETIKET = {"offe": "OffensEval-TR", "tsat": "TSATweets", "ttc": "TTC-3600"}
@@ -206,6 +209,8 @@ def main():
         if not m:
             dur(f"tanınmayan test koşum adı: {d.name}")
         var = m["var"]
+        if var in KESIFSEL_VARYANTLAR:
+            continue
         yk = [kk for kk, vv in YONTEMLER.items() if vv == var]
         if not yk:
             dur(f"beklenmeyen varyant: {d.name}")

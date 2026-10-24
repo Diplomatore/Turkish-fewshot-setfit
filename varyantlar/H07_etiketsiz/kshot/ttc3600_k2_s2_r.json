@@ -1,0 +1,26 @@
+{
+ "set": "ttc3600",
+ "k": 2,
+ "seed": 2,
+ "C": 6,
+ "butce": 12,
+ "havuz": "df_train[['id','text']].sample(n=10*k*C, random_state=seed)",
+ "havuz_n": 120,
+ "havuz_sha256": "a100fafe3b3541b2197544182f57bdc52ccf5c2ca1fb8b09e354505031111fda",
+ "kol": "r",
+ "yontem": "havuz_oneki (= df_train.sample(n=k*C, random_state=seed))",
+ "ids": [
+  "ttc3600-teknoloji-375",
+  "ttc3600-saglik-071",
+  "ttc3600-siyaset-291",
+  "ttc3600-ekonomi-116",
+  "ttc3600-teknoloji-005",
+  "ttc3600-siyaset-262",
+  "ttc3600-saglik-293",
+  "ttc3600-spor-074",
+  "ttc3600-kultursanat-045",
+  "ttc3600-spor-452",
+  "ttc3600-saglik-558",
+  "ttc3600-spor-012"
+ ]
+}

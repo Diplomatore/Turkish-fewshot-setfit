@@ -1,0 +1,38 @@
+{
+  "run_id": "20261023-040527_H07_setfit_emrecan_etksiz_offe_k4_s4",
+  "varyant": "H07_setfit_emrecan_etksiz_offe_k4",
+  "seed": "4",
+  "etiket": "H07 A2 val — kol H07 (global k-means emrecan), etiket bütçesi 8, sınıf sayımı [4, 4] — offenseval_tr k=4",
+  "ebeveyn": "20261001-191625_H01_setfit_emrecan_offe_k4_s4",
+  "hipotez": "H07",
+  "kuyruk": "e3-H07-val-v2",
+  "asama": 3,
+  "kural": {
+    "nan_kes": true,
+    "sabit_sn": 900,
+    "ilerleme_zorunlu_sn": 900
+  },
+  "komut": [
+    "python",
+    "varyantlar/H07_etiketsiz/varyant_kos.py",
+    "--kol",
+    "h07",
+    "--yontem",
+    "setfit",
+    "--model",
+    "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+    "--set",
+    "offenseval_tr",
+    "--k",
+    "4",
+    "--max-len",
+    "256",
+    "--seed",
+    "4",
+    "--out",
+    "runs\\20261023-040527_H07_setfit_emrecan_etksiz_offe_k4_s4/metrics.json"
+  ],
+  "cwd": "",
+  "baslangic": "2026-10-23T04:05:30",
+  "makine": "<makine>"
+}

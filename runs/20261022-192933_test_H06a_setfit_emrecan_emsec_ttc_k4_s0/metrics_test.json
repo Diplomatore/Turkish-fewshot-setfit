@@ -1,0 +1,70 @@
+{
+ "test_accuracy": 0.9176470588235294,
+ "test_macro_f1": 0.9182428480843923,
+ "test_f1_ekonomi": 0.8807339449541285,
+ "test_f1_kultursanat": 0.9607843137254902,
+ "test_f1_saglik": 0.9107142857142857,
+ "test_f1_siyaset": 0.8943089430894309,
+ "test_f1_spor": 0.9411764705882353,
+ "test_f1_teknoloji": 0.9217391304347826,
+ "test_karisiklik": [
+  [
+   48,
+   2,
+   0,
+   3,
+   2,
+   3
+  ],
+  [
+   0,
+   49,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   51,
+   4,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   2,
+   55,
+   1,
+   0
+  ],
+  [
+   2,
+   0,
+   0,
+   1,
+   56,
+   0
+  ],
+  [
+   0,
+   1,
+   3,
+   1,
+   0,
+   53
+  ]
+ ],
+ "n_test": 340,
+ "val_bitbit": null,
+ "val_referans": null,
+ "val_referans_yok": "H06a TTC val koşumu yok (k5-ttc-H06a KAPANDI); val bu koşumun kendi çıktısı (kart H06a-K5S)",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "test_kipi": "K5S sarmalayıcı kancası (rakip_kos --k5-test bloğunun aynısı)",
+ "val_macro_f1": 0.9084702556718978,
+ "valfs_macro_f1": 0.9084702556718978,
+ "val_accuracy": 0.9088235294117647,
+ "valfs_accuracy": 0.9088235294117647
+}

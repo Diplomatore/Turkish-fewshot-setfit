@@ -1,0 +1,18 @@
+{
+ "set": "offenseval_tr",
+ "k": 2,
+ "seed": 2,
+ "C": 2,
+ "butce": 4,
+ "havuz": "df_train[['id','text']].sample(n=10*k*C, random_state=seed)",
+ "havuz_n": 40,
+ "havuz_sha256": "21177e0c684a85e81f5872d8d5e701f7add6ea43499e38483974480dfb7ef5dc",
+ "kol": "r",
+ "yontem": "havuz_oneki (= df_train.sample(n=k*C, random_state=seed))",
+ "ids": [
+  "offtr-44027",
+  "offtr-23079",
+  "offtr-42835",
+  "offtr-43978"
+ ]
+}

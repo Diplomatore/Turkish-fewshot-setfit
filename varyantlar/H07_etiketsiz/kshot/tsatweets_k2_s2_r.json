@@ -1,0 +1,20 @@
+{
+ "set": "tsatweets",
+ "k": 2,
+ "seed": 2,
+ "C": 3,
+ "butce": 6,
+ "havuz": "df_train[['id','text']].sample(n=10*k*C, random_state=seed)",
+ "havuz_n": 60,
+ "havuz_sha256": "b582ce050745a20b358e25d5c2548963858090cf3bff93df7cd78e4f952a20bf",
+ "kol": "r",
+ "yontem": "havuz_oneki (= df_train.sample(n=k*C, random_state=seed))",
+ "ids": [
+  "tsat-negative-1646",
+  "tsat-notr-0675",
+  "tsat-negative-0736",
+  "tsat-positive-0296",
+  "tsat-negative-1715",
+  "tsat-positive-0837"
+ ]
+}

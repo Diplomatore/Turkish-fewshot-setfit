@@ -1,0 +1,24 @@
+{
+ "test_accuracy": 0.8214285714285714,
+ "test_macro_f1": 0.5689871827092234,
+ "test_f1_NOT": 0.8988439306358381,
+ "test_f1_OFF": 0.2391304347826087,
+ "test_karisiklik": [
+  [
+   2799,
+   13
+  ],
+  [
+   617,
+   99
+  ]
+ ],
+ "n_test": 3528,
+ "val_bitbit": 1,
+ "val_referans": "runs\\20261023-024800_H07R_setfit_emrecan_etkrast_offe_k32_s1\\metrics.json",
+ "test_kilidi_sha256": "73ee2fd61d466425233654e5183c4886f1f59ab0465b1927b3264963adfe3bf6",
+ "val_macro_f1": 0.5227644798199913,
+ "valfs_macro_f1": 0.38660209846650523,
+ "val_accuracy": 0.8197857592942659,
+ "valfs_accuracy": 0.525
+}

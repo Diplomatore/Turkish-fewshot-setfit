@@ -1,0 +1,38 @@
+{
+ "set": "ttc3600",
+ "k": 2,
+ "seed": 2,
+ "C": 6,
+ "butce": 12,
+ "kol": "h07t",
+ "yontem": "H07 + P1 tamamlama (her sınıf >= 2; durdurma yalnız satın alınmış etiketlerle)",
+ "kaynak_h07_sha256": "8db1d69e433ddab897ee62244afcc663ffdbd981306d5c9d16a2e42237d79f9b",
+ "secim_gomme": "emrecan@7e10e2fb",
+ "tetik": 1,
+ "t_ayni": 0,
+ "ids": [
+  "ttc3600-siyaset-291",
+  "ttc3600-ekonomi-116",
+  "ttc3600-kultursanat-045",
+  "ttc3600-teknoloji-263",
+  "ttc3600-saglik-347",
+  "ttc3600-saglik-104",
+  "ttc3600-kultursanat-014",
+  "ttc3600-saglik-142",
+  "ttc3600-teknoloji-110",
+  "ttc3600-ekonomi-600",
+  "ttc3600-siyaset-438",
+  "ttc3600-spor-148",
+  "ttc3600-teknoloji-520",
+  "ttc3600-ekonomi-075",
+  "ttc3600-spor-199"
+ ],
+ "ek_ids": [
+  "ttc3600-saglik-104",
+  "ttc3600-teknoloji-263",
+  "ttc3600-spor-199"
+ ],
+ "ek_etiket": 3,
+ "havuz_bitti_P0": 0,
+ "gercek_etiket_sayisi": 15
+}

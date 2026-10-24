@@ -1,0 +1,14 @@
+{
+ "govde": "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+ "sha": "7e10e2fbd7627fd0228eb2dbdc9e9da264442bbe",
+ "max_seq_length": 256,
+ "pooling": "mean",
+ "l2_normalize": true,
+ "cihaz": "cpu",
+ "thread": 4,
+ "torch": "2.5.1+cu121",
+ "n": 3085,
+ "kapsam": "5 seed x k=32 havuz birlesimi (yalniz train)",
+ "guncelleme": "2026-10-22T16:46:59",
+ "sure_sn": 100.1
+}

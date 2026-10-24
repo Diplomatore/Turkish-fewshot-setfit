@@ -1,0 +1,39 @@
+{
+  "run_id": "20261022-174029_test_H06a_setfit_emrecan_emsec_offe_k4_s2",
+  "varyant": "test_H06a_setfit_emrecan_emsec_offe_k4",
+  "seed": "2",
+  "etiket": "E2 K5S TEST (kart H06a-K5S; keşifsel) — H06a_setfit_emrecan_emsec_offe_k4 s2: yeniden eğitim + val bit-bit (ref 20261002-025053_H06a_setfit_emrecan_emsec_offe_k4_s2) + test",
+  "ebeveyn": "20261002-025053_H06a_setfit_emrecan_emsec_offe_k4_s2",
+  "hipotez": "H06a-K5S",
+  "kuyruk": "k5s-test-H06a-offe-tsat",
+  "asama": 3,
+  "kural": {
+    "nan_kes": true,
+    "sabit_sn": 900,
+    "ilerleme_zorunlu_sn": 900
+  },
+  "komut": [
+    "python",
+    "varyantlar/K5S_H06a_test/varyant_kos_offe_tsat.py",
+    "--yontem",
+    "setfit",
+    "--model",
+    "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+    "--set",
+    "offenseval_tr",
+    "--k",
+    "4",
+    "--max-len",
+    "256",
+    "--seed",
+    "2",
+    "--out",
+    "runs\\20261022-174029_test_H06a_setfit_emrecan_emsec_offe_k4_s2/metrics.json",
+    "--k5-test",
+    "--val-referans",
+    "runs\\20261002-025053_H06a_setfit_emrecan_emsec_offe_k4_s2\\metrics.json"
+  ],
+  "cwd": "",
+  "baslangic": "2026-10-22T17:40:32",
+  "makine": "<makine>"
+}

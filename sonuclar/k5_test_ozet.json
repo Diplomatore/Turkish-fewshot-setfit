@@ -1,6 +1,6 @@
 {
  "uretildi": "scripts/k5_test_tablo.py",
- "betik_sha256": "874b4b5a1a9324616b8dea45fe3e82811ddf749bd859580b8f2d66506a2e1ad9",
+ "betik_sha256": "1677e57b977cda284819d7464c56320e9da8a1a45c553f691f601852090d4d88",
  "girdi_sha256": {
   "yakin_kopya_idleri.json": "7e97b82eb22ae1873aa2c29a8914550e0851db965ce1095f88b01150c3405708",
   "karar-K5-ttc.md": "1df39c6f2839d4ad98feee7b493caf6f19edcb8bc669ba7d937e363f6cd19b85",

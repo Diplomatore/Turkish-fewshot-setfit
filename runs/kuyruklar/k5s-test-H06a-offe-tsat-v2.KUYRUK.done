@@ -1,0 +1,42 @@
+{
+  "kuyruk": "k5s-test-H06a-offe-tsat-v2",
+  "toplam": 4,
+  "koşulan": 4,
+  "basarili": 4,
+  "basarisiz": 0,
+  "sure_sn": 950.8,
+  "bitis": "2026-10-22T19:03:36",
+  "kademeli": true,
+  "durduruldu_asama": null,
+  "kapi_raporlari": [],
+  "sonuclar": [
+    {
+      "sira": 0,
+      "varyant": "test_H06a_setfit_emrecan_emsec_offe_k16",
+      "seed": "4",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 1,
+      "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k16",
+      "seed": "4",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 2,
+      "varyant": "test_H06a_setfit_emrecan_emsec_offe_k32",
+      "seed": "4",
+      "asama": 3,
+      "rc": 0
+    },
+    {
+      "sira": 3,
+      "varyant": "test_H06a_setfit_emrecan_emsec_tsat_k32",
+      "seed": "4",
+      "asama": 3,
+      "rc": 0
+    }
+  ]
+}

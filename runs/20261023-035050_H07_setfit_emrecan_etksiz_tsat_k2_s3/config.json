@@ -1,0 +1,38 @@
+{
+  "run_id": "20261023-035050_H07_setfit_emrecan_etksiz_tsat_k2_s3",
+  "varyant": "H07_setfit_emrecan_etksiz_tsat_k2",
+  "seed": "3",
+  "etiket": "H07 A2 val — kol H07 (global k-means emrecan), etiket bütçesi 6, sınıf sayımı [2, 2, 2] — tsatweets k=2",
+  "ebeveyn": "20261001-190057_H01_setfit_emrecan_tsat_k2_s3",
+  "hipotez": "H07",
+  "kuyruk": "e3-H07-val-v2",
+  "asama": 3,
+  "kural": {
+    "nan_kes": true,
+    "sabit_sn": 900,
+    "ilerleme_zorunlu_sn": 900
+  },
+  "komut": [
+    "python",
+    "varyantlar/H07_etiketsiz/varyant_kos.py",
+    "--kol",
+    "h07",
+    "--yontem",
+    "setfit",
+    "--model",
+    "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
+    "--set",
+    "tsatweets",
+    "--k",
+    "2",
+    "--max-len",
+    "256",
+    "--seed",
+    "3",
+    "--out",
+    "runs\\20261023-035050_H07_setfit_emrecan_etksiz_tsat_k2_s3/metrics.json"
+  ],
+  "cwd": "",
+  "baslangic": "2026-10-23T03:50:53",
+  "makine": "<makine>"
+}
