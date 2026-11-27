@@ -3,25 +3,25 @@
 ## Summary (English)
 
 Code and evidence for the (unpublished, 2026) paper *"SetFit for Turkish few-shot text classification: a
-language-specific sentence body and clustering-based example selection"*. On three Turkish tasks
+language-specific sentence encoder and clustering-based sample selection"*. On three Turkish tasks
 (OffensEval-TR, TSATweets, TTC-3600) with k = 2…32 examples per class and 5 seeds, we replace SetFit's
-multilingual body with a Turkish NLI/STS sentence encoder and pick the k-shot examples via within-class k-means
+multilingual encoder with a Turkish NLI/STS sentence encoder and pick the k-shot examples via within-class k-means
 in the multilingual embedding space. All hypotheses were pre-registered before running; this repository holds the
 code, pre-registration cards, frozen k-shot selections, split ID lists and per-run metrics — but **no dataset text**.
 The rest of this README is in Turkish.
 
 ## Amaç
 
-Bu depo, *"Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Gövdesi ve Kümeleme Tabanlı Örnek Seçimi"* makalesinin (yayımlanmamış, 2026) deney kodunu ve kanıt dosyalarını içerir. Soru şudur:
-SetFit'in eğitim amacına dokunmadan yalnız iki adımı — **cümle gövdesi** (çok dilli `paraphrase-multilingual-mpnet`
+Bu depo, *"Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Kodlayıcı ve Kümeleme Tabanlı Örnek Seçimi"* makalesinin (yayımlanmamış, 2026) deney kodunu ve kanıt dosyalarını içerir. Soru şudur:
+SetFit'in eğitim amacına dokunmadan yalnız iki adımı — **cümle kodlayıcı** (çok dilli `paraphrase-multilingual-mpnet`
 → Türkçe NLI-STS `emrecan/bert-base-turkish-cased-mean-nli-stsb-tr`) ve **k-shot örnek seçimi** (rastgele →
-sınıf başına 10k adaylık havuzdan, çok dilli gövdenin uzayında sınıf içi k-means'in merkeze en yakın üyesi) —
+sınıf başına 10k adaylık havuzdan, çok dilli kodlayıcının uzayında sınıf içi k-means'in merkeze en yakın üyesi) —
 değiştirmek, Türkçe az-örnekli sınıflandırmada makro-F1'i ne kadar iyileştirir? Nihai yapılandırma **H04**'tür
 (iki değişikliğin birleşimi); rakipler resmî kodla koşulan kök SetFit ve BERTurk standart ince ayarıdır (FT).
 
 **Gerçek hayat senaryosu (kısaca):** Bir kurum yeni bir Türkçe sınıflandırma ihtiyacı için (ör. müşteri
 mesajlarında hakaret tespiti, haber kategorisi) yalnız sınıf başına birkaç düzine örnek etiketleyebiliyor ve tek
-bir tüketici GPU'su (4 GB) ile çalışıyor. Bu kod, böyle bir ekibin hangi gövdeyle başlaması ve etiketlenmiş küçük
+bir tüketici GPU'su (4 GB) ile çalışıyor. Bu kod, böyle bir ekibin hangi kodlayıcıyla başlaması ve etiketlenmiş küçük
 bir havuzdan hangi örnekleri eğitime alması gerektiğini, aynı tohumlarla eşleştirilmiş ve ön-kayıtlı bir
 karşılaştırmayla gösterir.
 
@@ -62,8 +62,8 @@ Modeller (Hugging Face, revizyonu sabit; koşumlar varsayılan olarak **çevrimd
 
 | Model | Revizyon | Rol |
 |---|---|---|
-| `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | `4328cf26390c` | kök SetFit gövdesi + k-means seçim uzayı |
-| `emrecan/bert-base-turkish-cased-mean-nli-stsb-tr` | `7e10e2fbd762` | önerilen Türkçe gövde (H01/H04) |
+| `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | `4328cf26390c` | kök SetFit kodlayıcısı + k-means seçim uzayı |
+| `emrecan/bert-base-turkish-cased-mean-nli-stsb-tr` | `7e10e2fbd762` | önerilen Türkçe kodlayıcı (H01/H04) |
 | `dbmdz/bert-base-turkish-cased` | `b6e1de16c983` | BERTurk ince ayar rakibi (FT) |
 | `intfloat/multilingual-e5-base` | `d12875059715` | H05a/H05b (öldürülen kartlar) |
 | `sentence-transformers/paraphrase-mpnet-base-v2` | `6cc9279c672d` | kapı A (İngilizce replikasyon) |
@@ -91,7 +91,7 @@ python scripts/veri_hazirla.py     # indirir, sha256 doğrular, data/splits/*.js
 
 ## Bir koşumu yeniden üretmek
 
-Örnek: H04 (Türkçe gövde + dondurulmuş k-means seçimi), TSATweets, k = 8, tohum 0, validation:
+Örnek: H04 (Türkçe kodlayıcı + dondurulmuş k-means seçimi), TSATweets, k = 8, tohum 0, validation:
 
 ```bash
 python orkestra/kosum.py --kok . --varyant H04_setfit_emrecan_h02sec_tsat_k8 --seed 0 --gpu-zorunlu -- \
@@ -158,11 +158,11 @@ data/                   README + bölme kimlikleri + ham dosya kilidi + manifest
 scripts/                veri_hazirla.py · rakip_kos.py (rakip köprüsü) · kuyruk üreticileri · analiz/tablo betikleri
 varyantlar/
   _ortak/               sarmalayıcıların ortak yardımcıları
-  H01_setfit_emrecan/   Türkçe gövde
+  H01_setfit_emrecan/   Türkçe kodlayıcı
   H02_kmeans/           k-means seçimi (sec.py) + dondurulmuş kshot/*.json
   H03_metasil/          önişleme (öldürüldü)
-  H04_emrecan_h02sec/   NİHAİ: Türkçe gövde + H02 seçimi
-  H05a/H05b_e5_*        multilingual-e5 gövdesi (öldürüldü)
+  H04_emrecan_h02sec/   NİHAİ: Türkçe kodlayıcı + H02 seçimi
+  H05a/H05b_e5_*        multilingual-e5 kodlayıcısı (öldürüldü)
   H06a/H06b_*           seçim varyantları
   K5_*_ttc[_test]/      K5 TTC genelleme ve test sarmalayıcıları
 orkestra/               kosum.py (koşum sarmalayıcısı + damga) · kuyruk.py · beklenti_kontrol.py · leaderboard.py ·
@@ -180,14 +180,14 @@ buna göre (`WS / "orkestra"`) değiştirildi — başka kod değişikliği yokt
 ## Donanım
 
 Tüm koşumlar tek bir **NVIDIA GeForce GTX 1650 (4 GB)** üzerinde yapıldı (sürücü 555.97, Windows 11, 15,9 GB RAM).
-4 GB'a sığmak için SetFit kollarında gövdenin giriş sözcük gömmeleri donuk tutulur ve gradyan checkpoint kullanılır
+4 GB'a sığmak için SetFit kollarında kodlayıcının giriş sözcük gömmeleri donuk tutulur ve gradyan checkpoint kullanılır
 (`--dondur-gomme`, `--grad-ckpt`; etkisi kapı A'da ölçüldü, `sonuclar/replikasyon-*.md`). GTX 1650'de AMP yavaş
 olduğundan FP32 kullanıldı. Koşum başına süre ve bellek tepeleri `runs/*/metrics.json` ve
 `sonuclar/makale/maliyet.csv`'dedir.
 
 ## Lisans
 
-Kod ve belgeler: **MIT** (`LICENSE`), © 2026 Kürşat Küçükay, İlker Yoncacı, Ufuk Asil.
+Kod ve belgeler: **MIT** (`LICENSE`), © 2026 Kürşat Küçükay, Ufuk Asil.
 
 | Veri / bileşen | Lisans | Depoda |
 |---|---|---|
@@ -196,7 +196,7 @@ Kod ve belgeler: **MIT** (`LICENSE`), © 2026 Kürşat Küçükay, İlker Yoncac
 | TSATweets (Külcü, GitHub) | belirtilmemiş — araştırma amaçlı; yeniden dağıtılmaz | yalnız kimlik + sha256 |
 | SetFit/sst5, SetFit/SentEval-CR | HF kartında belirtilmemiş (SST: Socher ve ark. 2013; CR: Hu & Liu 2004) | yalnız sha256 |
 | SetFit (Tunstall ve ark. 2022) | Apache-2.0 | kopyalanmadı; `setfit==1.2.0` |
-| Gövde modelleri | model kartlarındaki lisanslar | kopyalanmadı |
+| Kodlayıcı modelleri | model kartlarındaki lisanslar | kopyalanmadı |
 
 ## Atıf
 
@@ -204,8 +204,8 @@ Makale henüz yayımlanmadı; künye kabulde eklenecek. Şimdilik `CITATION.cff`
 
 ```bibtex
 @unpublished{kucukay2026setfitturkce,
-  title  = {Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Gövdesi ve Kümeleme Tabanlı Örnek Seçimi},
-  author = {K{\"u}{\c{c}}{\"u}kay, K{\"u}r{\c{s}}at and Yoncac{\i}, {\.I}lker and Asil, Ufuk},
+  title  = {Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Kodlayıcı ve Kümeleme Tabanlı Örnek Seçimi},
+  author = {K{\"u}{\c{c}}{\"u}kay, K{\"u}r{\c{s}}at and Asil, Ufuk},
   note   = {Yayımlanmamış makale, Ostim Teknik Üniversitesi},
   year   = {2026}
 }

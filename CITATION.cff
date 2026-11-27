@@ -10,9 +10,6 @@ authors:
     family-names: "Küçükay"
     affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
     email: "250801012@ostimteknik.edu.tr"
-  - given-names: "İlker"
-    family-names: "Yoncacı"
-    affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
   - given-names: "Ufuk"
     family-names: "Asil"
     affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
@@ -25,7 +22,7 @@ keywords:
   - k-means example selection
 preferred-citation:
   type: article
-  title: "Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Gövdesi ve Kümeleme Tabanlı Örnek Seçimi"
+  title: "Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Kodlayıcı ve Kümeleme Tabanlı Örnek Seçimi"
   status: preprint
   notes: "Yayımlanmamış makale (2026); dergi/künye bilgisi kabulde eklenecektir."
   year: 2026
@@ -34,9 +31,6 @@ preferred-citation:
       family-names: "Küçükay"
       affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
       email: "250801012@ostimteknik.edu.tr"
-    - given-names: "İlker"
-      family-names: "Yoncacı"
-      affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
     - given-names: "Ufuk"
       family-names: "Asil"
       affiliation: "Ostim Technical University, Department of Software Engineering, Ankara, Türkiye"
