@@ -1,55 +1,57 @@
 # turkish-fewshot-setfit
 
-## Summary (English)
+## Summary
 
-Code and evidence for the (unpublished, 2026) paper *"SetFit for Turkish few-shot text classification: a
-language-specific sentence encoder and clustering-based sample selection"*. On three Turkish tasks
-(OffensEval-TR, TSATweets, TTC-3600) with k = 2…32 examples per class and 5 seeds, we replace SetFit's
-multilingual encoder with a Turkish NLI/STS sentence encoder and pick the k-shot examples via within-class k-means
-in the multilingual embedding space. All hypotheses were pre-registered before running; this repository holds the
-code, pre-registration cards, frozen k-shot selections, split ID lists and per-run metrics — but **no dataset text**.
-The rest of this README is in Turkish.
+This repository accompanies the paper
+*"SetFit for Turkish Few-Shot Text Classification: A Language-Specific Sentence Encoder and Clustering-Based Sample Selection"*
+(submitted manuscript; not yet published). The experiments keep
+SetFit's training procedure as it is and change two components only: the sentence encoder and the way the few labelled
+training examples are drawn. Evaluation covers three Turkish datasets (OffensEval-TR, TSATweets, TTC-3600), five
+values of k between 2 and 32 per class and five seeds. Every hypothesis was registered before it was run; the
+repository contains code, pre-registration cards, frozen k-shot selections, split ID lists and per-run metrics, but
+**no dataset text**.
 
-## Amaç
+## Purpose
 
-Bu depo, *"Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Kodlayıcı ve Kümeleme Tabanlı Örnek Seçimi"* makalesinin (yayımlanmamış, 2026) deney kodunu ve kanıt dosyalarını içerir. Soru şudur:
-SetFit'in eğitim amacına dokunmadan yalnız iki adımı — **cümle kodlayıcı** (çok dilli `paraphrase-multilingual-mpnet`
-→ Türkçe NLI-STS `emrecan/bert-base-turkish-cased-mean-nli-stsb-tr`) ve **k-shot örnek seçimi** (rastgele →
-sınıf başına 10k adaylık havuzdan, çok dilli kodlayıcının uzayında sınıf içi k-means'in merkeze en yakın üyesi) —
-değiştirmek, Türkçe az-örnekli sınıflandırmada makro-F1'i ne kadar iyileştirir? Nihai yapılandırma **H04**'tür
-(iki değişikliğin birleşimi); rakipler resmî kodla koşulan kök SetFit ve BERTurk standart ince ayarıdır (FT).
+This repository holds the experiment code and evidence files of the paper
+*"SetFit for Turkish Few-Shot Text Classification: A Language-Specific Sentence Encoder and Clustering-Based Sample Selection"*
+(submitted manuscript; not yet published). The question is: leaving SetFit's training objective untouched, how much does changing only two
+steps improve macro-F1 in Turkish few-shot classification? The two steps are the **sentence encoder** (multilingual
+`paraphrase-multilingual-mpnet` → Turkish NLI-STS `emrecan/bert-base-turkish-cased-mean-nli-stsb-tr`) and **k-shot
+example selection** (random → from a pool of 10k candidates per class, the member closest to the centroid of
+within-class k-means in the multilingual encoder's space). The final configuration is **H04** (the combination of both
+changes); the baselines are vanilla SetFit, run with the official code, and standard BERTurk fine-tuning (FT).
 
-**Gerçek hayat senaryosu (kısaca):** Bir kurum yeni bir Türkçe sınıflandırma ihtiyacı için (ör. müşteri
-mesajlarında hakaret tespiti, haber kategorisi) yalnız sınıf başına birkaç düzine örnek etiketleyebiliyor ve tek
-bir tüketici GPU'su (4 GB) ile çalışıyor. Bu kod, böyle bir ekibin hangi kodlayıcıyla başlaması ve etiketlenmiş küçük
-bir havuzdan hangi örnekleri eğitime alması gerektiğini, aynı tohumlarla eşleştirilmiş ve ön-kayıtlı bir
-karşılaştırmayla gösterir.
+**Real-world scenario (in brief):** An organisation facing a new Turkish classification need (e.g. detecting insults in
+customer messages, news categorisation) can label only a few dozen examples per class and works with a single consumer
+GPU (4 GB). Through a seed-matched, pre-registered comparison, this code shows such a team which encoder to start with
+and which examples to take from a small labelled pool for training.
 
-Deney süreci ön-kayıtlıdır: her hipotez kartı (`hipotezler/`) koşumdan önce beklenen etki ve öldürme kuralıyla
-yazıldı; test kümesi seçim döngüsü bitene kadar kilitli tutuldu (`sonuclar/test-kilidi.json`, `konu.md` ÖN-KAYIT
-ve tarihli ekler).
+The experimental process is pre-registered: each hypothesis card (`hipotezler/`) was written before its runs, with the
+expected effect and a kill rule; the test set was kept locked until the selection loop had finished
+(`sonuclar/test-kilidi.json`, the `ÖN-KAYIT` (pre-registration) section of `konu.md` and its dated addenda).
 
-## Kurulum
+## Installation
 
-Gereksinim: **Python 3.11** (deneyler 3.11.16 ile koşuldu), NVIDIA GPU + CUDA 12.1 sürücüsü (CPU'da analiz
-betikleri çalışır, eğitim koşumları `--gpu-zorunlu` ile reddedilir).
+Requirements: **Python 3.11** (experiments were run with 3.11.16), NVIDIA GPU + CUDA 12.1 driver (analysis scripts
+run on CPU; training runs are refused under `--gpu-zorunlu`).
 
 ```bash
-python -m venv .venv          # veya: uv venv .venv -p 3.11
+python -m venv .venv          # or: uv venv .venv -p 3.11
 source .venv/Scripts/activate # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-`requirements.txt`, `env/requirements.lock`'taki 58 paketin birebir sürümüdür (torch 2.5.1+cu121, setfit 1.2.0,
-transformers 4.57.6, sentence-transformers 5.7.0, scikit-learn 1.9.1). Not: kod ve kuyruk kayıtları Windows'ta
-`env/.venv/Scripts/python.exe` yolunu varsayılan sanal ortam olarak kullanır (yalnız kuyruk üreticileri ve
-`scripts/ayrik_baslat.py`); sanal ortamı bu yolda kurmak ya da komutları etkin ortamdaki `python` ile çalıştırmak
-yeterlidir.
+`requirements.txt` pins the exact versions of the 58 packages in `env/requirements.lock` (torch 2.5.1+cu121,
+setfit 1.2.0, transformers 4.57.6, sentence-transformers 5.7.0, scikit-learn 1.9.1). Note: on Windows, the code and
+queue records use the path `env/.venv/Scripts/python.exe` as the default virtual environment (only the queue generators
+and `scripts/ayrik_baslat.py`); it is sufficient either to create the virtual environment at this path or to run the
+commands with `python` from the active environment.
 
-**Rakip (SetFit) kodu bu depoya kopyalanmadı.** Kullanılan sürüm PyPI `setfit==1.2.0`'dır ve resmî depodaki
-`v1.2.0` etiketi, commit `6cb5556359ca558c6321e34986cf0b37320042af` ile birebir aynıdır (`rakip/KURULUM.md`). Kapı A beklentilerini üreten
-`scripts/k3_beklenti_yaz.py` SetFit yazarlarının arşivlenmiş sonuçlarını okuduğundan, yalnız o adım için resmî
-depoyu pinli commit'e klonlayın:
+**The baseline (SetFit) code is not copied into this repository.** The version used is PyPI `setfit==1.2.0`, which is
+identical to the `v1.2.0` tag of the official repository, commit `6cb5556359ca558c6321e34986cf0b37320042af`
+(`rakip/KURULUM.md`). Because `scripts/k3_beklenti_yaz.py`, which produces the gate A expectations, reads the SetFit
+authors' archived results, clone the official repository at the pinned commit for that step only:
 
 ```bash
 mkdir -p rakip/setfit && cd rakip/setfit && git init -q \
@@ -57,16 +59,15 @@ mkdir -p rakip/setfit && cd rakip/setfit && git init -q \
   && git fetch -q --depth 1 origin 6cb5556359ca558c6321e34986cf0b37320042af && git checkout -q FETCH_HEAD && cd ../..
 ```
 
-Modeller (Hugging Face, revizyonu sabit; koşumlar varsayılan olarak **çevrimdışı** kipte çalışır, bu yüzden
-önce indirin):
+Models (Hugging Face, fixed revisions; runs operate in **offline** mode by default, so download them first):
 
-| Model | Revizyon | Rol |
+| Model | Revision | Role |
 |---|---|---|
-| `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | `4328cf26390c` | kök SetFit kodlayıcısı + k-means seçim uzayı |
-| `emrecan/bert-base-turkish-cased-mean-nli-stsb-tr` | `7e10e2fbd762` | önerilen Türkçe kodlayıcı (H01/H04) |
-| `dbmdz/bert-base-turkish-cased` | `b6e1de16c983` | BERTurk ince ayar rakibi (FT) |
-| `intfloat/multilingual-e5-base` | `d12875059715` | H05a/H05b (öldürülen kartlar) |
-| `sentence-transformers/paraphrase-mpnet-base-v2` | `6cc9279c672d` | kapı A (İngilizce replikasyon) |
+| `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` | `4328cf26390c` | vanilla SetFit encoder + k-means selection space |
+| `emrecan/bert-base-turkish-cased-mean-nli-stsb-tr` | `7e10e2fbd762` | proposed Turkish encoder (H01/H04) |
+| `dbmdz/bert-base-turkish-cased` | `b6e1de16c983` | BERTurk fine-tuning baseline (FT) |
+| `intfloat/multilingual-e5-base` | `d12875059715` | H05a/H05b (killed cards) |
+| `sentence-transformers/paraphrase-mpnet-base-v2` | `6cc9279c672d` | gate A (English replication) |
 
 ```bash
 export HF_HOME="$PWD/data/hf_cache" PYTHONIOENCODING=utf-8
@@ -80,18 +81,19 @@ for m, s in [
     print(d(m, revision=s, allow_patterns=['*.json', '*.txt', '*.model', '*.safetensors']))"
 ```
 
-## Veri
+## Data
 
-Veri yeniden dağıtılmaz (TSATweets lisanssızdır ve tweetler kişisel veri içerir). Yalnız bölme **kimlik
-listeleri**, ham dosya sha256 kilidi ve indirme/bölme kodu vardır. Ayrıntı: [`data/README.md`](data/README.md).
+The data are not redistributed (TSATweets has no licence and the tweets contain personal data). Only the split **ID
+lists**, a sha256 lock of the raw files and the download/split code are included. Details:
+[`data/README.md`](data/README.md).
 
 ```bash
-python scripts/veri_hazirla.py     # indirir, sha256 doğrular, data/splits/*.json kimliklerinden bölmeleri kurar
+python scripts/veri_hazirla.py     # downloads, verifies sha256, builds the splits from the data/splits/*.json IDs
 ```
 
-## Bir koşumu yeniden üretmek
+## Reproducing a run
 
-Örnek: H04 (Türkçe kodlayıcı + dondurulmuş k-means seçimi), TSATweets, k = 8, tohum 0, validation:
+Example: H04 (Turkish encoder + frozen k-means selection), TSATweets, k = 8, seed 0, validation:
 
 ```bash
 python orkestra/kosum.py --kok . --varyant H04_setfit_emrecan_h02sec_tsat_k8 --seed 0 --gpu-zorunlu -- \
@@ -100,7 +102,7 @@ python orkestra/kosum.py --kok . --varyant H04_setfit_emrecan_h02sec_tsat_k8 --s
     --seed 0 --out {RUN_DIR}/metrics.json
 ```
 
-Kök SetFit rakibi aynı hücrede:
+The vanilla SetFit baseline in the same cell:
 
 ```bash
 python orkestra/kosum.py --kok . --varyant baseline_setfit_mmpnet_tsat_k8 --seed 0 --gpu-zorunlu -- \
@@ -108,111 +110,131 @@ python orkestra/kosum.py --kok . --varyant baseline_setfit_mmpnet_tsat_k8 --seed
     --set tsatweets --k 8 --max-len 256 --seed 0 --out {RUN_DIR}/metrics.json
 ```
 
-Çıktı `runs/<zaman>_<varyant>_s<tohum>/` altına yazılır (`metrics.json`, `.done` damgası, `kshot_ids.json`,
-`preds_val.jsonl`). Aynı ortamda aynı tohum **bit-bit aynı** validation metriğini verir; karşılaştırma için depodaki
-`runs/*_H04_setfit_emrecan_h02sec_tsat_k8_s0/metrics.json` kaydına bakın. Sarmalayıcılar ebeveyn koşumları
-`runs/` altındaki `config.json` + `.done` kayıtlarından bulur ve H02 seçim dosyasının sha256'sını eğitimden önce
-denetler; bu yüzden depodaki `runs/` kayıtlarını silmeyin. Test kipi (`--k5-test --val-referans <val metrics.json>`)
-ilgili validation koşumunu bit-bit yeniden üretmeden testi değerlendirmez.
+Output is written under `runs/<time>_<variant>_s<seed>/` (`metrics.json`, the `.done` stamp, `kshot_ids.json`,
+`preds_val.jsonl`). In the same environment the same seed gives a **bit-identical** validation metric; for comparison,
+see the record `runs/*_H04_setfit_emrecan_h02sec_tsat_k8_s0/metrics.json` in the repository. The wrappers locate parent
+runs from the `config.json` + `.done` records under `runs/` and check the sha256 of the H02 selection file before
+training, so do not delete the `runs/` records in the repository. Test mode (`--k5-test --val-referans <val
+metrics.json>`) does not evaluate the test set unless it first reproduces the corresponding validation run
+bit-identically.
 
-Tam ızgara (3 set × 5 k × 5 tohum × yöntem) kuyruklarla koşuldu: `kuyruk/*.jsonl` (her satır bir koşum; komutlar
-depo köküne göre, `python` etkin sanal ortamdır) + `kuyruk/*.beklenti.json` (koşumdan önce yazılmış beklentiler).
-Kuyruk çalıştırma: `python orkestra/kuyruk.py --kok <çalışma-kökü> kos <kuyruk-adı>`; beklenti denetimi:
-`python orkestra/beklenti_kontrol.py --kok <kök> --kuyruk <ad> --asama <1|2|3>`. Kuyruk üreticileri
-(`scripts/k3_*`, `scripts/k4_t*_kuyruk_olustur.py`, `scripts/k5_*_kuyruk_olustur.py`) önceki aşamanın kuyruk
-damgalarını (`runs/kuyruklar/*.KUYRUK.done`) ön koşul olarak denetler.
+The full grid (3 datasets × 5 k × 5 seeds × method) was run through queues: `kuyruk/*.jsonl` (one run per line;
+commands are relative to the repository root, `python` is the active virtual environment) + `kuyruk/*.beklenti.json`
+(expectations written before the runs). Running a queue: `python orkestra/kuyruk.py --kok <work-root> kos
+<queue-name>`; expectation check: `python orkestra/beklenti_kontrol.py --kok <root> --kuyruk <name> --asama <1|2|3>`.
+The queue generators (`scripts/k3_*`, `scripts/k4_t*_kuyruk_olustur.py`, `scripts/k5_*_kuyruk_olustur.py`) check the
+queue stamps of the previous stage (`runs/kuyruklar/*.KUYRUK.done`) as a precondition.
 
-## Tabloları yeniden üretmek
+## Reproducing the tables
 
-Tüm betikler depo kökünden, CPU'da çalışır (`OMP_NUM_THREADS=1 PYTHONIOENCODING=utf-8` önerilir).
+All scripts run from the repository root on CPU (`OMP_NUM_THREADS=1 PYTHONIOENCODING=utf-8` recommended).
 
-| Çıktı | Betik | Girdi |
+| Output | Script | Input |
 |---|---|---|
-| `sonuclar/ablasyon.*`, `leaderboard*.csv/md` | `scripts/k5_ablasyon_leaderboard.py` | `runs/*/metrics*.json` + tahmin dosyaları |
-| `sonuclar/k5_test_ana_tablo.csv/.tex`, `k5_test_*` | `scripts/k5_test_tablo.py` | test koşumları (`runs/*_test_*`) |
-| `sonuclar/makale/tur1_*` | `scripts/makale_tur1_istatistik.py` | tur-1 koşumları |
+| `sonuclar/ablasyon.*`, `leaderboard*.csv/md` | `scripts/k5_ablasyon_leaderboard.py` | `runs/*/metrics*.json` + prediction files |
+| `sonuclar/k5_test_ana_tablo.csv/.tex`, `k5_test_*` | `scripts/k5_test_tablo.py` | test runs (`runs/*_test_*`) |
+| `sonuclar/makale/tur1_*` | `scripts/makale_tur1_istatistik.py` | round-1 runs |
 | `sonuclar/makale/maliyet.csv` | `scripts/makale_maliyet.py` | `runs/*/metrics.json` |
-| `sonuclar/makale/tur_delta.csv` | `scripts/makale_tur_delta.py` | koşum metrikleri |
-| `sonuclar/makale/ttc_k4_analiz.*` | `scripts/makale_ttc_k4.py` | TTC koşumları |
-| `sonuclar/makale/test_kosum.csv`, `offe_kucukk_test_vekil.*` | `scripts/makale_test_kosum.py`, `scripts/makale_offe_vekil_test.py` | test tahminleri |
-| `sonuclar/tur*_*.csv/json`, `tahlil-*.md` girdileri | `scripts/analiz_tur1.py`, `analiz_tur2.py`, `analiz_tur3_h05a.py`, `analiz_tur3_h06a.py` | tur koşumları |
-| `sonuclar/hata_kirilim_*`, `hata-kirilim-kazanan*` | `scripts/analiz_hata_kirilim.py`, `scripts/hata_kirilim_kazanan.py` | tahminler + veri |
-| `sonuclar/yakin_kopya_*` | `scripts/yakin_kopya_olc.py`, `scripts/k5_test_yk_kshot.py` | veri |
+| `sonuclar/makale/tur_delta.csv` | `scripts/makale_tur_delta.py` | run metrics |
+| `sonuclar/makale/ttc_k4_analiz.*` | `scripts/makale_ttc_k4.py` | TTC runs |
+| `sonuclar/makale/test_kosum.csv`, `offe_kucukk_test_vekil.*` | `scripts/makale_test_kosum.py`, `scripts/makale_offe_vekil_test.py` | test predictions |
+| `sonuclar/tur*_*.csv/json`, inputs of `tahlil-*.md` | `scripts/analiz_tur1.py`, `analiz_tur2.py`, `analiz_tur3_h05a.py`, `analiz_tur3_h06a.py` | round runs |
+| `sonuclar/hata_kirilim_*`, `hata-kirilim-kazanan*` | `scripts/analiz_hata_kirilim.py`, `scripts/hata_kirilim_kazanan.py` | predictions + data |
+| `sonuclar/yakin_kopya_*` | `scripts/yakin_kopya_olc.py`, `scripts/k5_test_yk_kshot.py` | data |
 
-**Önemli:** Koşum başına tahmin dosyaları (`preds_val.jsonl`, `preds_test.jsonl`; yalnız kimlik + etiket +
-olasılık, toplam ≈ 206 MB) boyut nedeniyle depoda değildir. Yalnız `metrics*.json`'dan beslenen betikler
-(maliyet, tur deltası, TTC K4 özeti) depodan doğrudan çalışır; tahmine dayalı tablolar (makro-F1 yeniden hesabı,
-bootstrap, ECE, hata kırılımı) için ilgili koşumları yukarıdaki komutlarla yeniden üretin. Depodaki özet CSV'ler
-(`sonuclar/`) makaledeki her sayının kaynağıdır.
+**Important:** Per-run prediction files (`preds_val.jsonl`, `preds_test.jsonl`; ID + label + probability only, about
+206 MB in total) are not in the repository because of their size. Only the scripts fed by `metrics*.json` (cost, round
+delta, TTC K4 summary) run directly from the repository; for prediction-based tables (macro-F1 recomputation,
+bootstrap, ECE, error breakdown), regenerate the relevant runs with the commands above. The summary CSVs in the
+repository (`sonuclar/`) are the source of every number in the paper.
 
-## Dizin haritası
+## Repository layout
 
 ```
 README.md · LICENSE · CITATION.cff · requirements.txt
-konu.md                 konu kartı + ÖN-KAYIT + tarihli protokol ekleri
-hipotezler/             ön-kayıtlı hipotez kartları (H01–H06b) + SIRALAMA.md
-gunluk/                 deney günlüğü
-env/                    KURULUM.md + requirements.lock (tam paket kilidi)
-rakip/KURULUM.md        SetFit/BERTurk pinleri, protokol eşlemesi (rakip kodu kopyalanmadı)
-data/                   README + bölme kimlikleri + ham dosya kilidi + manifest (metin yok)
-scripts/                veri_hazirla.py · rakip_kos.py (rakip köprüsü) · kuyruk üreticileri · analiz/tablo betikleri
+konu.md                 topic card + ÖN-KAYIT (pre-registration) + dated protocol addenda
+hipotezler/             pre-registered hypothesis cards (H01–H06b) + SIRALAMA.md
+gunluk/                 experiment log
+env/                    KURULUM.md + requirements.lock (full package lock)
+rakip/KURULUM.md        SetFit/BERTurk pins, protocol mapping (baseline code not copied)
+data/                   README + split IDs + raw-file lock + manifest (no text)
+scripts/                veri_hazirla.py · rakip_kos.py (baseline bridge) · queue generators · analysis/table scripts
 varyantlar/
-  _ortak/               sarmalayıcıların ortak yardımcıları
-  H01_setfit_emrecan/   Türkçe kodlayıcı
-  H02_kmeans/           k-means seçimi (sec.py) + dondurulmuş kshot/*.json
-  H03_metasil/          önişleme (öldürüldü)
-  H04_emrecan_h02sec/   NİHAİ: Türkçe kodlayıcı + H02 seçimi
-  H05a/H05b_e5_*        multilingual-e5 kodlayıcısı (öldürüldü)
-  H06a/H06b_*           seçim varyantları
-  K5_*_ttc[_test]/      K5 TTC genelleme ve test sarmalayıcıları
-orkestra/               kosum.py (koşum sarmalayıcısı + damga) · kuyruk.py · beklenti_kontrol.py · leaderboard.py ·
+  _ortak/               shared helpers of the wrappers
+  H01_setfit_emrecan/   Turkish encoder
+  H02_kmeans/           k-means selection (sec.py) + frozen kshot/*.json
+  H03_metasil/          preprocessing (killed)
+  H04_emrecan_h02sec/   FINAL: Turkish encoder + H02 selection
+  H05a/H05b_e5_*        multilingual-e5 encoder (killed)
+  H06a/H06b_*           selection variants
+  K5_*_ttc[_test]/      K5 TTC generalisation and test wrappers
+orkestra/               kosum.py (run wrapper + stamp) · kuyruk.py · beklenti_kontrol.py · leaderboard.py ·
                         replikasyon_kapisi.py · ortam_raporu.py
-kuyruk/                 koşum kuyrukları (*.jsonl) + ön-kayıtlı beklentiler (*.beklenti.json)
-runs/                   koşum başına config/metrics/metrics_test/kshot_ids/karisiklik + .done damgası
-sonuclar/               leaderboard, ablasyon, test tabloları, tahlil/karar raporları, sonuclar/makale/
+kuyruk/                 run queues (*.jsonl) + pre-registered expectations (*.beklenti.json)
+runs/                   per-run config/metrics/metrics_test/kshot_ids/karisiklik + .done stamp
+sonuclar/               leaderboard, ablation, test tables, analysis/decision reports, sonuclar/makale/
 ```
 
-Kayıtlardaki makineye özgü mutlak yollar dışa aktarımda göreli yola çevrildi (`<proje>/`, `~/`, `<makine>`,
-`<gecici>` yer tutucuları; sanal ortam yorumlayıcısı `python`). Kaynak çalışma alanında orkestra betikleri
-`.claude/skills/konudan-makale/scripts/` altındaydı; depoda `orkestra/`'dadır ve 7 kuyruk betiğindeki yol satırı
-buna göre (`WS / "orkestra"`) değiştirildi — başka kod değişikliği yoktur.
+Folder and file names are kept in Turkish because the code paths and the pre-registration records refer to them.
+English equivalents:
 
-## Donanım
-
-Tüm koşumlar tek bir **NVIDIA GeForce GTX 1650 (4 GB)** üzerinde yapıldı (sürücü 555.97, Windows 11, 15,9 GB RAM).
-4 GB'a sığmak için SetFit kollarında kodlayıcının giriş sözcük gömmeleri donuk tutulur ve gradyan checkpoint kullanılır
-(`--dondur-gomme`, `--grad-ckpt`; etkisi kapı A'da ölçüldü, `sonuclar/replikasyon-*.md`). GTX 1650'de AMP yavaş
-olduğundan FP32 kullanıldı. Koşum başına süre ve bellek tepeleri `runs/*/metrics.json` ve
-`sonuclar/makale/maliyet.csv`'dedir.
-
-## Lisans
-
-Kod ve belgeler: **MIT** (`LICENSE`), © 2026 Kürşat Küçükay, Ufuk Asil.
-
-| Veri / bileşen | Lisans | Depoda |
+| Name | English | Contents |
 |---|---|---|
-| OffensEval-TR 2020 (Çöltekin 2020) | CC-BY | yalnız kimlik + sha256 |
-| TTC-3600 (Kılınç ve ark. 2017) | CC BY 4.0 | yalnız kimlik + sha256 |
-| TSATweets (Külcü, GitHub) | belirtilmemiş — araştırma amaçlı; yeniden dağıtılmaz | yalnız kimlik + sha256 |
-| SetFit/sst5, SetFit/SentEval-CR | HF kartında belirtilmemiş (SST: Socher ve ark. 2013; CR: Hu & Liu 2004) | yalnız sha256 |
-| SetFit (Tunstall ve ark. 2022) | Apache-2.0 | kopyalanmadı; `setfit==1.2.0` |
-| Kodlayıcı modelleri | model kartlarındaki lisanslar | kopyalanmadı |
+| `konu.md` | topic | topic card, pre-registration (`ÖN-KAYIT`) and dated protocol addenda |
+| `hipotezler/` | hypotheses | pre-registered hypothesis cards |
+| `gunluk/` | log | chronological experiment log |
+| `rakip/` | baseline | pins and setup notes for the baseline methods (`KURULUM.md` = setup) |
+| `varyantlar/` | variants | wrappers implementing each hypothesis (`_ortak/` = shared) |
+| `orkestra/` | orchestration | run wrapper, queue runner, expectation checker, leaderboard |
+| `kuyruk/` | queue | run queues and their pre-registered expectations (`*.beklenti.json` = expectation) |
+| `sonuclar/` | results | summary tables, analysis and decision reports; `sonuclar/makale/` = paper tables |
+| `runs/` | runs | one folder per run with configuration, metrics and stamp |
 
-## Atıf
+Pre-registration cards, experiment logs and script output messages are kept in their original Turkish form, as they
+are time-stamped pre-registration records.
 
-Makale henüz yayımlanmadı; künye kabulde eklenecek. Şimdilik `CITATION.cff`'i kullanın:
+Machine-specific absolute paths in the records were converted to relative paths during export (placeholders `<proje>/`,
+`~/`, `<makine>`, `<gecici>`; the virtual environment interpreter is `python`). In the source workspace the
+orchestration scripts lived under `.claude/skills/konudan-makale/scripts/`; in the repository they are in `orkestra/`,
+and the path line in 7 queue scripts was changed accordingly (`WS / "orkestra"`) — there are no other code changes.
+
+## Hardware
+
+All runs were performed on a single **NVIDIA GeForce GTX 1650 (4 GB)** (driver 555.97, Windows 11, 15.9 GB RAM). To fit
+into 4 GB, the encoder's input word embeddings are kept frozen and gradient checkpointing is used in the SetFit arms
+(`--dondur-gomme`, `--grad-ckpt`; their effect was measured in gate A, `sonuclar/replikasyon-*.md`). Since AMP is slow on
+the GTX 1650, FP32 was used. Per-run time and peak memory are in `runs/*/metrics.json` and
+`sonuclar/makale/maliyet.csv`.
+
+## Licence
+
+Code and documentation: **MIT** (`LICENSE`), © 2026 Kürşat Küçükay, Ufuk Asil.
+
+| Data / component | Licence | In the repository |
+|---|---|---|
+| OffensEval-TR 2020 (Çöltekin 2020) | CC-BY | IDs + sha256 only |
+| TTC-3600 (Kılınç et al. 2017) | CC BY 4.0 | IDs + sha256 only |
+| TSATweets (Külcü, GitHub) | not specified — research use; not redistributed | IDs + sha256 only |
+| SetFit/sst5, SetFit/SentEval-CR | not specified on the HF card (SST: Socher et al. 2013; CR: Hu & Liu 2004) | sha256 only |
+| SetFit (Tunstall et al. 2022) | Apache-2.0 | not copied; `setfit==1.2.0` |
+| Encoder models | licences on the model cards | not copied |
+
+## Citation
+
+The paper has not been published yet; the full reference will be added upon acceptance. For now, please use
+`CITATION.cff`:
 
 ```bibtex
 @unpublished{kucukay2026setfitturkce,
-  title  = {Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Kodlayıcı ve Kümeleme Tabanlı Örnek Seçimi},
+  title  = {SetFit for Turkish Few-Shot Text Classification: A Language-Specific Sentence Encoder and Clustering-Based Sample Selection},
   author = {K{\"u}{\c{c}}{\"u}kay, K{\"u}r{\c{s}}at and Asil, Ufuk},
-  note   = {Yayımlanmamış makale, Ostim Teknik Üniversitesi},
+  note   = {Submitted manuscript; not yet published. OST{\.I}M Technical University},
   year   = {2026}
 }
 ```
 
-İletişim: Kürşat Küçükay (sorumlu yazar) — 250801012@ostimteknik.edu.tr
+Contact: Kürşat Küçükay (corresponding author) — 250801012@ostimteknik.edu.tr
 
 ---
-<sub>Depo içeriği: 7313 dosya, 20.0 MB. Dışa aktarım `scripts/repo_disa_aktar.py`
-(yazarların çalışma alanında) ile beyaz liste tabanlı üretildi ve veri metni sızıntısı için tarandı.</sub>
+<sub>Repository contents: 7313 files, 20.0 MB. Exported with `scripts/repo_disa_aktar.py` (in the authors' workspace)
+using a whitelist, and scanned for dataset-text leakage.</sub>

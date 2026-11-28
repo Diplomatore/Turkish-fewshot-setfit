@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Bu yazılımı kullanırsanız lütfen aşağıdaki gibi atıf yapın. Makale henüz yayımlanmadı; yayımlandığında preferred-citation güncellenecektir."
+message: "If you use this software, please cite it as below. The paper has not been published yet; preferred-citation will be updated upon publication."
 type: software
-title: "turkish-fewshot-setfit: Türkçe az-örnekli SetFit deney kodu"
+title: "turkish-fewshot-setfit: experiment code for Turkish few-shot SetFit"
 version: "1.0.0"
 date-released: "2026-10-22"
 license: MIT
@@ -22,9 +22,9 @@ keywords:
   - k-means example selection
 preferred-citation:
   type: article
-  title: "Türkçe Az-Örnekli Metin Sınıflandırmada SetFit: Dile Özel Cümle Kodlayıcı ve Kümeleme Tabanlı Örnek Seçimi"
-  status: preprint
-  notes: "Yayımlanmamış makale (2026); dergi/künye bilgisi kabulde eklenecektir."
+  title: "SetFit for Turkish Few-Shot Text Classification: A Language-Specific Sentence Encoder and Clustering-Based Sample Selection"
+  status: submitted
+  notes: "Submitted manuscript; not yet published (2026). Journal and full reference details will be added upon acceptance."
   year: 2026
   authors:
     - given-names: "Kürşat"
