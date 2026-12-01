@@ -1,4 +1,4 @@
-# turkish-fewshot-setfit
+# Turkish-Fewshot-Setfit
 
 ## Summary
 
