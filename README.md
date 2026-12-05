@@ -1,35 +1,74 @@
-# Turkish-Fewshot-Setfit
+<h1 align="center">Turkish Few-Shot SetFit</h1>
 
-## Summary
+<p align="center">
+  <b>Few labels, one 4&nbsp;GB GPU, no text leaves the organisation.</b><br>
+  A Turkish sentence encoder and typical-example selection make SetFit work better on Turkish text classification.
+</p>
 
-This repository accompanies the paper
-*"SetFit for Turkish Few-Shot Text Classification: A Language-Specific Sentence Encoder and Clustering-Based Sample Selection"*
-(submitted manuscript; not yet published). The experiments keep
-SetFit's training procedure as it is and change two components only: the sentence encoder and the way the few labelled
-training examples are drawn. Evaluation covers three Turkish datasets (OffensEval-TR, TSATweets, TTC-3600), five
-values of k between 2 and 32 per class and five seeds. Every hypothesis was registered before it was run; the
-repository contains code, pre-registration cards, frozen k-shot selections, split ID lists and per-run metrics, but
-**no dataset text**.
+<p align="center">
+  <img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-blue">
+  <img alt="Python 3.11" src="https://img.shields.io/badge/python-3.11-blue">
+  <img alt="GPU: 4 GB" src="https://img.shields.io/badge/GPU-4%20GB%20(GTX%201650)-76b900">
+  <img alt="Pre-registered" src="https://img.shields.io/badge/protocol-pre--registered-6f42c1">
+  <img alt="Paper: submitted" src="https://img.shields.io/badge/paper-submitted-lightgrey">
+</p>
 
-## Purpose
+<p align="center">
+  <img src="assets/overview.png" width="760" alt="Pipeline (labelled archive, within-class clustering, contrastive fine-tuning with a Turkish sentence model, logistic regression) and test macro-F1 of multilingual SetFit, BERTurk fine-tuning and the proposed configuration on three Turkish tasks">
+</p>
 
-This repository holds the experiment code and evidence files of the paper
-*"SetFit for Turkish Few-Shot Text Classification: A Language-Specific Sentence Encoder and Clustering-Based Sample Selection"*
-(submitted manuscript; not yet published). The question is: leaving SetFit's training objective untouched, how much does changing only two
-steps improve macro-F1 in Turkish few-shot classification? The two steps are the **sentence encoder** (multilingual
-`paraphrase-multilingual-mpnet` → Turkish NLI-STS `emrecan/bert-base-turkish-cased-mean-nli-stsb-tr`) and **k-shot
-example selection** (random → from a pool of 10k candidates per class, the member closest to the centroid of
-within-class k-means in the multilingual encoder's space). The final configuration is **H04** (the combination of both
-changes); the baselines are vanilla SetFit, run with the official code, and standard BERTurk fine-tuning (FT).
+<p align="center">
+  <a href="#results-at-a-glance">Results</a> ·
+  <a href="#what-changes">What changes</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#reproducing-a-run">Reproduce</a> ·
+  <a href="#repository-layout">Layout</a> ·
+  <a href="#citation">Citation</a>
+</p>
 
-**Real-world scenario (in brief):** An organisation facing a new Turkish classification need (e.g. detecting insults in
-customer messages, news categorisation) can label only a few dozen examples per class and works with a single consumer
-GPU (4 GB). Through a seed-matched, pre-registered comparison, this code shows such a team which encoder to start with
-and which examples to take from a small labelled pool for training.
+## Results at a glance
 
-The experimental process is pre-registered: each hypothesis card (`hipotezler/`) was written before its runs, with the
-expected effect and a kill rule; the test set was kept locked until the selection loop had finished
-(`sonuclar/test-kilidi.json`, the `ÖN-KAYIT` (pre-registration) section of `konu.md` and its dated addenda).
+Test macro-F1 (×100), averaged over k = 2, 4, 8, 16, 32 labelled examples per class and 5 seeds.
+
+| Task (dataset) | SetFit, multilingual | BERTurk fine-tuning | **This work (H04)** | Δ vs SetFit | Δ vs BERTurk |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Offensive language (OffensEval-TR) | 52.1 | 48.7 | **57.2** | +5.12 | +8.46 |
+| Tweet sentiment (TSATweets) | 44.1 | 40.8 | **49.7** | +5.64 | +8.90 |
+| News category (TTC-3600)&nbsp;\* | 88.2 | 79.2 | **90.4** | +2.14 | +11.15 |
+| **Three-task mean** | 61.5 | 56.3 | **65.8** | **+4.30** | **+9.50** |
+
+\* TTC-3600 took no part in method development; it was used only to check that the gain carries over.
+Against SetFit, the pooled gain is +4.30 points (95% CI 2.48 to 6.00; seed-clustered Holm *p* = 3.0×10⁻³).
+Full table with standard deviations: [`sonuclar/k5_test_ana_tablo.csv`](sonuclar/k5_test_ana_tablo.csv).
+
+<p align="center">
+  <img src="assets/k_curves.png" width="820" alt="Test macro-F1 against the number of examples per class k for SetFit, BERTurk fine-tuning and H04 on OffensEval-TR, TSATweets and TTC-3600; individual seeds shown as small markers">
+</p>
+
+**Where it does not help:** on the imbalanced OffensEval-TR set with only 2–4 examples per class, H04 is not ahead of
+SetFit (shaded area above). From k = 8 on, it leads on all three tasks.
+
+## What changes
+
+SetFit's training procedure is left exactly as it is. Only two components are replaced:
+
+| Component | Vanilla SetFit | This work |
+|---|---|---|
+| Sentence encoder | multilingual `paraphrase-multilingual-mpnet-base-v2` | Turkish NLI-STS model `emrecan/bert-base-turkish-cased-mean-nli-stsb-tr` |
+| Which k examples are labelled | random draw | k-means inside each class over a 10k-candidate pool, in the multilingual encoder's space; the member nearest each centroid is taken |
+
+The final configuration is **H04** (both changes together). The contribution of each change was measured separately
+with a 2×2 design; the baselines are vanilla SetFit, run with its official code, and standard BERTurk fine-tuning.
+
+**Who can use this:** a team with a new Turkish classification need (for example, flagging insults in customer
+messages or sorting news) that can label a few dozen examples per class, owns a single consumer GPU and cannot send
+its texts to an external service. The code shows which encoder to start from and which examples to label first.
+
+**How the experiments were kept honest:** every hypothesis card (`hipotezler/`) was written before its runs, with the
+expected effect and a kill rule; all selection was done on validation data and the test set stayed locked until the
+selection loop had ended (`sonuclar/test-kilidi.json`, the `ÖN-KAYIT` (pre-registration) section of `konu.md` and its
+dated addenda). The repository contains code, pre-registration cards, frozen k-shot selections, split ID lists and
+per-run metrics, but **no dataset text**.
 
 ## Installation
 
@@ -152,6 +191,7 @@ repository (`sonuclar/`) are the source of every number in the paper.
 
 ```
 README.md · LICENSE · CITATION.cff · requirements.txt
+assets/                 README figures (overview, k curves)
 konu.md                 topic card + ÖN-KAYIT (pre-registration) + dated protocol addenda
 hipotezler/             pre-registered hypothesis cards (H01–H06b) + SIRALAMA.md
 gunluk/                 experiment log
@@ -175,20 +215,20 @@ runs/                   per-run config/metrics/metrics_test/kshot_ids/karisiklik
 sonuclar/               leaderboard, ablation, test tables, analysis/decision reports, sonuclar/makale/
 ```
 
-Folder and file names are kept in Turkish because the code paths and the pre-registration records refer to them.
+Folder and file names are kept in Turkish on purpose: the code paths and the time-stamped run and pre-registration records (thousands of `config.json` files) refer to them, and renaming would break both reproduction and the audit trail.
 English equivalents:
 
 | Name | English | Contents |
 |---|---|---|
-| `konu.md` | topic | topic card, pre-registration (`ÖN-KAYIT`) and dated protocol addenda |
-| `hipotezler/` | hypotheses | pre-registered hypothesis cards |
-| `gunluk/` | log | chronological experiment log |
-| `rakip/` | baseline | pins and setup notes for the baseline methods (`KURULUM.md` = setup) |
-| `varyantlar/` | variants | wrappers implementing each hypothesis (`_ortak/` = shared) |
-| `orkestra/` | orchestration | run wrapper, queue runner, expectation checker, leaderboard |
-| `kuyruk/` | queue | run queues and their pre-registered expectations (`*.beklenti.json` = expectation) |
-| `sonuclar/` | results | summary tables, analysis and decision reports; `sonuclar/makale/` = paper tables |
-| `runs/` | runs | one folder per run with configuration, metrics and stamp |
+| [`konu.md`](konu.md) | topic | topic card, pre-registration (`ÖN-KAYIT`) and dated protocol addenda |
+| [`hipotezler/`](hipotezler/) | hypotheses | pre-registered hypothesis cards |
+| [`gunluk/`](gunluk/) | log | chronological experiment log |
+| [`rakip/`](rakip/) | baseline | pins and setup notes for the baseline methods (`KURULUM.md` = setup) |
+| [`varyantlar/`](varyantlar/) | variants | wrappers implementing each hypothesis (`_ortak/` = shared) |
+| [`orkestra/`](orkestra/) | orchestration | run wrapper, queue runner, expectation checker, leaderboard |
+| [`kuyruk/`](kuyruk/) | queue | run queues and their pre-registered expectations (`*.beklenti.json` = expectation) |
+| [`sonuclar/`](sonuclar/) | results | summary tables, analysis and decision reports; `sonuclar/makale/` = paper tables |
+| [`runs/`](runs/) | runs | one folder per run with configuration, metrics and stamp |
 
 Pre-registration cards, experiment logs and script output messages are kept in their original Turkish form, as they
 are time-stamped pre-registration records.
@@ -236,5 +276,5 @@ The paper has not been published yet; the full reference will be added upon acce
 Contact: Kürşat Küçükay (corresponding author) — 250801012@ostimteknik.edu.tr
 
 ---
-<sub>Repository contents: 7313 files, 20.0 MB. Exported with `scripts/repo_disa_aktar.py` (in the authors' workspace)
+<sub>Repository contents: 7315 files, 20.2 MB. Exported with `scripts/repo_disa_aktar.py` (in the authors' workspace)
 using a whitelist, and scanned for dataset-text leakage.</sub>
